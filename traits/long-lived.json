@@ -1,0 +1,18 @@
+{
+  "name": "Long Lived",
+  "slug": "long-lived",
+  "url": "/traits/long-lived.json",
+  "id": 810,
+  "kind": "trait",
+  "name_key": "Long-Lived",
+  "description": "Whenever {Regeneration} stacks are applied to an ally: Applies an additional stack. The healing of {Regeneration} stacks is reduced by {0}.",
+  "description_key": "Whenever {Regeneration} stacks are applied to an ally: Applies an additional stack. The healing of {Regeneration} stacks is reduced by {0}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 49654
+  }
+}

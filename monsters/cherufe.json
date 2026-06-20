@@ -1,0 +1,169 @@
+{
+  "id": 718,
+  "monster_id": 2,
+  "name": "Cherufe",
+  "slug": "cherufe",
+  "url": "/monsters/cherufe.json",
+  "description": null,
+  "main_type": "attacker",
+  "elements": [
+    "Earth",
+    "Fire"
+  ],
+  "types": [
+    {
+      "name": "Critical",
+      "slug": "critical",
+      "url": "/types/critical.json",
+      "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+    },
+    {
+      "name": "Purge",
+      "slug": "purge",
+      "url": "/types/purge.json",
+      "description": "This Type focuses on purging enemy Aether, which can prevent enemy Actions and minimize the damage you take from them."
+    },
+    {
+      "name": "Burn",
+      "slug": "burn",
+      "url": "/types/burn.json",
+      "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether."
+    }
+  ],
+  "base_stats": {
+    "max_health": 40,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "water",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Scorched Earth",
+      "slug": "scorched-earth",
+      "url": "/traits/scorched-earth.json",
+      "description": "Whenever one or more {Burn} stacks are applied to an enemy: Breaks {1} {Poise} on them. Triggers up to 5 times per turn."
+    },
+    "start_actions": [
+      {
+        "name": "Grapple",
+        "slug": "grapple",
+        "url": "/actions/grapple.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionPurgeAether"
+        ]
+      },
+      {
+        "name": "Ignite",
+        "slug": "ignite",
+        "url": "/actions/ignite.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Crit Chance",
+      "slug": "crit-chance",
+      "url": "/perks/crit-chance.json",
+      "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+      "multiplier": 25.0
+    },
+    {
+      "name": "Health",
+      "slug": "health",
+      "url": "/perks/health.json",
+      "description": "Increases this monster’s maximum health by {0}.",
+      "multiplier": 5.0
+    },
+    {
+      "name": "Defense",
+      "slug": "defense",
+      "url": "/perks/defense.json",
+      "description": "Reduces damage of each incoming [Hit] by {0}.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Fire",
+        "Water"
+      ],
+      "types": [
+        {
+          "name": "Critical",
+          "slug": "critical",
+          "url": "/types/critical.json",
+          "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+        },
+        {
+          "name": "Purge",
+          "slug": "purge",
+          "url": "/types/purge.json",
+          "description": "This Type focuses on purging enemy Aether, which can prevent enemy Actions and minimize the damage you take from them."
+        },
+        {
+          "name": "Terror",
+          "slug": "terror",
+          "url": "/types/terror.json",
+          "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise."
+        }
+      ],
+      "signature_trait": {
+        "name": "Scorched Earth Shifted",
+        "slug": "scorched-earth-shifted",
+        "url": "/traits/scorched-earth-shifted.json",
+        "description": "Whenever one or more {Terror} stacks are applied to an enemy: Breaks {1} {Poise} on them. Triggers up to 5 times per turn."
+      },
+      "start_actions": [
+        {
+          "name": "Char",
+          "slug": "char",
+          "url": "/actions/char.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Explosion",
+          "slug": "explosion",
+          "url": "/actions/explosion.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage"
+          ]
+        }
+      ],
+      "perks": []
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 47331,
+    "monster_component_path_id": 328351
+  }
+}

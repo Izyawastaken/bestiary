@@ -1,0 +1,193 @@
+{
+  "id": 1647,
+  "monster_id": 29,
+  "name": "Serket",
+  "slug": "serket",
+  "url": "/monsters/serket.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Earth",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Poison",
+      "slug": "poison",
+      "url": "/types/poison.json",
+      "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn."
+    },
+    {
+      "name": "Shield",
+      "slug": "shield",
+      "url": "/types/shield.json",
+      "description": "This Type focuses on protecting allies through Shielding, which can prevent Corruption."
+    },
+    {
+      "name": "Force",
+      "slug": "force",
+      "url": "/types/force.json",
+      "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+    }
+  ],
+  "base_stats": {
+    "max_health": 35,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "water",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Judgement",
+      "slug": "judgement",
+      "url": "/traits/judgement.json",
+      "description": "Whenever one or more {Shielded} allies get [attacked]: Triggers {Poison} on the enemy and applies {Force} to the attacked allies."
+    },
+    "start_actions": [
+      {
+        "name": "Foul Shield",
+        "slug": "foul-shield",
+        "url": "/actions/foul-shield.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionShield",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Crystal Smash",
+        "slug": "crystal-smash",
+        "url": "/actions/crystal-smash.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Shield Generator",
+      "slug": "shield-generator",
+      "url": "/perks/shield-generator.json",
+      "description": "At the start of your turn: {Shields} self for {1}.",
+      "multiplier": 2.0
+    },
+    {
+      "name": "Crit Damage Bonus",
+      "slug": "crit-damage-bonus",
+      "url": "/perks/crit-damage-bonus.json",
+      "description": "Increases damage of each {Critical Hit} by {0}.",
+      "multiplier": 2.0
+    },
+    {
+      "name": "Defense",
+      "slug": "defense",
+      "url": "/perks/defense.json",
+      "description": "Reduces damage of each incoming [Hit] by {0}.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": 40,
+      "elements": [
+        "Earth",
+        "Water"
+      ],
+      "types": [
+        {
+          "name": "Poison",
+          "slug": "poison",
+          "url": "/types/poison.json",
+          "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn."
+        },
+        {
+          "name": "Weakness",
+          "slug": "weakness",
+          "url": "/types/weakness.json",
+          "description": "This Type focuses on Weakness stacks, which can come in clutch to prevent damage from big enemy attacks."
+        },
+        {
+          "name": "Force",
+          "slug": "force",
+          "url": "/types/force.json",
+          "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+        }
+      ],
+      "signature_trait": {
+        "name": "Judgement Shifted",
+        "slug": "judgement-shifted",
+        "url": "/traits/judgement-shifted.json",
+        "description": "Whenever an enemy with {Weakness} [attacks]: Triggers {Poison} on the enemy and applies {Force} to the attacked allies."
+      },
+      "start_actions": [
+        {
+          "name": "Toxic Slash",
+          "slug": "toxic-slash",
+          "url": "/actions/toxic-slash.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Deluge Strike",
+          "slug": "deluge-strike",
+          "url": "/actions/deluge-strike.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff",
+            "ActionDelugeStrike"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Initial Poison",
+          "slug": "initial-poison",
+          "url": "/perks/initial-poison.json",
+          "description": "At the start of combat: Applies {1} {Poison} to a random enemy.",
+          "multiplier": 3.0
+        },
+        {
+          "name": "Crit Damage Bonus",
+          "slug": "crit-damage-bonus",
+          "url": "/perks/crit-damage-bonus.json",
+          "description": "Increases damage of each {Critical Hit} by {0}.",
+          "multiplier": 2.0
+        },
+        {
+          "name": "Defense",
+          "slug": "defense",
+          "url": "/perks/defense.json",
+          "description": "Reduces damage of each incoming [Hit] by {0}.",
+          "multiplier": 1.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 104159,
+    "monster_component_path_id": 348151
+  }
+}

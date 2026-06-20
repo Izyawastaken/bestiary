@@ -1,0 +1,187 @@
+{
+  "id": 1318,
+  "monster_id": 10,
+  "name": "Wyrmling",
+  "slug": "wyrmling",
+  "url": "/monsters/wyrmling.json",
+  "description": null,
+  "main_type": "support",
+  "elements": [
+    "Fire",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Heal",
+      "slug": "heal",
+      "url": "/types/heal.json",
+      "description": "This Type focuses on healing allies and providing strong utility effects through healing."
+    },
+    {
+      "name": "Aether",
+      "slug": "aether",
+      "url": "/types/aether.json",
+      "description": "This Type focuses on generating Aether and also provides you with strong options to utilize excess Aether."
+    },
+    {
+      "name": "Power",
+      "slug": "power",
+      "url": "/types/power.json",
+      "description": "This Type focuses on Power stacks, which can build up to huge raw damage the longer the fight goes on."
+    }
+  ],
+  "base_stats": {
+    "max_health": 35,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "water",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Gift Of The Wyrm",
+      "slug": "gift-of-the-wyrm",
+      "url": "/traits/gift-of-the-wyrm.json",
+      "description": "{On Support Action}: Applies {Temporary Power} to self.\n{On Attack}: Transfers all {Power} and {Temporary Power} stacks to every other ally."
+    },
+    "start_actions": [
+      {
+        "name": "Fire Dash",
+        "slug": "fire-dash",
+        "url": "/actions/fire-dash.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage"
+        ]
+      },
+      {
+        "name": "Breeze",
+        "slug": "breeze",
+        "url": "/actions/breeze.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionHeal",
+          "ActionGenerateAether"
+        ]
+      }
+    ],
+    "elite_trait": {
+      "name": "Breeze",
+      "slug": "breeze",
+      "url": "/traits/breeze.json",
+      "description": null
+    }
+  },
+  "perks": [
+    {
+      "name": "Aether",
+      "slug": "aether",
+      "url": "/perks/aether.json",
+      "description": "At the start of your turn: Generates {0} additional [Aether] semi-randomly, preferring [Aether] this monster is missing for any of their {Actions}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Evasion",
+      "slug": "evasion",
+      "url": "/perks/evasion.json",
+      "description": "Grants a {0%} chance to evade each incoming [Hit].",
+      "multiplier": 15.0
+    },
+    {
+      "name": "Heal Bonus",
+      "slug": "heal-bonus",
+      "url": "/perks/heal-bonus.json",
+      "description": "Increases healing of each heal by {0}.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": 40,
+      "elements": [],
+      "types": [
+        {
+          "name": "Heal",
+          "slug": "heal",
+          "url": "/types/heal.json",
+          "description": "This Type focuses on healing allies and providing strong utility effects through healing."
+        },
+        {
+          "name": "Force",
+          "slug": "force",
+          "url": "/types/force.json",
+          "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+        },
+        {
+          "name": "Power",
+          "slug": "power",
+          "url": "/types/power.json",
+          "description": "This Type focuses on Power stacks, which can build up to huge raw damage the longer the fight goes on."
+        }
+      ],
+      "signature_trait": null,
+      "start_actions": [
+        {
+          "name": "Fire Dash",
+          "slug": "fire-dash",
+          "url": "/actions/fire-dash.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage"
+          ]
+        },
+        {
+          "name": "Holy Breath",
+          "slug": "holy-breath",
+          "url": "/actions/holy-breath.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionHeal",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Initial Force",
+          "slug": "initial-force",
+          "url": "/perks/initial-force.json",
+          "description": "At the start of combat: Applies {1} {Force} to self.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Evasion",
+          "slug": "evasion",
+          "url": "/perks/evasion.json",
+          "description": "Grants a {0%} chance to evade each incoming [Hit].",
+          "multiplier": 15.0
+        },
+        {
+          "name": "Heal Bonus",
+          "slug": "heal-bonus",
+          "url": "/perks/heal-bonus.json",
+          "description": "Increases healing of each heal by {0}.",
+          "multiplier": 1.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 47336,
+    "monster_component_path_id": 328355
+  }
+}

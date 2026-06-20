@@ -1,0 +1,18 @@
+{
+  "name": "Vampirism",
+  "slug": "vampirism",
+  "url": "/traits/vampirism.json",
+  "id": 1172,
+  "kind": "trait",
+  "name_key": "Vampirism",
+  "description": "{Terror} on enemies deals {0;0} more damage and heals the attacker for {1;0%} of the damage of the hit, rounded up.",
+  "description_key": "{Terror} on enemies deals {0;0} more damage and heals the attacker for {1;0%} of the damage of the hit, rounded up.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 100478
+  }
+}

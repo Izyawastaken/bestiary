@@ -1,0 +1,18 @@
+{
+  "name": "Fearless Shifted",
+  "slug": "fearless-shifted",
+  "url": "/traits/fearless-shifted.json",
+  "id": 1585,
+  "kind": "trait",
+  "name_key": "Fearless",
+  "description": "While this monster has {0} or more {Power}, it evades the first [Hit] of each enemy [Attack] and has: \"{Retaliate}: Triggers a [2] x [1] [Earth]/[Fire] [Attack] against the enemy.\"",
+  "description_key": "While this monster has {0} or more {Power}, it evades the first [Hit] of each enemy [Attack] and has: “{Retaliate}: Triggers a [2] x [1] [Earth]/[Fire] [Attack] against the enemy.”",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": true,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55593
+  }
+}

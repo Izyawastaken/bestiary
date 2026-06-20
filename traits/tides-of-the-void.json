@@ -1,0 +1,18 @@
+{
+  "name": "Tides Of The Void",
+  "slug": "tides-of-the-void",
+  "url": "/traits/tides-of-the-void.json",
+  "id": 992,
+  "kind": "trait",
+  "name_key": "Tides of the Void",
+  "description": "Whenever an ally or enemy uses an {Action} of a certain element: Generates {Wild} [Aether]. The element is randomly chosen at the start of every round.",
+  "description_key": "Whenever an ally or enemy uses an {Action} of a certain element: Generates {Wild} [Aether]. The element is randomly chosen at the start of every round.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 28764
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": 1633,
+  "monster_id": 14,
+  "name": "Catzerker",
+  "slug": "catzerker",
+  "url": "/monsters/catzerker.json",
+  "description": null,
+  "main_type": "attacker",
+  "elements": [
+    "Fire",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Critical",
+      "slug": "critical",
+      "url": "/types/critical.json",
+      "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+    },
+    {
+      "name": "Regeneration",
+      "slug": "regeneration",
+      "url": "/types/regeneration.json",
+      "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+    },
+    {
+      "name": "Sidekick",
+      "slug": "sidekick",
+      "url": "/types/sidekick.json",
+      "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+    }
+  ],
+  "base_stats": {
+    "max_health": 35,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "earth",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Critical Mass",
+      "slug": "critical-mass",
+      "url": "/traits/critical-mass.json",
+      "description": "{On Crit}: {0;2%} chance to apply a {Random Buff} to self. \nWhenever this monster applies a buff: Heals the buffed monster for {1;1}."
+    },
+    "start_actions": [
+      {
+        "name": "Support",
+        "slug": "support",
+        "url": "/actions/support.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionApplyBuff",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Long Slash",
+        "slug": "long-slash",
+        "url": "/actions/long-slash.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Crit Chance",
+      "slug": "crit-chance",
+      "url": "/perks/crit-chance.json",
+      "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+      "multiplier": 25.0
+    },
+    {
+      "name": "Damage Modifier",
+      "slug": "damage-modifier",
+      "url": "/perks/damage-modifier.json",
+      "description": "Increases damage of each [Hit] by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Heal Bonus",
+      "slug": "heal-bonus",
+      "url": "/perks/heal-bonus.json",
+      "description": "Increases healing of each heal by {0}.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Fire",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Critical",
+          "slug": "critical",
+          "url": "/types/critical.json",
+          "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+        },
+        {
+          "name": "Force",
+          "slug": "force",
+          "url": "/types/force.json",
+          "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+        },
+        {
+          "name": "Sidekick",
+          "slug": "sidekick",
+          "url": "/types/sidekick.json",
+          "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+        }
+      ],
+      "signature_trait": null,
+      "start_actions": [
+        {
+          "name": "Tempering",
+          "slug": "tempering",
+          "url": "/actions/tempering.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Long Slash",
+          "slug": "long-slash",
+          "url": "/actions/long-slash.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Crit Chance",
+          "slug": "crit-chance",
+          "url": "/perks/crit-chance.json",
+          "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+          "multiplier": 25.0
+        },
+        {
+          "name": "Damage Modifier",
+          "slug": "damage-modifier",
+          "url": "/perks/damage-modifier.json",
+          "description": "Increases damage of each [Hit] by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Crit Damage Bonus",
+          "slug": "crit-damage-bonus",
+          "url": "/perks/crit-damage-bonus.json",
+          "description": "Increases damage of each {Critical Hit} by {0}.",
+          "multiplier": 2.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23150,
+    "monster_component_path_id": 338532
+  }
+}

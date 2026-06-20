@@ -1,0 +1,18 @@
+{
+  "name": "Feed The Void",
+  "slug": "feed-the-void",
+  "url": "/traits/feed-the-void.json",
+  "id": 1422,
+  "kind": "trait",
+  "name_key": "Feed the Void",
+  "description": "Gains {Aging}. When another allied {minion} dies: Generates {Wild} [Aether] and applies [X] {Terror} to the enemy with the lowest amount of {Terror}, where [X] is the amount of Age on this monster.",
+  "description_key": "Gains {Aging}. When another allied {minion} dies: Generates {Wild} [Aether] and applies [X] {Terror} to the enemy with the lowest amount of {Terror}, where [X] is the amount of Age on this monster.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 52429
+  }
+}

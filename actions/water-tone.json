@@ -1,0 +1,35 @@
+{
+  "name": "Water Tone",
+  "slug": "water-tone",
+  "url": "/actions/water-tone.json",
+  "id": 833,
+  "kind": "action",
+  "name_key": "Water Tone",
+  "description": null,
+  "description_key": null,
+  "description_status": "runtime_generated_from_action_modifiers",
+  "effect_components": [
+    "ActionConsumeBuff",
+    "ActionApplyBuff"
+  ],
+  "skill_type": "shared",
+  "types": [],
+  "cost": {
+    "fire": 0,
+    "water": 1,
+    "wind": 1,
+    "earth": 0,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "single_ally",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": true,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 107413
+  }
+}

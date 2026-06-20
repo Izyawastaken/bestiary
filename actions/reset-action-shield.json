@@ -1,0 +1,36 @@
+{
+  "name": "Reset Action Shield",
+  "slug": "reset-action-shield",
+  "url": "/actions/reset-action-shield.json",
+  "id": 1270,
+  "kind": "action",
+  "name_key": "Reset Action: Shield",
+  "description": null,
+  "description_key": null,
+  "description_status": "runtime_generated_from_action_modifiers",
+  "effect_components": [
+    "ActionModifyPoise",
+    "ActionGenerateAether",
+    "ActionShield"
+  ],
+  "skill_type": "shared",
+  "types": [],
+  "cost": {
+    "fire": 0,
+    "water": 0,
+    "wind": 0,
+    "earth": 0,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "self_or_owner",
+  "action_type": "default_action",
+  "animation_type": "cast_spell",
+  "free_action": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 35828
+  }
+}

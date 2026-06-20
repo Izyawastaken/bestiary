@@ -1,0 +1,36 @@
+{
+  "name": "Shifted Reaper",
+  "slug": "shifted-reaper",
+  "url": "/actions/shifted-reaper.json",
+  "id": 1825,
+  "kind": "action",
+  "name_key": "Reaper",
+  "description": "Choose one of three Actions",
+  "description_key": "Choose one of three Actions",
+  "description_status": "direct",
+  "effect_components": [
+    "ActionSubselection"
+  ],
+  "skill_type": "shared",
+  "types": [],
+  "cost": {
+    "fire": 0,
+    "water": 0,
+    "wind": 0,
+    "earth": 0,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [
+    "wild"
+  ],
+  "target_type": "self_or_owner",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 112767
+  }
+}

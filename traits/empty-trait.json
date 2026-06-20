@@ -1,0 +1,18 @@
+{
+  "name": "Empty Trait",
+  "slug": "empty-trait",
+  "url": "/traits/empty-trait.json",
+  "id": 1704,
+  "kind": "trait",
+  "name_key": "???",
+  "description": "This Monster has no Traits.",
+  "description_key": "This Monster has no Traits",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 119011
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Hexing Minions",
+  "slug": "hexing-minions",
+  "url": "/traits/hexing-minions.json",
+  "id": 1406,
+  "kind": "trait",
+  "name_key": "Hexing Minions",
+  "description": "{On Attack} from an allied {minion}, if the enemy has {C0} or more {Weakness}: It deals a {3} {Wild Damage} [Hit] to the enemy.",
+  "description_key": "{On Attack} from an allied {minion}, if the enemy has {C0} or more {Weakness}: It deals a {3} {Wild Damage} [Hit] to the enemy.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63121
+  }
+}

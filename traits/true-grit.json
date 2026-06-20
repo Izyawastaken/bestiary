@@ -1,0 +1,18 @@
+{
+  "name": "True Grit",
+  "slug": "true-grit",
+  "url": "/traits/true-grit.json",
+  "id": 1079,
+  "kind": "trait",
+  "name_key": "True Grit",
+  "description": "Whenever {Redirect} is applied to this monster: {Shields} self for {1}.",
+  "description_key": "Whenever {Redirect} is applied to this monster: {Shields} self for {1}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 119019
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Warlock Party",
+  "slug": "warlock-party",
+  "url": "/traits/warlock-party.json",
+  "id": 827,
+  "kind": "trait",
+  "name_key": "Warlock Party",
+  "description": "{On Support Action from any ally}: Applies {1} {Weakness} to the enemy with the lowest amount of {Weakness}.",
+  "description_key": "{On Support Action from any ally}: Applies {1} {Weakness} to the enemy with the lowest amount of {Weakness}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 37264
+  }
+}

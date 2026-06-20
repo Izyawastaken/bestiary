@@ -1,0 +1,18 @@
+{
+  "name": "Nurture",
+  "slug": "nurture",
+  "url": "/traits/nurture.json",
+  "id": 1503,
+  "kind": "trait",
+  "name_key": "Nurture",
+  "description": "{On Dedicated Support Action}: Applies {0;1} {Essence} to each allied {Minion}. Then heals each ally equal to the {Essence} of their {Minions}.",
+  "description_key": "{On Dedicated Support Action}: Applies {0;1} {Essence} to each allied {Minion}. Then heals each ally equal to the {Essence} of their {Minions}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 77118
+  }
+}

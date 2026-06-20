@@ -1,0 +1,18 @@
+{
+  "name": "Vigorous Edge",
+  "slug": "vigorous-edge",
+  "url": "/traits/vigorous-edge.json",
+  "id": 819,
+  "kind": "trait",
+  "name_key": "Vigorous Edge",
+  "description": "Your allies gain +{0%} {Crit Chance} for every {Regeneration} stack on them. Each {Attack} consumes [1] {Regeneration}.",
+  "description_key": "Your allies gain +{0%} {Crit Chance} for every {Regeneration} stack on them. Each {Attack} consumes [1] {Regeneration}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 81988
+  }
+}

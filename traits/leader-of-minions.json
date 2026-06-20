@@ -1,0 +1,18 @@
+{
+  "name": "Leader Of Minions",
+  "slug": "leader-of-minions",
+  "url": "/traits/leader-of-minions.json",
+  "id": 1414,
+  "kind": "trait",
+  "name_key": "Leader of Minions",
+  "description": "{On Attack}: Allied {minions} gain +{0} {Damage}, +{1} {Healing}, and +{2} {Shielding} until end of turn. Can stack.",
+  "description_key": "{On Attack}: Allied {minions} gain {Damage} +{0}, {Healing} +{1}, and {Shielding} +{2} until end of turn.",
+  "sidenote_key": "Can stack.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63123
+  }
+}

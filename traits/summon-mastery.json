@@ -1,0 +1,18 @@
+{
+  "name": "Summon Mastery",
+  "slug": "summon-mastery",
+  "url": "/traits/summon-mastery.json",
+  "id": 1402,
+  "kind": "trait",
+  "name_key": "Summon Mastery",
+  "description": "{Minion Damage} +{1;0}. \n{Minion Limit} +{0}.",
+  "description_key": "{Minion Damage} +{1;0}. \n{Minion Limit} +{0}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63114
+  }
+}

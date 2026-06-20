@@ -1,0 +1,18 @@
+{
+  "name": "Age Of Fire",
+  "slug": "age-of-fire",
+  "url": "/traits/age-of-fire.json",
+  "id": 1103,
+  "kind": "trait",
+  "name_key": "Age of Fire",
+  "description": "Gains {Aging}. For every {0} {Age}: Applies {Burn} stacks to all enemies equal to half of the amount of {Age} stacks on this monster.",
+  "description_key": "Gains {Aging}. For every {0} {Age}: Applies {Burn} stacks to all enemies equal to half of the amount of {Age} stacks on this monster.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 33064
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Awaken Shifted",
+  "slug": "awaken-shifted",
+  "url": "/actions/awaken-shifted.json",
+  "id": 1827,
+  "kind": "action",
+  "name_key": "Awaken",
+  "description": null,
+  "description_key": null,
+  "description_status": "runtime_generated_from_action_modifiers",
+  "effect_components": [
+    "ActionAwaken"
+  ],
+  "skill_type": "shared",
+  "types": [],
+  "cost": {
+    "fire": 2,
+    "water": 0,
+    "wind": 2,
+    "earth": 0,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "single_enemy",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": true,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 69875
+  }
+}

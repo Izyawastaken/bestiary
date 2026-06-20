@@ -1,0 +1,18 @@
+{
+  "name": "Elemental Generator Wild",
+  "slug": "elemental-generator-wild",
+  "url": "/perks/elemental-generator-wild.json",
+  "id": 1563,
+  "kind": "perk",
+  "name_key": "Wild Generator",
+  "short_name": "Wild Gen.",
+  "short_name_key": "Wild Gen.",
+  "description": "{Basic Attacks} generate {0} additional {Wild} [Aether].",
+  "description_key": "{Basic Attacks} generate {0} additional {Wild} [Aether].",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23952
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Beacon",
+  "slug": "beacon",
+  "url": "/traits/beacon.json",
+  "id": 1108,
+  "kind": "trait",
+  "name_key": "Beacon",
+  "description": "Whenever one or more {Regeneration} stacks are consumed by an ally: Consumes a {Burn} stack on a random enemy to apply another {Regeneration} stack to the ally.",
+  "description_key": "Whenever one or more {Regeneration} stacks are consumed by an ally: Consumes a {Burn} stack on a random enemy to apply another {Regeneration} stack to the ally.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 119018
+  }
+}

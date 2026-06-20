@@ -1,0 +1,18 @@
+{
+  "name": "Tyrant",
+  "slug": "tyrant",
+  "url": "/traits/tyrant.json",
+  "id": 1815,
+  "kind": "trait",
+  "name_key": "Tyrant",
+  "description": "At the start of your turn: {Shields} this monster for {1} for every enemy with {3} or more {Terror}. At the end of your turn: Applies [1] {Terror} to each enemy for every {1;0} {Shield} on this monster.",
+  "description_key": "At the start of your turn: {Shields} this monster for {1} for every enemy with {3} or more {Terror}. At the end of your turn: Applies [1] {Terror} to each enemy for every {1;0} {Shield} on this monster.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 33065
+  }
+}

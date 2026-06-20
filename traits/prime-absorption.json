@@ -1,0 +1,18 @@
+{
+  "name": "Prime Absorption",
+  "slug": "prime-absorption",
+  "url": "/traits/prime-absorption.json",
+  "id": 1098,
+  "kind": "trait",
+  "name_key": "Prime Absorption",
+  "description": "For every {0} damage absorbed by {Shields} on allies: Applies {Power} to the ally with the lowest amount of {Power}.",
+  "description_key": "For every {0} damage absorbed by {Shields} on allies: Applies {Power} to the ally with the lowest amount of {Power}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 114169
+  }
+}

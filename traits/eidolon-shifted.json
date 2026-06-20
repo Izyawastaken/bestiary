@@ -1,0 +1,18 @@
+{
+  "name": "Eidolon Shifted",
+  "slug": "eidolon-shifted",
+  "url": "/traits/eidolon-shifted.json",
+  "id": 1812,
+  "kind": "trait",
+  "name_key": "Eidolon",
+  "description": "Whenever a [buff] on another ally gets consumed, except for [Redirect] or [Cooking]: Stores a dormant copy of that [buff] on [Eidolon], up to a limit of {0}. [Awaken] can be used once this limit is reached.",
+  "description_key": "Whenever a [buff] on another ally gets consumed, except for [Redirect] or [Cooking]: Stores a dormant copy of that [buff] on [Eidolon], up to a limit of {0}. [Awaken] can be used once this limit is reached.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": true,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 98057
+  }
+}

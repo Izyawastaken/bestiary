@@ -1,0 +1,18 @@
+{
+  "name": "Initial Affliction",
+  "slug": "initial-affliction",
+  "url": "/perks/initial-affliction.json",
+  "id": 1528,
+  "kind": "perk",
+  "name_key": "Initial Affliction",
+  "short_name": "Initial Affl.",
+  "short_name_key": "Initial Affl.",
+  "description": "At the start of combat: Applies {1} {Affliction} to self and to a random enemy.",
+  "description_key": "At the start of combat: Applies {1} {Affliction} to self and to a random enemy.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23947
+  }
+}

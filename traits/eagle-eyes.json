@@ -1,0 +1,18 @@
+{
+  "name": "Eagle Eyes",
+  "slug": "eagle-eyes",
+  "url": "/traits/eagle-eyes.json",
+  "id": 578,
+  "kind": "trait",
+  "name_key": "Eagle Eyes",
+  "description": "This monster can copy the last {0} enemy {Actions} and use them once. \n{On Copied Action}: {Purges} the same amounts and elements of [Aether] as were spent on the {Action}.",
+  "description_key": "This monster can copy the last {0} enemy {Actions} and use them once. \n{On Copied Action}: {Purges} the same amounts and elements of [Aether] as were spent on the {Action}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55594
+  }
+}

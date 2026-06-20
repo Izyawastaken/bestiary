@@ -1,0 +1,13 @@
+{
+  "name": "Heal",
+  "slug": "heal",
+  "description": "This Type focuses on healing allies and providing strong utility effects through healing.",
+  "description_key": "This Type focuses on healing allies and providing strong utility effects through healing.",
+  "required_to_learn_actions": false,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55415
+  }
+}

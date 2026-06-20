@@ -1,0 +1,18 @@
+{
+  "name": "Toxic Earth",
+  "slug": "toxic-earth",
+  "url": "/traits/toxic-earth.json",
+  "id": 537,
+  "kind": "trait",
+  "name_key": "Toxic Earth",
+  "description": "{On Earth Action from any ally}: Applies {Poison} to each enemy.",
+  "description_key": "{On Earth Action from any ally}: Applies {Poison} to each enemy.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 54033
+  }
+}

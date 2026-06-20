@@ -1,0 +1,18 @@
+{
+  "name": "Incubation",
+  "slug": "incubation",
+  "url": "/traits/incubation.json",
+  "id": 807,
+  "kind": "trait",
+  "name_key": "Incubation",
+  "description": "{Poison} no longer triggers at the start of turn. {Poison} damage is doubled. This applies to both allies and enemies.",
+  "description_key": "{Poison} no longer triggers at the start of turn. {Poison} damage is doubled.",
+  "sidenote_key": "This applies to both allies and enemies.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 57765
+  }
+}

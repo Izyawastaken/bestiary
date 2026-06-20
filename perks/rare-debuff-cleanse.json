@@ -1,0 +1,18 @@
+{
+  "name": "Rare Debuff Cleanse",
+  "slug": "rare-debuff-cleanse",
+  "url": "/perks/rare-debuff-cleanse.json",
+  "id": 1287,
+  "kind": "perk",
+  "name_key": "Debuff Cleanse",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "At the start of your turn: Cleanses {1} debuff from this monster.",
+  "description_key": "At the start of your turn: Cleanses {1} debuff from this monster.",
+  "perk_tag": 0,
+  "perk_type": 1,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24022
+  }
+}

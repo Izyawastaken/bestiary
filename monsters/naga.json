@@ -1,0 +1,192 @@
+{
+  "id": 417,
+  "monster_id": 24,
+  "name": "Naga",
+  "slug": "naga",
+  "url": "/monsters/naga.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Water",
+    "Fire"
+  ],
+  "types": [
+    {
+      "name": "Tank",
+      "slug": "tank",
+      "url": "/types/tank.json",
+      "description": "This Type focuses on protecting other allies and retaliating against enemies."
+    },
+    {
+      "name": "Shield",
+      "slug": "shield",
+      "url": "/types/shield.json",
+      "description": "This Type focuses on protecting allies through Shielding, which can prevent Corruption."
+    },
+    {
+      "name": "Force",
+      "slug": "force",
+      "url": "/types/force.json",
+      "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+    }
+  ],
+  "base_stats": {
+    "max_health": 40,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "wind",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Fearless",
+      "slug": "fearless",
+      "url": "/traits/fearless.json",
+      "description": "While this monster has {0} or more {Force}, it evades the first [Hit] of each enemy [Attack] and has: \"{Retaliate}: Triggers a [2] x [4] [Fire]/[Water] [Attack] against the enemy.\""
+    },
+    "start_actions": [
+      {
+        "name": "Fiery Stabs",
+        "slug": "fiery-stabs",
+        "url": "/actions/fiery-stabs.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Aquatic Armor",
+        "slug": "aquatic-armor",
+        "url": "/actions/aquatic-armor.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionShield",
+          "ActionApplyBuff"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Crit Damage Bonus",
+      "slug": "crit-damage-bonus",
+      "url": "/perks/crit-damage-bonus.json",
+      "description": "Increases damage of each {Critical Hit} by {0}.",
+      "multiplier": 2.0
+    },
+    {
+      "name": "Shield Generator",
+      "slug": "shield-generator",
+      "url": "/perks/shield-generator.json",
+      "description": "At the start of your turn: {Shields} self for {1}.",
+      "multiplier": 3.0
+    },
+    {
+      "name": "Initial Force",
+      "slug": "initial-force",
+      "url": "/perks/initial-force.json",
+      "description": "At the start of combat: Applies {1} {Force} to self.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": 35,
+      "elements": [
+        "Earth",
+        "Fire"
+      ],
+      "types": [
+        {
+          "name": "Tank",
+          "slug": "tank",
+          "url": "/types/tank.json",
+          "description": "This Type focuses on protecting other allies and retaliating against enemies."
+        },
+        {
+          "name": "Shield",
+          "slug": "shield",
+          "url": "/types/shield.json",
+          "description": "This Type focuses on protecting allies through Shielding, which can prevent Corruption."
+        },
+        {
+          "name": "Power",
+          "slug": "power",
+          "url": "/types/power.json",
+          "description": "This Type focuses on Power stacks, which can build up to huge raw damage the longer the fight goes on."
+        }
+      ],
+      "signature_trait": {
+        "name": "Fearless Shifted",
+        "slug": "fearless-shifted",
+        "url": "/traits/fearless-shifted.json",
+        "description": "While this monster has {0} or more {Power}, it evades the first [Hit] of each enemy [Attack] and has: \"{Retaliate}: Triggers a [2] x [1] [Earth]/[Fire] [Attack] against the enemy.\""
+      },
+      "start_actions": [
+        {
+          "name": "Mineralize",
+          "slug": "mineralize",
+          "url": "/actions/mineralize.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionShield",
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Molten Stabs",
+          "slug": "molten-stabs",
+          "url": "/actions/molten-stabs.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Damage Modifier",
+          "slug": "damage-modifier",
+          "url": "/perks/damage-modifier.json",
+          "description": "Increases damage of each [Hit] by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Shield Generator",
+          "slug": "shield-generator",
+          "url": "/perks/shield-generator.json",
+          "description": "At the start of your turn: {Shields} self for {1}.",
+          "multiplier": 3.0
+        },
+        {
+          "name": "Initial Temporary Power",
+          "slug": "initial-temporary-power",
+          "url": "/perks/initial-temporary-power.json",
+          "description": "At the start of combat: Applies {1} {temporary Power} to self.",
+          "multiplier": 1.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 104156,
+    "monster_component_path_id": 348148
+  }
+}

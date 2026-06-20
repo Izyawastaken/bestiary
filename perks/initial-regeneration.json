@@ -1,0 +1,18 @@
+{
+  "name": "Initial Regeneration",
+  "slug": "initial-regeneration",
+  "url": "/perks/initial-regeneration.json",
+  "id": 646,
+  "kind": "perk",
+  "name_key": "Initial Regeneration",
+  "short_name": "Initial Reg.",
+  "short_name_key": "Initial Reg.",
+  "description": "At the start of combat: Applies {1} {Regeneration} to self.",
+  "description_key": "At the start of combat: Applies {1} {Regeneration} to self.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23987
+  }
+}

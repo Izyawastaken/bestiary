@@ -1,0 +1,18 @@
+{
+  "name": "Concealed",
+  "slug": "concealed",
+  "url": "/traits/concealed.json",
+  "id": 1173,
+  "kind": "trait",
+  "name_key": "Concealed",
+  "description": "At the start of combat and {on Dedicated Support Action}: Applies {1} {Dodge} to self and {Shields} each ally for {2;1}.",
+  "description_key": "At the start of combat and {on Dedicated Support Action}: Applies {1} {Dodge} to self and {Shields} each ally for {2;1}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 107233
+  }
+}

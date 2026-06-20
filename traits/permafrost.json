@@ -1,0 +1,18 @@
+{
+  "name": "Permafrost",
+  "slug": "permafrost",
+  "url": "/traits/permafrost.json",
+  "id": 1070,
+  "kind": "trait",
+  "name_key": "Permafrost",
+  "description": "Instead of {Shields} on allies vanishing at the start of your turn, half of all {Shields} are retained, rounded up.",
+  "description_key": "Instead of {Shields} on allies vanishing at the start of your turn, half of all {Shields} are retained, rounded up.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 56628
+  }
+}

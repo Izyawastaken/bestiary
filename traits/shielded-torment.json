@@ -1,0 +1,18 @@
+{
+  "name": "Shielded Torment",
+  "slug": "shielded-torment",
+  "url": "/traits/shielded-torment.json",
+  "id": 872,
+  "kind": "trait",
+  "name_key": "Shielded Torment",
+  "description": "At the end of your turn: {Shields} self for {1} for every debuff stack on it.",
+  "description_key": "At the end of your turn: {Shields} self for {1} for every debuff stack on it.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 118249
+  }
+}

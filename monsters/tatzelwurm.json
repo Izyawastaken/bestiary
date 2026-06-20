@@ -1,0 +1,186 @@
+{
+  "id": 1007,
+  "monster_id": 6,
+  "name": "Tatzelwurm",
+  "slug": "tatzelwurm",
+  "url": "/monsters/tatzelwurm.json",
+  "description": null,
+  "main_type": "attacker",
+  "elements": [
+    "Earth",
+    "Fire"
+  ],
+  "types": [
+    {
+      "name": "Critical",
+      "slug": "critical",
+      "url": "/types/critical.json",
+      "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+    },
+    {
+      "name": "Regeneration",
+      "slug": "regeneration",
+      "url": "/types/regeneration.json",
+      "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+    },
+    {
+      "name": "Poison",
+      "slug": "poison",
+      "url": "/types/poison.json",
+      "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn."
+    }
+  ],
+  "base_stats": {
+    "max_health": 30,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "water",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Primevel Blight",
+      "slug": "primevel-blight",
+      "url": "/traits/primevel-blight.json",
+      "description": "{On Crit}: Applies {Poison}. \nThis monster gains +{0%} {Crit Chance} for every {Poison} stack on enemies."
+    },
+    "start_actions": [
+      {
+        "name": "Toxic Slash",
+        "slug": "toxic-slash",
+        "url": "/actions/toxic-slash.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Fire Claws",
+        "slug": "fire-claws",
+        "url": "/actions/fire-claws.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Crit Chance",
+      "slug": "crit-chance",
+      "url": "/perks/crit-chance.json",
+      "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+      "multiplier": 25.0
+    },
+    {
+      "name": "Poison Damage Bonus",
+      "slug": "poison-damage-bonus",
+      "url": "/perks/poison-damage-bonus.json",
+      "description": "Increases damage of {Poison} against enemies by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Additional Hit",
+      "slug": "additional-hit",
+      "url": "/perks/additional-hit.json",
+      "description": "{On Attack}: Deals an additional {3} damage [Hit].",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Earth",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Critical",
+          "slug": "critical",
+          "url": "/types/critical.json",
+          "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+        },
+        {
+          "name": "Dodge",
+          "slug": "dodge",
+          "url": "/types/dodge.json",
+          "description": "This Type focuses on Dodge stacks, allowing allies to avoid taking damage from enemy Attacks."
+        },
+        {
+          "name": "Poison",
+          "slug": "poison",
+          "url": "/types/poison.json",
+          "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn."
+        }
+      ],
+      "signature_trait": null,
+      "start_actions": [
+        {
+          "name": "Toxic Slash",
+          "slug": "toxic-slash",
+          "url": "/actions/toxic-slash.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Flurry",
+          "slug": "flurry",
+          "url": "/actions/flurry.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Crit Chance",
+          "slug": "crit-chance",
+          "url": "/perks/crit-chance.json",
+          "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+          "multiplier": 25.0
+        },
+        {
+          "name": "Evasion",
+          "slug": "evasion",
+          "url": "/perks/evasion.json",
+          "description": "Grants a {0%} chance to evade each incoming [Hit].",
+          "multiplier": 15.0
+        },
+        {
+          "name": "Poison Damage Bonus",
+          "slug": "poison-damage-bonus",
+          "url": "/perks/poison-damage-bonus.json",
+          "description": "Increases damage of {Poison} against enemies by {0}.",
+          "multiplier": 1.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 43633,
+    "monster_component_path_id": 326898
+  }
+}

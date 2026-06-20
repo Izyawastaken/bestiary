@@ -1,0 +1,18 @@
+{
+  "name": "On Hit Apply Poison",
+  "slug": "on-hit-apply-poison",
+  "url": "/perks/on-hit-apply-poison.json",
+  "id": 1352,
+  "kind": "perk",
+  "name_key": "Poison Hit",
+  "short_name": "Poison Hit",
+  "short_name_key": "Poison Hit",
+  "description": "{On Hit}: {2%} chance to apply {Poison}.",
+  "description_key": "{On Hit}: {2%} chance to apply {Poison}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23968
+  }
+}

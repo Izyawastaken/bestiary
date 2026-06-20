@@ -1,0 +1,18 @@
+{
+  "name": "Dread And Gore",
+  "slug": "dread-and-gore",
+  "url": "/traits/dread-and-gore.json",
+  "id": 1730,
+  "kind": "trait",
+  "name_key": "Dread and Gore",
+  "description": "Whenever {Terror} stacks are consumed on an enemy: Applies {1} {Bleed} for every {0} {Terror} stacks consumed. Whenever {Bleed} stacks are consumed on an enemy: Applies {1;1} {Terror} for every {1;0} {Bleed} stacks consumed.",
+  "description_key": "Whenever {Terror} stacks are consumed on an enemy: Applies {1} {Bleed} for every {0} {Terror} stacks consumed. Whenever {Bleed} stacks are consumed on an enemy: Applies {1;1} Terror for every {1;0} {Bleed} stacks consumed.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 27280
+  }
+}

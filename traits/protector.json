@@ -1,0 +1,18 @@
+{
+  "name": "Protector",
+  "slug": "protector",
+  "url": "/traits/protector.json",
+  "id": 888,
+  "kind": "trait",
+  "name_key": "Protector",
+  "description": "As long as this monster has {Redirect}, allies gain +{0;0} {Defense} and +{1;0} {Shielding}.",
+  "description_key": "As long as this monster has {Redirect}, allies gain +{0;0} {Defense} and +{1;0} {Shielding}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 69209
+  }
+}

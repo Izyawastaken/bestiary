@@ -1,0 +1,197 @@
+{
+  "id": 428,
+  "monster_id": 13,
+  "name": "Ravager",
+  "slug": "ravager",
+  "url": "/monsters/ravager.json",
+  "description": null,
+  "main_type": "attacker",
+  "elements": [
+    "Water",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Critical",
+      "slug": "critical",
+      "url": "/types/critical.json",
+      "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+    },
+    {
+      "name": "Dodge",
+      "slug": "dodge",
+      "url": "/types/dodge.json",
+      "description": "This Type focuses on Dodge stacks, allowing allies to avoid taking damage from enemy Attacks."
+    },
+    {
+      "name": "Terror",
+      "slug": "terror",
+      "url": "/types/terror.json",
+      "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise."
+    }
+  ],
+  "base_stats": {
+    "max_health": 40,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "fire",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [
+      {
+        "element": "any",
+        "hits": 10.0
+      }
+    ],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Cursed Blood",
+      "slug": "cursed-blood",
+      "url": "/traits/cursed-blood.json",
+      "description": "For every {1} [Critical] or {Wild damage} dealt by allies: Applies {0} {Bleed} to target enemy."
+    },
+    "start_actions": [
+      {
+        "name": "Mist",
+        "slug": "mist",
+        "url": "/actions/mist.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Long Slash",
+        "slug": "long-slash",
+        "url": "/actions/long-slash.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      }
+    ],
+    "elite_trait": {
+      "name": "Critical Aether",
+      "slug": "critical-aether",
+      "url": "/traits/critical-aether.json",
+      "description": "On every {0} [Crits]: Generates {Wild} [Aether]."
+    }
+  },
+  "perks": [
+    {
+      "name": "Crit Chance",
+      "slug": "crit-chance",
+      "url": "/perks/crit-chance.json",
+      "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+      "multiplier": 20.0
+    },
+    {
+      "name": "Evasion",
+      "slug": "evasion",
+      "url": "/perks/evasion.json",
+      "description": "Grants a {0%} chance to evade each incoming [Hit].",
+      "multiplier": 15.0
+    },
+    {
+      "name": "Crit Damage Bonus",
+      "slug": "crit-damage-bonus",
+      "url": "/perks/crit-damage-bonus.json",
+      "description": "Increases damage of each {Critical Hit} by {0}.",
+      "multiplier": 2.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Fire",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Critical",
+          "slug": "critical",
+          "url": "/types/critical.json",
+          "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+        },
+        {
+          "name": "Sidekick",
+          "slug": "sidekick",
+          "url": "/types/sidekick.json",
+          "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+        },
+        {
+          "name": "Terror",
+          "slug": "terror",
+          "url": "/types/terror.json",
+          "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise."
+        }
+      ],
+      "signature_trait": null,
+      "start_actions": [
+        {
+          "name": "Char",
+          "slug": "char",
+          "url": "/actions/char.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Aerial Strike",
+          "slug": "aerial-strike",
+          "url": "/actions/aerial-strike.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Crit Chance",
+          "slug": "crit-chance",
+          "url": "/perks/crit-chance.json",
+          "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+          "multiplier": 20.0
+        },
+        {
+          "name": "Sidekick Damage Bonus",
+          "slug": "sidekick-damage-bonus",
+          "url": "/perks/sidekick-damage-bonus.json",
+          "description": "Increases damage of {Sidekick} on allies by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Crit Damage Bonus",
+          "slug": "crit-damage-bonus",
+          "url": "/perks/crit-damage-bonus.json",
+          "description": "Increases damage of each {Critical Hit} by {0}.",
+          "multiplier": 2.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 30655,
+    "monster_component_path_id": 341267
+  }
+}

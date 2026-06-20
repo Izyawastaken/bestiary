@@ -1,0 +1,18 @@
+{
+  "name": "Heal Bonus",
+  "slug": "heal-bonus",
+  "url": "/perks/heal-bonus.json",
+  "id": 628,
+  "kind": "perk",
+  "name_key": "Healing",
+  "short_name": "Healing",
+  "short_name_key": "Healing",
+  "description": "Increases healing of each heal by {0}.",
+  "description_key": "Increases healing of each heal by {0}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24026
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Auto Heal",
+  "slug": "auto-heal",
+  "url": "/traits/auto-heal.json",
+  "id": 528,
+  "kind": "trait",
+  "name_key": "Auto Heal",
+  "description": "{On Attack}: Heals the ally with the lowest health by {2} x {1}.",
+  "description_key": "{On Attack}: Heals the ally with the lowest health by {2} x {1}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 111011
+  }
+}

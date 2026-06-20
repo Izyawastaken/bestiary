@@ -1,0 +1,18 @@
+{
+  "name": "Tactical Shields",
+  "slug": "tactical-shields",
+  "url": "/traits/tactical-shields.json",
+  "id": 1083,
+  "kind": "trait",
+  "name_key": "Tactical Shields",
+  "description": "Allies with [7] or more {Shield} gain +{1} {Damage} and +{1;0%} {Crit Chance}.",
+  "description_key": "Allies with [7] or more {Shield} gain +{1} {Damage} and +{1;0%} {Crit Chance}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 77961
+  }
+}

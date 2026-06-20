@@ -1,0 +1,160 @@
+{
+  "count": 31,
+  "results": [
+    {
+      "name": "Ammit",
+      "slug": "ammit",
+      "url": "/monsters/ammit.json"
+    },
+    {
+      "name": "Catzerker",
+      "slug": "catzerker",
+      "url": "/monsters/catzerker.json"
+    },
+    {
+      "name": "Cherufe",
+      "slug": "cherufe",
+      "url": "/monsters/cherufe.json"
+    },
+    {
+      "name": "Cockatrice",
+      "slug": "cockatrice",
+      "url": "/monsters/cockatrice.json"
+    },
+    {
+      "name": "Dark Elder",
+      "slug": "dark-elder",
+      "url": "/monsters/dark-elder.json"
+    },
+    {
+      "name": "Djinn",
+      "slug": "djinn",
+      "url": "/monsters/djinn.json"
+    },
+    {
+      "name": "Domovoy",
+      "slug": "domovoy",
+      "url": "/monsters/domovoy.json"
+    },
+    {
+      "name": "Dullahan",
+      "slug": "dullahan",
+      "url": "/monsters/dullahan.json"
+    },
+    {
+      "name": "Eidos",
+      "slug": "eidos",
+      "url": "/monsters/eidos.json"
+    },
+    {
+      "name": "Gargoyle",
+      "slug": "gargoyle",
+      "url": "/monsters/gargoyle.json"
+    },
+    {
+      "name": "Grimoire",
+      "slug": "grimoire",
+      "url": "/monsters/grimoire.json"
+    },
+    {
+      "name": "Hecatoncheires",
+      "slug": "hecatoncheires",
+      "url": "/monsters/hecatoncheires.json"
+    },
+    {
+      "name": "Jotunn",
+      "slug": "jotunn",
+      "url": "/monsters/jotunn.json"
+    },
+    {
+      "name": "Mandragora",
+      "slug": "mandragora",
+      "url": "/monsters/mandragora.json"
+    },
+    {
+      "name": "Medusa",
+      "slug": "medusa",
+      "url": "/monsters/medusa.json"
+    },
+    {
+      "name": "Mephisto",
+      "slug": "mephisto",
+      "url": "/monsters/mephisto.json"
+    },
+    {
+      "name": "Minokawa",
+      "slug": "minokawa",
+      "url": "/monsters/minokawa.json"
+    },
+    {
+      "name": "Naga",
+      "slug": "naga",
+      "url": "/monsters/naga.json"
+    },
+    {
+      "name": "Nixe",
+      "slug": "nixe",
+      "url": "/monsters/nixe.json"
+    },
+    {
+      "name": "Nosferatu",
+      "slug": "nosferatu",
+      "url": "/monsters/nosferatu.json"
+    },
+    {
+      "name": "Ooze",
+      "slug": "ooze",
+      "url": "/monsters/ooze.json"
+    },
+    {
+      "name": "Orthrus",
+      "slug": "orthrus",
+      "url": "/monsters/orthrus.json"
+    },
+    {
+      "name": "Ravager",
+      "slug": "ravager",
+      "url": "/monsters/ravager.json"
+    },
+    {
+      "name": "Serket",
+      "slug": "serket",
+      "url": "/monsters/serket.json"
+    },
+    {
+      "name": "Shambler",
+      "slug": "shambler",
+      "url": "/monsters/shambler.json"
+    },
+    {
+      "name": "Sphinx",
+      "slug": "sphinx",
+      "url": "/monsters/sphinx.json"
+    },
+    {
+      "name": "Star Spawn",
+      "slug": "starspawn",
+      "url": "/monsters/starspawn.json"
+    },
+    {
+      "name": "Tatzelwurm",
+      "slug": "tatzelwurm",
+      "url": "/monsters/tatzelwurm.json"
+    },
+    {
+      "name": "Warden",
+      "slug": "warden",
+      "url": "/monsters/warden.json"
+    },
+    {
+      "name": "Wolpertinger",
+      "slug": "wolpertinger",
+      "url": "/monsters/wolpertinger.json"
+    },
+    {
+      "name": "Wyrmling",
+      "slug": "wyrmling",
+      "url": "/monsters/wyrmling.json"
+    }
+  ]
+}

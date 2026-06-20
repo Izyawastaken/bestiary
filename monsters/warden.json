@@ -1,0 +1,173 @@
+{
+  "id": 951,
+  "monster_id": 12,
+  "name": "Warden",
+  "slug": "warden",
+  "url": "/monsters/warden.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Earth",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Tank",
+      "slug": "tank",
+      "url": "/types/tank.json",
+      "description": "This Type focuses on protecting other allies and retaliating against enemies."
+    },
+    {
+      "name": "Weakness",
+      "slug": "weakness",
+      "url": "/types/weakness.json",
+      "description": "This Type focuses on Weakness stacks, which can come in clutch to prevent damage from big enemy attacks."
+    },
+    {
+      "name": "Purge",
+      "slug": "purge",
+      "url": "/types/purge.json",
+      "description": "This Type focuses on purging enemy Aether, which can prevent enemy Actions and minimize the damage you take from them."
+    }
+  ],
+  "base_stats": {
+    "max_health": 45,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "fire",
+        "hits": 3.5
+      }
+    ],
+    "boss_stagger_weaknesses": [
+      {
+        "element": "any",
+        "hits": 10.0
+      }
+    ],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Power Nexus",
+      "slug": "power-nexus",
+      "url": "/traits/power-nexus.json",
+      "description": "For every {0} [Aether] purged, [Aether] stolen, or Weakness applied by the party: Applies {Power} to self."
+    },
+    "start_actions": [
+      {
+        "name": "Noise",
+        "slug": "noise",
+        "url": "/actions/noise.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionPurgeAether"
+        ]
+      },
+      {
+        "name": "Stone Punch",
+        "slug": "stone-punch",
+        "url": "/actions/stone-punch.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage"
+        ]
+      }
+    ],
+    "elite_trait": {
+      "name": "Hexing Strikes",
+      "slug": "hexing-strikes",
+      "url": "/traits/hexing-strikes.json",
+      "description": "{On Attack}: Applies {1} {Weakness} to {target enemy}."
+    }
+  },
+  "perks": [
+    {
+      "name": "Initial Shield",
+      "slug": "initial-shield",
+      "url": "/perks/initial-shield.json",
+      "description": "At the start of combat: {Shields} self for {1}.",
+      "multiplier": 5.0
+    },
+    {
+      "name": "Damage Modifier",
+      "slug": "damage-modifier",
+      "url": "/perks/damage-modifier.json",
+      "description": "Increases damage of each [Hit] by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Defense",
+      "slug": "defense",
+      "url": "/perks/defense.json",
+      "description": "Reduces damage of each incoming [Hit] by {0}.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": 40,
+      "elements": [
+        "Earth",
+        "Fire"
+      ],
+      "types": [
+        {
+          "name": "Power",
+          "slug": "power",
+          "url": "/types/power.json",
+          "description": "This Type focuses on Power stacks, which can build up to huge raw damage the longer the fight goes on."
+        },
+        {
+          "name": "Weakness",
+          "slug": "weakness",
+          "url": "/types/weakness.json",
+          "description": "This Type focuses on Weakness stacks, which can come in clutch to prevent damage from big enemy attacks."
+        },
+        {
+          "name": "Purge",
+          "slug": "purge",
+          "url": "/types/purge.json",
+          "description": "This Type focuses on purging enemy Aether, which can prevent enemy Actions and minimize the damage you take from them."
+        }
+      ],
+      "signature_trait": null,
+      "start_actions": [
+        {
+          "name": "Grapple",
+          "slug": "grapple",
+          "url": "/actions/grapple.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionPurgeAether"
+          ]
+        },
+        {
+          "name": "Fire Claws",
+          "slug": "fire-claws",
+          "url": "/actions/fire-claws.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage"
+          ]
+        }
+      ],
+      "perks": []
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 43632,
+    "monster_component_path_id": 326897
+  }
+}

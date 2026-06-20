@@ -1,0 +1,18 @@
+{
+  "name": "Nimble Guardian",
+  "slug": "nimble-guardian",
+  "url": "/traits/nimble-guardian.json",
+  "id": 1307,
+  "kind": "trait",
+  "name_key": "Nimble Guardian",
+  "description": "Whenever {Dodge} is applied to this monster: Applies {Dodge} and {Redirect} to self. Triggers up to once per turn.",
+  "description_key": "Whenever Dodge is applied to this monster: Applies Dodge and Redirect to self.",
+  "sidenote_key": "Triggers once per turn.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 79672
+  }
+}

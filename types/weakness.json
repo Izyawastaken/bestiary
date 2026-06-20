@@ -1,0 +1,13 @@
+{
+  "name": "Weakness",
+  "slug": "weakness",
+  "description": "This Type focuses on Weakness stacks, which can come in clutch to prevent damage from big enemy attacks.",
+  "description_key": "This Type focuses on Weakness stacks, which can come in clutch to prevent damage from big enemy attacks.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55414
+  }
+}

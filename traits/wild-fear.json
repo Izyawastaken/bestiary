@@ -1,0 +1,18 @@
+{
+  "name": "Wild Fear",
+  "slug": "wild-fear",
+  "url": "/traits/wild-fear.json",
+  "id": 1181,
+  "kind": "trait",
+  "name_key": "Wild Fear",
+  "description": "{Wild Damage} [Hits] of this monster gain +{0} {Poise Damage}.",
+  "description_key": "{Wild Damage} [Hits] of this monster gain +{0} {Poise Damage}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 74714
+  }
+}

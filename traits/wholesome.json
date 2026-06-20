@@ -1,0 +1,18 @@
+{
+  "name": "Wholesome",
+  "slug": "wholesome",
+  "url": "/traits/wholesome.json",
+  "id": 580,
+  "kind": "trait",
+  "name_key": "Wholesome",
+  "description": "At the start of combat: Applies {0} {Regeneration} to self. \nWhenever {Regeneration} triggers on this monster: Applies {Regeneration} to another ally with least health, then triggers {Regeneration} on them.",
+  "description_key": "At the start of combat: Applies {0} {Regeneration} to self. \nWhenever {Regeneration} triggers on this monster: Applies {Regeneration} to another ally with least health, then triggers {Regeneration} on them.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 52428
+  }
+}

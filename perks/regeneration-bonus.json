@@ -1,0 +1,18 @@
+{
+  "name": "Regeneration Bonus",
+  "slug": "regeneration-bonus",
+  "url": "/perks/regeneration-bonus.json",
+  "id": 871,
+  "kind": "perk",
+  "name_key": "Regeneration Healing",
+  "short_name": "Reg. Healing",
+  "short_name_key": "Reg. Healing",
+  "description": "Increases healing of {Regeneration} on allies by {0}.",
+  "description_key": "Increases healing of {Regeneration} on allies by {0}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23977
+  }
+}

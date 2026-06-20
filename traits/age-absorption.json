@@ -1,0 +1,18 @@
+{
+  "name": "Age Absorption",
+  "slug": "age-absorption",
+  "url": "/traits/age-absorption.json",
+  "id": 1077,
+  "kind": "trait",
+  "name_key": "Age Absorption",
+  "description": "For every {0} damage absorbed by {Shield} on this monster: Applies {Age} to self.",
+  "description_key": "For every {0} damage absorbed by {Shield} on this monster: Applies {Age} to self.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 114170
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Cursed",
+  "slug": "cursed",
+  "url": "/traits/cursed.json",
+  "id": 1237,
+  "kind": "trait",
+  "name_key": "Cursed",
+  "description": "Whenever an enemy’s {Weakness} is consumed: Applies {1} {Terror} to that enemy.",
+  "description_key": "Whenever an enemy’s {Weakness} is consumed: Applies {1} {Terror} to that enemy.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 114401
+  }
+}

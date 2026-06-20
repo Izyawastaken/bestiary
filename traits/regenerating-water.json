@@ -1,0 +1,18 @@
+{
+  "name": "Regenerating Water",
+  "slug": "regenerating-water",
+  "url": "/traits/regenerating-water.json",
+  "id": 506,
+  "kind": "trait",
+  "name_key": "Regenerating Water",
+  "description": "{On Water Action from any ally}: Applies {Regeneration} to the ally with the lowest amount of {Regeneration}.",
+  "description_key": "{On Water Action from any ally}: Applies {Regeneration} to the ally with the lowest amount of {Regeneration}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 47209
+  }
+}

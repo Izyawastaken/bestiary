@@ -1,0 +1,18 @@
+{
+  "name": "Power Nexus",
+  "slug": "power-nexus",
+  "url": "/traits/power-nexus.json",
+  "id": 921,
+  "kind": "trait",
+  "name_key": "Power Nexus",
+  "description": "For every {0} [Aether] purged, [Aether] stolen, or Weakness applied by the party: Applies {Power} to self.",
+  "description_key": "For every {0} [Aether] purged, [Aether] stolen, or Weakness applied by the party: Applies {Power} to self.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 33876
+  }
+}

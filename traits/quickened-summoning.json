@@ -1,0 +1,18 @@
+{
+  "name": "Quickened Summoning",
+  "slug": "quickened-summoning",
+  "url": "/traits/quickened-summoning.json",
+  "id": 1410,
+  "kind": "trait",
+  "name_key": "Quickened Summoning",
+  "description": "If this monster has not used a {Free Action} in its turn yet, it can use any {Summoning Action} as a {Free Action}.",
+  "description_key": "If this monster has not used a {Free Action} in its turn yet, it can use any {Summoning Action} as a {Free Action}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63120
+  }
+}

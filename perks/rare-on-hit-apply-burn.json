@@ -1,0 +1,18 @@
+{
+  "name": "Rare On Hit Apply Burn",
+  "slug": "rare-on-hit-apply-burn",
+  "url": "/perks/rare-on-hit-apply-burn.json",
+  "id": 660,
+  "kind": "perk",
+  "name_key": "Burn Hit",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "{On Hit}: {2%} chance to apply {Burn}.",
+  "description_key": "{On Hit}: {2%} chance to apply {Burn}.",
+  "perk_tag": 0,
+  "perk_type": 1,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23999
+  }
+}

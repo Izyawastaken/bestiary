@@ -1,0 +1,36 @@
+{
+  "name": "Regrow",
+  "slug": "regrow",
+  "url": "/actions/regrow.json",
+  "id": 815,
+  "kind": "action",
+  "name_key": "Regrow",
+  "description": null,
+  "description_key": null,
+  "description_status": "runtime_generated_from_action_modifiers",
+  "effect_components": [
+    "ActionApplyBuff",
+    "ActionApplyBuff",
+    "ActionRemoveBuff"
+  ],
+  "skill_type": "shared",
+  "types": [],
+  "cost": {
+    "fire": 0,
+    "water": 0,
+    "wind": 0,
+    "earth": 1,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "self_or_owner",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": true,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 83432
+  }
+}

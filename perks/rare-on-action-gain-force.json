@@ -1,0 +1,18 @@
+{
+  "name": "Rare On Action Gain Force",
+  "slug": "rare-on-action-gain-force",
+  "url": "/perks/rare-on-action-gain-force.json",
+  "id": 1511,
+  "kind": "perk",
+  "name_key": "Force Chance",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "{On Action}: {2%} chance to apply {Force} to self.",
+  "description_key": "{On Action}: {2%} chance to apply {Force} to self.",
+  "perk_tag": 0,
+  "perk_type": 1,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24019
+  }
+}

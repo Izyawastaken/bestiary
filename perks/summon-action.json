@@ -1,0 +1,18 @@
+{
+  "name": "Summon Action",
+  "slug": "summon-action",
+  "url": "/perks/summon-action.json",
+  "id": 1522,
+  "kind": "perk",
+  "name_key": "",
+  "short_name": null,
+  "short_name_key": null,
+  "description": null,
+  "description_key": null,
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 82243
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Indomitable Attacks",
+  "slug": "indomitable-attacks",
+  "url": "/traits/indomitable-attacks.json",
+  "id": 865,
+  "kind": "trait",
+  "name_key": "Indomitable Attacks",
+  "description": "{On Attack}: Cleanses {0;1} debuffs from self. Whenever a debuff is cleansed from this monster: Heals self for {1;1}.",
+  "description_key": "{On Attack}: Cleanses {0;1} debuffs from self. Whenever a debuff is cleansed from this monster: Heals self for {1;1}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 68758
+  }
+}

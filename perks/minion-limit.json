@@ -1,0 +1,18 @@
+{
+  "name": "Minion Limit",
+  "slug": "minion-limit",
+  "url": "/perks/minion-limit.json",
+  "id": 1838,
+  "kind": "perk",
+  "name_key": "Minion Damage",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "This monster can have {0} additional {Minion} attached to it.",
+  "description_key": "This monster can have {0} additional {Minion} attached to it.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24029
+  }
+}

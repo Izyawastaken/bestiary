@@ -1,0 +1,18 @@
+{
+  "name": "Rare On Action Gain Power",
+  "slug": "rare-on-action-gain-power",
+  "url": "/perks/rare-on-action-gain-power.json",
+  "id": 657,
+  "kind": "perk",
+  "name_key": "Power Chance",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "{On Action}: {2%} chance to apply {Power} to self.",
+  "description_key": "{On Action}: {2%} chance to apply {Power} to self.",
+  "perk_tag": 0,
+  "perk_type": 1,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23955
+  }
+}

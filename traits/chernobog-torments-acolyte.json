@@ -1,0 +1,18 @@
+{
+  "name": "Chernobog Torments Acolyte",
+  "slug": "chernobog-torments-acolyte",
+  "url": "/traits/chernobog-torments-acolyte.json",
+  "id": 1667,
+  "kind": "trait",
+  "name_key": "Torments Acolyte",
+  "description": "{On Action}: Applies {1} {Terror} to all enemies and heals Chernobog for {2}.",
+  "description_key": "{On Action}: Applies {1} Terror to all enemies and heals Chernobog for {2}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 71545
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Helping Winds",
+  "slug": "helping-winds",
+  "url": "/traits/helping-winds.json",
+  "id": 503,
+  "kind": "trait",
+  "name_key": "Helping Winds",
+  "description": "For every {0} {Wind} [Aether] consumed by allies: Applies {Sidekick} to self.",
+  "description_key": "For every {0} {Wind} [Aether] consumed by allies: Applies {Sidekick} to self.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 47212
+  }
+}

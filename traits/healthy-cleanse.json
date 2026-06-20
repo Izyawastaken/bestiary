@@ -1,0 +1,18 @@
+{
+  "name": "Healthy Cleanse",
+  "slug": "healthy-cleanse",
+  "url": "/traits/healthy-cleanse.json",
+  "id": 896,
+  "kind": "trait",
+  "name_key": "Healthy Cleanse",
+  "description": "At the start of your turn: Cleanses {1} debuffs from each ally. Whenever a debuff is cleansed from an ally: {Shields} them for {1;1}.",
+  "description_key": "At the start of your turn: Cleanses {1} debuffs from each ally. Whenever a debuff is cleansed from an ally: Heals them and {Shields} them for {1;1}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 54659
+  }
+}

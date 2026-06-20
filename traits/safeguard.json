@@ -1,0 +1,18 @@
+{
+  "name": "Safeguard",
+  "slug": "safeguard",
+  "url": "/traits/safeguard.json",
+  "id": 885,
+  "kind": "trait",
+  "name_key": "Safeguard",
+  "description": "At the end of your turn, if this monster has less than {0} {Shield}: {Shields} self equal to the difference.",
+  "description_key": "At the end of your turn, if this monster has less than {0} {Shield}: {Shields} self equal to the difference.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 119012
+  }
+}

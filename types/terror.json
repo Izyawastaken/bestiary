@@ -1,0 +1,13 @@
+{
+  "name": "Terror",
+  "slug": "terror",
+  "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise.",
+  "description_key": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 37289
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "id": 1446,
+  "monster_id": 30,
+  "name": "Hecatoncheires",
+  "slug": "hecatoncheires",
+  "url": "/monsters/hecatoncheires.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Fire",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Age",
+      "slug": "age",
+      "url": "/types/age.json",
+      "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on."
+    },
+    {
+      "name": "Weakness",
+      "slug": "weakness",
+      "url": "/types/weakness.json",
+      "description": "This Type focuses on Weakness stacks, which can come in clutch to prevent damage from big enemy attacks."
+    },
+    {
+      "name": "Summon",
+      "slug": "summon",
+      "url": "/types/summon.json",
+      "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+    }
+  ],
+  "base_stats": {
+    "max_health": 45,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "earth",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [
+      {
+        "element": "earth",
+        "hits": 4.0
+      },
+      {
+        "element": "fire",
+        "hits": 4.0
+      }
+    ],
+    "boss_alternative_stagger_weaknesses": [
+      {
+        "element": "water",
+        "hits": 4.0
+      },
+      {
+        "element": "wind",
+        "hits": 4.0
+      }
+    ],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Hundred Handed",
+      "slug": "hundred-handed",
+      "url": "/traits/hundred-handed.json",
+      "description": "Gains {Aging}. At the end of your turn, if this monster has {C0} or more {Age}: Triggers an [Attack] against each enemy that deals [1] x [4] {Fire}/{Wind} damage for every {2} {Age} stacks and applies [1] {Weakness} to each enemy."
+    },
+    "start_actions": [
+      {
+        "name": "Zephyr Punch",
+        "slug": "zephyr-punch",
+        "url": "/actions/zephyr-punch.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Summon Lance Fire",
+        "slug": "summon-lance-fire",
+        "url": "/actions/summon-lance-fire.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionSummon"
+        ]
+      }
+    ],
+    "elite_trait": {
+      "name": "Summon Mastery",
+      "slug": "summon-mastery",
+      "url": "/traits/summon-mastery.json",
+      "description": "{Minion Damage} +{1;0}. \n{Minion Limit} +{0}."
+    }
+  },
+  "perks": [
+    {
+      "name": "Initial Weakness",
+      "slug": "initial-weakness",
+      "url": "/perks/initial-weakness.json",
+      "description": "At the start of combat: Applies {1} {Weakness} to a random enemy.",
+      "multiplier": 3.0
+    },
+    {
+      "name": "Debuff Cleanse",
+      "slug": "debuff-cleanse",
+      "url": "/perks/debuff-cleanse.json",
+      "description": "At the start of your turn: Cleanses {1} debuff from this monster.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Weakness Bonus",
+      "slug": "weakness-bonus",
+      "url": "/perks/weakness-bonus.json",
+      "description": "Increases damage reduction of {Weakness} against enemies by {0}.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Fire",
+        "Water"
+      ],
+      "types": [
+        {
+          "name": "Age",
+          "slug": "age",
+          "url": "/types/age.json",
+          "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on."
+        },
+        {
+          "name": "Burn",
+          "slug": "burn",
+          "url": "/types/burn.json",
+          "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether."
+        },
+        {
+          "name": "Summon",
+          "slug": "summon",
+          "url": "/types/summon.json",
+          "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+        }
+      ],
+      "signature_trait": {
+        "name": "Hundred Handed Shifted",
+        "slug": "hundred-handed-shifted",
+        "url": "/traits/hundred-handed-shifted.json",
+        "description": "Gains {Aging}. At the end of your turn, if this monster has {C0} or more {Age}: Triggers an [Attack] against each enemy that deals [1] x [4] {Fire}/{Water} damage for every {2} {Age} stacks and applies [1] {Burn} to each enemy."
+      },
+      "start_actions": [
+        {
+          "name": "Scald",
+          "slug": "scald",
+          "url": "/actions/scald.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Summon Lance Fire",
+          "slug": "summon-lance-fire",
+          "url": "/actions/summon-lance-fire.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionSummon"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Burn Damage Bonus",
+          "slug": "burn-damage-bonus",
+          "url": "/perks/burn-damage-bonus.json",
+          "description": "Increases damage of {Burn} against enemies by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Debuff Cleanse",
+          "slug": "debuff-cleanse",
+          "url": "/perks/debuff-cleanse.json",
+          "description": "At the start of your turn: Cleanses {1} debuff from this monster.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Corruption Cleanse",
+          "slug": "corruption-cleanse",
+          "url": "/perks/corruption-cleanse.json",
+          "description": "At the end of combat: Cleanses {1} {Corruption} from self.",
+          "multiplier": 2.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 70054,
+    "monster_component_path_id": 355329
+  }
+}

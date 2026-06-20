@@ -1,0 +1,18 @@
+{
+  "name": "Shock",
+  "slug": "shock",
+  "url": "/traits/shock.json",
+  "id": 848,
+  "kind": "trait",
+  "name_key": "Shock",
+  "description": "{On Interrupt}: Deals a {3} {Fire}/{Wind} damage [Hit] to that enemy.",
+  "description_key": "{On Interrupt}: Deals a {3} {Fire}/{Wind} damage [Hit] to that enemy.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 39166
+  }
+}

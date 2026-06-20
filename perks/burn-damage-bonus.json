@@ -1,0 +1,18 @@
+{
+  "name": "Burn Damage Bonus",
+  "slug": "burn-damage-bonus",
+  "url": "/perks/burn-damage-bonus.json",
+  "id": 615,
+  "kind": "perk",
+  "name_key": "Burn Damage",
+  "short_name": "Burn Dmg",
+  "short_name_key": "Burn Dmg",
+  "description": "Increases damage of {Burn} against enemies by {0}.",
+  "description_key": "Increases damage of {Burn} against enemies by {0}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23962
+  }
+}

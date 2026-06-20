@@ -1,0 +1,13 @@
+{
+  "name": "Tank",
+  "slug": "tank",
+  "description": "This Type focuses on protecting other allies and retaliating against enemies.",
+  "description_key": "This Type focuses on protecting other allies and retaliating against enemies.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55416
+  }
+}

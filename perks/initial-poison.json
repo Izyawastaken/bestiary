@@ -1,0 +1,18 @@
+{
+  "name": "Initial Poison",
+  "slug": "initial-poison",
+  "url": "/perks/initial-poison.json",
+  "id": 651,
+  "kind": "perk",
+  "name_key": "Initial Poison",
+  "short_name": "Initial Psn",
+  "short_name_key": "Initial Psn",
+  "description": "At the start of combat: Applies {1} {Poison} to a random enemy.",
+  "description_key": "At the start of combat: Applies {1} {Poison} to a random enemy.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24032
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Aggressive Purging",
+  "slug": "aggressive-purging",
+  "url": "/traits/aggressive-purging.json",
+  "id": 846,
+  "kind": "trait",
+  "name_key": "Aggressive Purging",
+  "description": "On every {0} [Attacks] from allies: {Purges} {1} enemy [Aether].",
+  "description_key": "On every {0} [Attacks] from allies: {Purges} {1} enemy [Aether].",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 31038
+  }
+}

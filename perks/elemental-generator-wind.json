@@ -1,0 +1,18 @@
+{
+  "name": "Elemental Generator Wind",
+  "slug": "elemental-generator-wind",
+  "url": "/perks/elemental-generator-wind.json",
+  "id": 626,
+  "kind": "perk",
+  "name_key": "Wind Generator",
+  "short_name": "Wind Gen.",
+  "short_name_key": "Wind Gen.",
+  "description": "{Basic Attacks} generate {0} additional {Wind} [Aether].",
+  "description_key": "{Basic Attacks} generate {0} additional {Wind} [Aether].",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24036
+  }
+}

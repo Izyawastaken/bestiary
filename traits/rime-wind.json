@@ -1,0 +1,18 @@
+{
+  "name": "Rime Wind",
+  "slug": "rime-wind",
+  "url": "/traits/rime-wind.json",
+  "id": 1068,
+  "kind": "trait",
+  "name_key": "Rime Wind",
+  "description": "Whenever damage is dealt to this monster’s {Shield}: Deals a combined {Water}/{Wind} hit to the attacker with that much damage.",
+  "description_key": "Whenever damage is dealt to this monster’s {Shield}: Deals a combined {Water}/{Wind} hit to the attacker with that much damage.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 30715
+  }
+}

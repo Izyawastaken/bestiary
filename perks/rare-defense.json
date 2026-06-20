@@ -1,0 +1,18 @@
+{
+  "name": "Rare Defense",
+  "slug": "rare-defense",
+  "url": "/perks/rare-defense.json",
+  "id": 620,
+  "kind": "perk",
+  "name_key": "Defense",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "Reduces damage of each incoming [Hit] by {0}.",
+  "description_key": "Reduces damage of each incoming [Hit] by {0}.",
+  "perk_tag": 0,
+  "perk_type": 1,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24003
+  }
+}

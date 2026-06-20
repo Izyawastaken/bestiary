@@ -1,0 +1,18 @@
+{
+  "name": "Conversion Pact",
+  "slug": "conversion-pact",
+  "url": "/traits/conversion-pact.json",
+  "id": 1246,
+  "kind": "trait",
+  "name_key": "Conversion Pact",
+  "description": "At the end of your turn: Deals a {Fire}/{Water} hit to all enemies; damage equals debuffs cleansed or consumed from allies this round. Doesn't trigger Retaliate.",
+  "description_key": "At the end of your turn: Deals a {Fire}/{Water} hit to all enemies; damage equals debuffs cleansed or consumed from allies this round.",
+  "sidenote_key": "Doesn't trigger Retaliate.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 36763
+  }
+}

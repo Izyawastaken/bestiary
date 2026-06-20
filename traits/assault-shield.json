@@ -1,0 +1,18 @@
+{
+  "name": "Assault Shield",
+  "slug": "assault-shield",
+  "url": "/traits/assault-shield.json",
+  "id": 509,
+  "kind": "trait",
+  "name_key": "Assault Shield",
+  "description": "{On Crit from an ally}: {Shields} them for {1}.",
+  "description_key": "{On Crit from an ally}: {Shields} them for {1}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 27282
+  }
+}

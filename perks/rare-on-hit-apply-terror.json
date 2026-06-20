@@ -1,0 +1,18 @@
+{
+  "name": "Rare On Hit Apply Terror",
+  "slug": "rare-on-hit-apply-terror",
+  "url": "/perks/rare-on-hit-apply-terror.json",
+  "id": 1252,
+  "kind": "perk",
+  "name_key": "Terror Hit",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "{On Hit}: {2%} chance to apply {Terror}.",
+  "description_key": "{On Hit}: {2%} chance to apply {Terror}.",
+  "perk_tag": 0,
+  "perk_type": 1,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24006
+  }
+}

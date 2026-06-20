@@ -1,0 +1,18 @@
+{
+  "name": "Afterstorm",
+  "slug": "afterstorm",
+  "url": "/traits/afterstorm.json",
+  "id": 1174,
+  "kind": "trait",
+  "name_key": "Afterstorm",
+  "description": "Allies gain +{0;0%} {Evasion}.\nWhenever an ally evades a [Hit]: Deals a {1;3} {Wind} damage [Hit] to the attacker. Triggers up to once per enemy per turn.",
+  "description_key": "Allies gain {Evasion} +{0;0%}.\nWhenever an ally evades a [Hit]: Deals a {1;3} {Wind} damage [Hit] to the attacker.",
+  "sidenote_key": "Triggers up to once per enemy per turn.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 65337
+  }
+}

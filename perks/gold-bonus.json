@@ -1,0 +1,18 @@
+{
+  "name": "Gold Bonus",
+  "slug": "gold-bonus",
+  "url": "/perks/gold-bonus.json",
+  "id": 1857,
+  "kind": "perk",
+  "name_key": "Corruption Cleanse",
+  "short_name": "Cor. Cleanse",
+  "short_name_key": "Cor. Cleanse",
+  "description": "Gains 1 extra gold after each fight.",
+  "description_key": "Gains 1 extra gold after each fight.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24010
+  }
+}

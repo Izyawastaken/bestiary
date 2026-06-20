@@ -1,0 +1,18 @@
+{
+  "name": "Terror Application",
+  "slug": "terror-application",
+  "url": "/perks/terror-application.json",
+  "id": 1182,
+  "kind": "perk",
+  "name_key": "Terror Application",
+  "short_name": "Terror App.",
+  "short_name_key": "Terror App.",
+  "description": "{Actions} that apply {Terror} apply {0} additional {Terror}.",
+  "description_key": "{Actions} that apply {Terror} apply {0} additional {Terror}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23986
+  }
+}

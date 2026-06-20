@@ -1,0 +1,18 @@
+{
+  "name": "Scorched Earth Shifted",
+  "slug": "scorched-earth-shifted",
+  "url": "/traits/scorched-earth-shifted.json",
+  "id": 1566,
+  "kind": "trait",
+  "name_key": "Scorched Earth",
+  "description": "Whenever one or more {Terror} stacks are applied to an enemy: Breaks {1} {Poise} on them. Triggers up to 5 times per turn.",
+  "description_key": "Whenever one or more {Terror} stacks are applied to an enemy: Breaks {1} {Poise} on them.",
+  "sidenote_key": "Triggers up to 5 times per turn.",
+  "aura": true,
+  "is_shifted_trait": true,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55592
+  }
+}

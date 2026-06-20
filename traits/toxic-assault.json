@@ -1,0 +1,18 @@
+{
+  "name": "Toxic Assault",
+  "slug": "toxic-assault",
+  "url": "/traits/toxic-assault.json",
+  "id": 1160,
+  "kind": "trait",
+  "name_key": "Toxic Assault",
+  "description": "On every {0} [Crits]: Applies {1} {Poison}, then triggers {Poison}.",
+  "description_key": "On every {0} [Crits]: Applies {1} {Poison}, then triggers {Poison}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 91818
+  }
+}

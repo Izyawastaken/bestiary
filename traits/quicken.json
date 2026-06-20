@@ -1,0 +1,18 @@
+{
+  "name": "Quicken",
+  "slug": "quicken",
+  "url": "/traits/quicken.json",
+  "id": 918,
+  "kind": "trait",
+  "name_key": "Quicken",
+  "description": "For every {0} healing this monster receives or applies to allies: Applies {Sidekick} to self.",
+  "description_key": "For every {0} healing this monster receives or applies to other monsters: Applies {Sidekick} to self.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 21471
+  }
+}

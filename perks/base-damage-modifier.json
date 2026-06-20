@@ -1,0 +1,18 @@
+{
+  "name": "Base Damage Modifier",
+  "slug": "base-damage-modifier",
+  "url": "/perks/base-damage-modifier.json",
+  "id": 1362,
+  "kind": "perk",
+  "name_key": "Damage",
+  "short_name": "Damage",
+  "short_name_key": "Damage",
+  "description": "Increases damage of each [Hit] by {0}.",
+  "description_key": "Increases damage of each [Hit] by {0}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23960
+  }
+}

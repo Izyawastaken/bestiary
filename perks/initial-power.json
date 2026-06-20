@@ -1,0 +1,18 @@
+{
+  "name": "Initial Power",
+  "slug": "initial-power",
+  "url": "/perks/initial-power.json",
+  "id": 645,
+  "kind": "perk",
+  "name_key": "Initial Power",
+  "short_name": "Initial Pwr",
+  "short_name_key": "Initial Pwr",
+  "description": "At the start of combat: Applies {1} {Power} to self.",
+  "description_key": "At the start of combat: Applies {1} {Power} to self.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23951
+  }
+}

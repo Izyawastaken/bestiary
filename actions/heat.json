@@ -1,0 +1,34 @@
+{
+  "name": "Heat",
+  "slug": "heat",
+  "url": "/actions/heat.json",
+  "id": 1344,
+  "kind": "action",
+  "name_key": "Heat",
+  "description": null,
+  "description_key": null,
+  "description_status": "runtime_generated_from_action_modifiers",
+  "effect_components": [
+    "ActionDamage"
+  ],
+  "skill_type": "shared",
+  "types": [],
+  "cost": {
+    "fire": 1,
+    "water": 0,
+    "wind": 0,
+    "earth": 0,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "self_or_owner",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": true,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 60480
+  }
+}

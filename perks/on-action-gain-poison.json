@@ -1,0 +1,18 @@
+{
+  "name": "On Action Gain Poison",
+  "slug": "on-action-gain-poison",
+  "url": "/perks/on-action-gain-poison.json",
+  "id": 1261,
+  "kind": "perk",
+  "name_key": "Poison Chance",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "{On Action}: {2%} chance to apply {1} {Poison} to self.",
+  "description_key": "{On Action}: {2%} chance to apply {1} {Poison} to self.",
+  "perk_tag": 0,
+  "perk_type": 2,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24018
+  }
+}

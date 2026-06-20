@@ -1,0 +1,18 @@
+{
+  "name": "Synchronous Surge",
+  "slug": "synchronous-surge",
+  "url": "/traits/synchronous-surge.json",
+  "id": 1311,
+  "kind": "trait",
+  "name_key": "Synchronous Surge",
+  "description": "Whenever you reach {5} [Aether] of the same element: Applies {1} {Weakness} and deals {1;3} damage of that element to each enemy. Triggers up to once per element per combat.",
+  "description_key": "Whenever you reach {5} [Aether] of the same element: Applies {1} {Weakness} and deals {1;3} damage of that element to each enemy.",
+  "sidenote_key": "Triggers once per element per combat.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 97679
+  }
+}

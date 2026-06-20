@@ -1,0 +1,18 @@
+{
+  "name": "Putrid Odor Shifted",
+  "slug": "putrid-odor-shifted",
+  "url": "/traits/putrid-odor-shifted.json",
+  "id": 1571,
+  "kind": "trait",
+  "name_key": "Putrid Odor",
+  "description": "{On Action}: Applies {0;1} {Burn} to self. \nWhenever {Burn} triggers on this monster: Enemies also take damage from it. Doesn't trigger Retaliate.",
+  "description_key": "{On Action}: Applies {0;1} {Burn} to self. \nWhenever {Burn} triggers on this monster: Enemies also take damage from it.",
+  "sidenote_key": "Doesn't trigger Retaliate.",
+  "aura": false,
+  "is_shifted_trait": true,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 70652
+  }
+}

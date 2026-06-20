@@ -1,0 +1,18 @@
+{
+  "name": "Electrical Burn",
+  "slug": "electrical-burn",
+  "url": "/traits/electrical-burn.json",
+  "id": 1339,
+  "kind": "trait",
+  "name_key": "Electrical Burn",
+  "description": "Whenever an enemy reaches [5] {Burn} stacks: Deals a {Fire}/{Wind} [Hit] with {3} damage to that enemy and applies {Dodge} to self. Triggers only once per enemy per combat.",
+  "description_key": "Whenever an enemy reaches [5] {Burn} stacks: Deals a {Fire}/{Wind} [Hit] with {3} damage to that enemy and applies {Dodge} to self.",
+  "sidenote_key": "Triggers only once per enemy per combat.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 105137
+  }
+}

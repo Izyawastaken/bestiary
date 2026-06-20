@@ -1,0 +1,18 @@
+{
+  "name": "Elemental Affinity Wind",
+  "slug": "elemental-affinity-wind",
+  "url": "/perks/elemental-affinity-wind.json",
+  "id": 988,
+  "kind": "perk",
+  "name_key": "Wind Affinity",
+  "short_name": "Wind Aff.",
+  "short_name_key": "Wind Aff.",
+  "description": "{Basic Attacks} do {Wind} damage and generate {0} additional {Wind} [Aether].",
+  "description_key": "{Basic Attacks} do {Wind} damage and generate {0} additional {Wind} [Aether].",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23980
+  }
+}

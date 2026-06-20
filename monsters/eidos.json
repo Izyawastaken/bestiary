@@ -1,0 +1,216 @@
+{
+  "id": 1804,
+  "monster_id": 31,
+  "name": "Eidos",
+  "slug": "eidos",
+  "url": "/monsters/eidos.json",
+  "description": null,
+  "main_type": "support",
+  "elements": [
+    "Earth",
+    "Fire"
+  ],
+  "types": [
+    {
+      "name": "Force",
+      "slug": "force",
+      "url": "/types/force.json",
+      "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+    },
+    {
+      "name": "Sidekick",
+      "slug": "sidekick",
+      "url": "/types/sidekick.json",
+      "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+    },
+    {
+      "name": "Aether",
+      "slug": "aether",
+      "url": "/types/aether.json",
+      "description": "This Type focuses on generating Aether and also provides you with strong options to utilize excess Aether."
+    }
+  ],
+  "base_stats": {
+    "max_health": 35,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "water",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [
+      {
+        "element": "fire",
+        "hits": 4.0
+      },
+      {
+        "element": "water",
+        "hits": 4.0
+      }
+    ],
+    "boss_alternative_stagger_weaknesses": [
+      {
+        "element": "earth",
+        "hits": 4.0
+      },
+      {
+        "element": "wind",
+        "hits": 4.0
+      }
+    ],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Eidolon",
+      "slug": "eidolon",
+      "url": "/traits/eidolon.json",
+      "description": "Whenever a [buff] on another ally gets consumed, except for [Redirect] or [Cooking]: Stores a dormant copy of that [buff] on [Eidolon], up to a limit of {0}. [Awaken] can be used once this limit is reached."
+    },
+    "start_actions": [
+      {
+        "name": "Glow",
+        "slug": "glow",
+        "url": "/actions/glow.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionApplyBuff",
+          "ActionGenerateAether"
+        ]
+      },
+      {
+        "name": "Seismic Healing",
+        "slug": "seismic-healing",
+        "url": "/actions/seismic-healing.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionHeal",
+          "ActionApplyBuff",
+          "ActionApplyBuff"
+        ]
+      }
+    ],
+    "elite_trait": {
+      "name": "Into The Fray",
+      "slug": "into-the-fray",
+      "url": "/traits/into-the-fray.json",
+      "description": "{On Dedicated Support Action}: Applies {1} {Force} to each ally."
+    }
+  },
+  "perks": [
+    {
+      "name": "Aether",
+      "slug": "aether",
+      "url": "/perks/aether.json",
+      "description": "At the start of your turn: Generates {0} additional [Aether] semi-randomly, preferring [Aether] this monster is missing for any of their {Actions}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Health",
+      "slug": "health",
+      "url": "/perks/health.json",
+      "description": "Increases this monster’s maximum health by {0}.",
+      "multiplier": 5.0
+    },
+    {
+      "name": "Additional Hit",
+      "slug": "additional-hit",
+      "url": "/perks/additional-hit.json",
+      "description": "{On Attack}: Deals an additional {3} damage [Hit].",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Fire",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Force",
+          "slug": "force",
+          "url": "/types/force.json",
+          "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+        },
+        {
+          "name": "Dodge",
+          "slug": "dodge",
+          "url": "/types/dodge.json",
+          "description": "This Type focuses on Dodge stacks, allowing allies to avoid taking damage from enemy Attacks."
+        },
+        {
+          "name": "Aether",
+          "slug": "aether",
+          "url": "/types/aether.json",
+          "description": "This Type focuses on generating Aether and also provides you with strong options to utilize excess Aether."
+        }
+      ],
+      "signature_trait": {
+        "name": "Eidolon Shifted",
+        "slug": "eidolon-shifted",
+        "url": "/traits/eidolon-shifted.json",
+        "description": "Whenever a [buff] on another ally gets consumed, except for [Redirect] or [Cooking]: Stores a dormant copy of that [buff] on [Eidolon], up to a limit of {0}. [Awaken] can be used once this limit is reached."
+      },
+      "start_actions": [
+        {
+          "name": "Glow",
+          "slug": "glow",
+          "url": "/actions/glow.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionApplyBuff",
+            "ActionGenerateAether"
+          ]
+        },
+        {
+          "name": "Uplift",
+          "slug": "uplift",
+          "url": "/actions/uplift.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionShield",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Aether",
+          "slug": "aether",
+          "url": "/perks/aether.json",
+          "description": "At the start of your turn: Generates {0} additional [Aether] semi-randomly, preferring [Aether] this monster is missing for any of their {Actions}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Evasion",
+          "slug": "evasion",
+          "url": "/perks/evasion.json",
+          "description": "Grants a {0%} chance to evade each incoming [Hit].",
+          "multiplier": 15.0
+        },
+        {
+          "name": "Initial Dodge",
+          "slug": "initial-dodge",
+          "url": "/perks/initial-dodge.json",
+          "description": "At the start of combat: Applies {1} {Dodge} to self.",
+          "multiplier": 1.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 46072,
+    "monster_component_path_id": 342327
+  }
+}

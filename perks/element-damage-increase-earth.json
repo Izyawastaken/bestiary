@@ -1,0 +1,18 @@
+{
+  "name": "Element Damage Increase Earth",
+  "slug": "element-damage-increase-earth",
+  "url": "/perks/element-damage-increase-earth.json",
+  "id": 638,
+  "kind": "perk",
+  "name_key": "Earth Damage",
+  "short_name": "Earth Dmg",
+  "short_name_key": "Earth Dmg",
+  "description": "Increases damage of each {Earth} [Hit] by {0}.",
+  "description_key": "Increases damage of each {Earth} [Hit] by {0}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23966
+  }
+}

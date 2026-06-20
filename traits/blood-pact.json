@@ -1,0 +1,18 @@
+{
+  "name": "Blood Pact",
+  "slug": "blood-pact",
+  "url": "/traits/blood-pact.json",
+  "id": 842,
+  "kind": "trait",
+  "name_key": "Blood Pact",
+  "description": "At the end of your turn: Deals a {Water} [Hit] to all enemies; damage equals [1] for every {0} healing received by allies this round. Doesn't trigger Retaliate.",
+  "description_key": "At the end of your turn: Deals a {Water} [Hit] to all enemies; damage equals [1] for every {0} healing received by allies this round.",
+  "sidenote_key": "Doesn't trigger Retaliate.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 68226
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Reinforce",
+  "slug": "reinforce",
+  "url": "/traits/reinforce.json",
+  "id": 1376,
+  "kind": "trait",
+  "name_key": "Reinforce",
+  "description": "{On Dedicated Support Action}: Heals target ally for {1}, {Shields} them for {1;1}, and applies {2;1} {Force} to them.",
+  "description_key": "{On Dedicated Support Action}: Heals target ally for {1}, {Shields} them for {1;1}, and applies {2;1} {Force} to them.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 73738
+  }
+}

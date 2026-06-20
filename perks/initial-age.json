@@ -1,0 +1,18 @@
+{
+  "name": "Initial Age",
+  "slug": "initial-age",
+  "url": "/perks/initial-age.json",
+  "id": 1036,
+  "kind": "perk",
+  "name_key": "Initial Age",
+  "short_name": "Initial Age",
+  "short_name_key": "Initial Age",
+  "description": "At the start of combat: Applies {1} {Age} to self.",
+  "description_key": "At the start of combat: Applies {1} {Age} to self.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23953
+  }
+}

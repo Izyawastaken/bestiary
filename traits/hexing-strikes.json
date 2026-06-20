@@ -1,0 +1,18 @@
+{
+  "name": "Hexing Strikes",
+  "slug": "hexing-strikes",
+  "url": "/traits/hexing-strikes.json",
+  "id": 826,
+  "kind": "trait",
+  "name_key": "Hexing Strikes",
+  "description": "{On Attack}: Applies {1} {Weakness} to {target enemy}.",
+  "description_key": "{On Attack}: Applies {1} {Weakness} to {target enemy}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 116850
+  }
+}

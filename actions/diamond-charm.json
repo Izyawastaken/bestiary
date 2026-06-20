@@ -1,0 +1,34 @@
+{
+  "name": "Diamond Charm",
+  "slug": "diamond-charm",
+  "url": "/actions/diamond-charm.json",
+  "id": 1072,
+  "kind": "action",
+  "name_key": "Diamond Charm",
+  "description": null,
+  "description_key": null,
+  "description_status": "runtime_generated_from_action_modifiers",
+  "effect_components": [
+    "ActionShield"
+  ],
+  "skill_type": "support",
+  "types": [],
+  "cost": {
+    "fire": 0,
+    "water": 0,
+    "wind": 1,
+    "earth": 1,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "single_ally",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": true,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 67872
+  }
+}

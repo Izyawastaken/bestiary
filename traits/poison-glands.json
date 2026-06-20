@@ -1,0 +1,18 @@
+{
+  "name": "Poison Glands",
+  "slug": "poison-glands",
+  "url": "/traits/poison-glands.json",
+  "id": 540,
+  "kind": "trait",
+  "name_key": "Poison Glands",
+  "description": "{Retaliate}: Applies {1} {Poison} to the enemy.",
+  "description_key": "{Retaliate}: Applies {1} {Poison} to the enemy.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 36605
+  }
+}

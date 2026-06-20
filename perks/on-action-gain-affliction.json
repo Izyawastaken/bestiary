@@ -1,0 +1,18 @@
+{
+  "name": "On Action Gain Affliction",
+  "slug": "on-action-gain-affliction",
+  "url": "/perks/on-action-gain-affliction.json",
+  "id": 1250,
+  "kind": "perk",
+  "name_key": "Affliction Chance",
+  "short_name": "Affliction Chance",
+  "short_name_key": "Affliction Chance",
+  "description": "{On Action}: {2%} chance to apply {1} {Affliction} to self and to a random enemy.",
+  "description_key": "{On Action}: {2%} chance to apply {1} {Affliction} to self and to a random enemy.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23971
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Magnus Hit",
+  "slug": "magnus-hit",
+  "url": "/traits/magnus-hit.json",
+  "id": 521,
+  "kind": "trait",
+  "name_key": "Magnus Hit",
+  "description": "{On Attack}: Deals a [Hit] with damage equal to the total amount of {Power} in the party.",
+  "description_key": "{On Attack}: Deals a [Hit] with damage equal to the total amount of {Power} in the party.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 80427
+  }
+}

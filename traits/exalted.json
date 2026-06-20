@@ -1,0 +1,18 @@
+{
+  "name": "Exalted",
+  "slug": "exalted",
+  "url": "/traits/exalted.json",
+  "id": 1499,
+  "kind": "trait",
+  "name_key": "Exalted",
+  "description": "At the start of your turn: Applies {Sidekick} to this monster and applies {1;1} {Essence} to its attached {minions}. This monster cannot learn any [Attacks].",
+  "description_key": "At the start of your turn: Applies Sidekick to this monster and applies {1;1} Essence to its attached minions. This monster cannot learn any Attacks.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 81321
+  }
+}

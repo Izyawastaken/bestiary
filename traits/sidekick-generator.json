@@ -1,0 +1,18 @@
+{
+  "name": "Sidekick Generator",
+  "slug": "sidekick-generator",
+  "url": "/traits/sidekick-generator.json",
+  "id": 866,
+  "kind": "trait",
+  "name_key": "Sidekick Generator",
+  "description": "Whenever {Sidekick} is applied to this monster: Generates {1} {random Aether}.",
+  "description_key": "Whenever {Sidekick} is applied to this monster: Generates {1} {random Aether}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 118188
+  }
+}

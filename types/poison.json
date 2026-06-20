@@ -1,0 +1,13 @@
+{
+  "name": "Poison",
+  "slug": "poison",
+  "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn.",
+  "description_key": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55431
+  }
+}

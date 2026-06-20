@@ -1,0 +1,35 @@
+{
+  "name": "Stardust",
+  "slug": "stardust",
+  "url": "/actions/stardust.json",
+  "id": 1452,
+  "kind": "action",
+  "name_key": "Stardust",
+  "description": "If this Monster has [3] or fewer {Age} stacks, applies {Age} on it. Otherwise generates {Wild} / {Wild} Aether. ",
+  "description_key": "If this Monster has [3] or fewer {Age} stacks, applies {Age} on it. Otherwise generates {Wild} / {Wild} Aether. ",
+  "description_status": "direct",
+  "effect_components": [
+    "ActionApplyBuff",
+    "ActionGenerateAether"
+  ],
+  "skill_type": "shared",
+  "types": [],
+  "cost": {
+    "fire": 1,
+    "water": 0,
+    "wind": 0,
+    "earth": 1,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "self_or_owner",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": true,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 105123
+  }
+}

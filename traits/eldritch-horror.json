@@ -1,0 +1,18 @@
+{
+  "name": "Eldritch Horror",
+  "slug": "eldritch-horror",
+  "url": "/traits/eldritch-horror.json",
+  "id": 1207,
+  "kind": "trait",
+  "name_key": "Eldritch Horror",
+  "description": "Gains {Aging}. For every {0} {Age}: Applies {Terror} stacks to the enemy with the lowest amount of {Terror} equal to the total amount of {Age} on all allies.",
+  "description_key": "Gains {Aging}. For every {0} {Age}: Applies {Terror} stacks to the enemy with the lowest amount of {Terror} equal to the total amount of {Age} on all allies.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 52855
+  }
+}

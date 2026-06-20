@@ -1,0 +1,18 @@
+{
+  "name": "Defense",
+  "slug": "defense",
+  "url": "/perks/defense.json",
+  "id": 1343,
+  "kind": "perk",
+  "name_key": "Defense",
+  "short_name": "Defense",
+  "short_name_key": "Defense",
+  "description": "Reduces damage of each incoming [Hit] by {0}.",
+  "description_key": "Reduces damage of each incoming [Hit] by {0}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23959
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Evasion",
+  "slug": "evasion",
+  "url": "/perks/evasion.json",
+  "id": 1347,
+  "kind": "perk",
+  "name_key": "Evasion",
+  "short_name": "Evasion",
+  "short_name_key": "Evasion",
+  "description": "Grants a {0%} chance to evade each incoming [Hit].",
+  "description_key": "Grants a {0%} chance to evade each incoming [Hit].",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23957
+  }
+}

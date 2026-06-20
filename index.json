@@ -1,0 +1,934 @@
+{
+  "name": "Aethermancer KPI",
+  "description": "Static JSON data extracted from Aethermancer Unity assets.",
+  "version": 1,
+  "resources": {
+    "monsters": {
+      "count": 31,
+      "url": "/monsters/index.json"
+    },
+    "actions": {
+      "count": 380,
+      "url": "/actions/index.json"
+    },
+    "traits": {
+      "count": 242,
+      "url": "/traits/index.json"
+    },
+    "perks": {
+      "count": 93,
+      "url": "/perks/index.json"
+    },
+    "types": {
+      "count": 23,
+      "url": "/types/index.json"
+    },
+    "locales": {
+      "english": "/locales/en.json"
+    }
+  },
+  "sample": [
+    {
+      "id": 323,
+      "monster_id": 27,
+      "name": "Ammit",
+      "slug": "ammit",
+      "url": "/monsters/ammit.json",
+      "description": null,
+      "main_type": "hybrid",
+      "elements": [
+        "Earth",
+        "Fire"
+      ],
+      "types": [
+        {
+          "name": "Tank",
+          "slug": "tank",
+          "url": "/types/tank.json",
+          "description": "This Type focuses on protecting other allies and retaliating against enemies."
+        },
+        {
+          "name": "Summon",
+          "slug": "summon",
+          "url": "/types/summon.json",
+          "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+        },
+        {
+          "name": "Regeneration",
+          "slug": "regeneration",
+          "url": "/types/regeneration.json",
+          "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+        }
+      ],
+      "base_stats": {
+        "max_health": 45,
+        "start_perk_count": 1
+      },
+      "poise": {
+        "stagger_weaknesses": [
+          {
+            "element": "wind",
+            "hits": 3.0
+          }
+        ],
+        "boss_stagger_weaknesses": [],
+        "boss_alternative_stagger_weaknesses": [],
+        "impossible_to_stagger": false
+      },
+      "abilities": {
+        "signature_trait": {
+          "name": "Glutton",
+          "slug": "glutton",
+          "url": "/traits/glutton.json",
+          "description": "{Regeneration} heals this monster for {0%} of its max health, rounded up, but doesn’t trigger at the start of turn. {On Attack} from this monster or its {minions}: Triggers {Regeneration} on self and deals an {Earth} / {Fire} [Hit] to target enemy equal to the healed amount."
+        },
+        "start_actions": [
+          {
+            "name": "Sprout",
+            "slug": "sprout",
+            "url": "/actions/sprout.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionApplyBuff",
+              "ActionApplyBuff",
+              "ActionModifyMaxHealth"
+            ]
+          },
+          {
+            "name": "Summon Lance Fire",
+            "slug": "summon-lance-fire",
+            "url": "/actions/summon-lance-fire.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionSummon"
+            ]
+          }
+        ],
+        "elite_trait": null
+      },
+      "perks": [
+        {
+          "name": "Defense",
+          "slug": "defense",
+          "url": "/perks/defense.json",
+          "description": "Reduces damage of each incoming [Hit] by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Initial Regeneration",
+          "slug": "initial-regeneration",
+          "url": "/perks/initial-regeneration.json",
+          "description": "At the start of combat: Applies {1} {Regeneration} to self.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Health",
+          "slug": "health",
+          "url": "/perks/health.json",
+          "description": "Increases this monster’s maximum health by {0}.",
+          "multiplier": 5.0
+        }
+      ],
+      "shifts": [
+        {
+          "main_type": null,
+          "base_max_health": null,
+          "elements": [
+            "Earth",
+            "Water"
+          ],
+          "types": [
+            {
+              "name": "Tank",
+              "slug": "tank",
+              "url": "/types/tank.json",
+              "description": "This Type focuses on protecting other allies and retaliating against enemies."
+            },
+            {
+              "name": "Critical",
+              "slug": "critical",
+              "url": "/types/critical.json",
+              "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+            },
+            {
+              "name": "Regeneration",
+              "slug": "regeneration",
+              "url": "/types/regeneration.json",
+              "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+            }
+          ],
+          "signature_trait": {
+            "name": "Glutton Shifted",
+            "slug": "glutton-shifted",
+            "url": "/traits/glutton-shifted.json",
+            "description": "{Regeneration} heals this monster for {0%} of its max health, rounded up, but doesn’t trigger at the start of turn. {On Attack} from this monster or its {minions}: Triggers {Regeneration} on self and deals an {Earth} / {Water} [Hit] to target enemy equal to the healed amount."
+          },
+          "start_actions": [
+            {
+              "name": "Sprout",
+              "slug": "sprout",
+              "url": "/actions/sprout.json",
+              "description": null,
+              "description_status": "runtime_generated_from_action_modifiers",
+              "effect_components": [
+                "ActionApplyBuff",
+                "ActionApplyBuff",
+                "ActionModifyMaxHealth"
+              ]
+            },
+            {
+              "name": "Cleansing Strike",
+              "slug": "cleansing-strike",
+              "url": "/actions/cleansing-strike.json",
+              "description": null,
+              "description_status": "runtime_generated_from_action_modifiers",
+              "effect_components": [
+                "ActionDamage",
+                "ActionRemoveBuff"
+              ]
+            }
+          ],
+          "perks": [
+            {
+              "name": "Crit Chance",
+              "slug": "crit-chance",
+              "url": "/perks/crit-chance.json",
+              "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+              "multiplier": 25.0
+            },
+            {
+              "name": "Initial Regeneration",
+              "slug": "initial-regeneration",
+              "url": "/perks/initial-regeneration.json",
+              "description": "At the start of combat: Applies {1} {Regeneration} to self.",
+              "multiplier": 1.0
+            },
+            {
+              "name": "Health",
+              "slug": "health",
+              "url": "/perks/health.json",
+              "description": "Increases this monster’s maximum health by {0}.",
+              "multiplier": 5.0
+            }
+          ]
+        }
+      ],
+      "source": {
+        "asset": "sharedassets1.assets",
+        "game_object_path_id": 113769,
+        "monster_component_path_id": 351783
+      }
+    },
+    {
+      "id": 1633,
+      "monster_id": 14,
+      "name": "Catzerker",
+      "slug": "catzerker",
+      "url": "/monsters/catzerker.json",
+      "description": null,
+      "main_type": "attacker",
+      "elements": [
+        "Fire",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Critical",
+          "slug": "critical",
+          "url": "/types/critical.json",
+          "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+        },
+        {
+          "name": "Regeneration",
+          "slug": "regeneration",
+          "url": "/types/regeneration.json",
+          "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+        },
+        {
+          "name": "Sidekick",
+          "slug": "sidekick",
+          "url": "/types/sidekick.json",
+          "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+        }
+      ],
+      "base_stats": {
+        "max_health": 35,
+        "start_perk_count": 1
+      },
+      "poise": {
+        "stagger_weaknesses": [
+          {
+            "element": "earth",
+            "hits": 4.0
+          }
+        ],
+        "boss_stagger_weaknesses": [],
+        "boss_alternative_stagger_weaknesses": [],
+        "impossible_to_stagger": false
+      },
+      "abilities": {
+        "signature_trait": {
+          "name": "Critical Mass",
+          "slug": "critical-mass",
+          "url": "/traits/critical-mass.json",
+          "description": "{On Crit}: {0;2%} chance to apply a {Random Buff} to self. \nWhenever this monster applies a buff: Heals the buffed monster for {1;1}."
+        },
+        "start_actions": [
+          {
+            "name": "Support",
+            "slug": "support",
+            "url": "/actions/support.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionApplyBuff",
+              "ActionApplyBuff"
+            ]
+          },
+          {
+            "name": "Long Slash",
+            "slug": "long-slash",
+            "url": "/actions/long-slash.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionDamage",
+              "ActionApplyBuff"
+            ]
+          }
+        ],
+        "elite_trait": null
+      },
+      "perks": [
+        {
+          "name": "Crit Chance",
+          "slug": "crit-chance",
+          "url": "/perks/crit-chance.json",
+          "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+          "multiplier": 25.0
+        },
+        {
+          "name": "Damage Modifier",
+          "slug": "damage-modifier",
+          "url": "/perks/damage-modifier.json",
+          "description": "Increases damage of each [Hit] by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Heal Bonus",
+          "slug": "heal-bonus",
+          "url": "/perks/heal-bonus.json",
+          "description": "Increases healing of each heal by {0}.",
+          "multiplier": 1.0
+        }
+      ],
+      "shifts": [
+        {
+          "main_type": null,
+          "base_max_health": null,
+          "elements": [
+            "Fire",
+            "Wind"
+          ],
+          "types": [
+            {
+              "name": "Critical",
+              "slug": "critical",
+              "url": "/types/critical.json",
+              "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+            },
+            {
+              "name": "Force",
+              "slug": "force",
+              "url": "/types/force.json",
+              "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+            },
+            {
+              "name": "Sidekick",
+              "slug": "sidekick",
+              "url": "/types/sidekick.json",
+              "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+            }
+          ],
+          "signature_trait": null,
+          "start_actions": [
+            {
+              "name": "Tempering",
+              "slug": "tempering",
+              "url": "/actions/tempering.json",
+              "description": null,
+              "description_status": "runtime_generated_from_action_modifiers",
+              "effect_components": [
+                "ActionApplyBuff"
+              ]
+            },
+            {
+              "name": "Long Slash",
+              "slug": "long-slash",
+              "url": "/actions/long-slash.json",
+              "description": null,
+              "description_status": "runtime_generated_from_action_modifiers",
+              "effect_components": [
+                "ActionDamage",
+                "ActionApplyBuff"
+              ]
+            }
+          ],
+          "perks": [
+            {
+              "name": "Crit Chance",
+              "slug": "crit-chance",
+              "url": "/perks/crit-chance.json",
+              "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+              "multiplier": 25.0
+            },
+            {
+              "name": "Damage Modifier",
+              "slug": "damage-modifier",
+              "url": "/perks/damage-modifier.json",
+              "description": "Increases damage of each [Hit] by {0}.",
+              "multiplier": 1.0
+            },
+            {
+              "name": "Crit Damage Bonus",
+              "slug": "crit-damage-bonus",
+              "url": "/perks/crit-damage-bonus.json",
+              "description": "Increases damage of each {Critical Hit} by {0}.",
+              "multiplier": 2.0
+            }
+          ]
+        }
+      ],
+      "source": {
+        "asset": "sharedassets1.assets",
+        "game_object_path_id": 23150,
+        "monster_component_path_id": 338532
+      }
+    },
+    {
+      "id": 718,
+      "monster_id": 2,
+      "name": "Cherufe",
+      "slug": "cherufe",
+      "url": "/monsters/cherufe.json",
+      "description": null,
+      "main_type": "attacker",
+      "elements": [
+        "Earth",
+        "Fire"
+      ],
+      "types": [
+        {
+          "name": "Critical",
+          "slug": "critical",
+          "url": "/types/critical.json",
+          "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+        },
+        {
+          "name": "Purge",
+          "slug": "purge",
+          "url": "/types/purge.json",
+          "description": "This Type focuses on purging enemy Aether, which can prevent enemy Actions and minimize the damage you take from them."
+        },
+        {
+          "name": "Burn",
+          "slug": "burn",
+          "url": "/types/burn.json",
+          "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether."
+        }
+      ],
+      "base_stats": {
+        "max_health": 40,
+        "start_perk_count": 1
+      },
+      "poise": {
+        "stagger_weaknesses": [
+          {
+            "element": "water",
+            "hits": 4.0
+          }
+        ],
+        "boss_stagger_weaknesses": [],
+        "boss_alternative_stagger_weaknesses": [],
+        "impossible_to_stagger": false
+      },
+      "abilities": {
+        "signature_trait": {
+          "name": "Scorched Earth",
+          "slug": "scorched-earth",
+          "url": "/traits/scorched-earth.json",
+          "description": "Whenever one or more {Burn} stacks are applied to an enemy: Breaks {1} {Poise} on them. Triggers up to 5 times per turn."
+        },
+        "start_actions": [
+          {
+            "name": "Grapple",
+            "slug": "grapple",
+            "url": "/actions/grapple.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionDamage",
+              "ActionPurgeAether"
+            ]
+          },
+          {
+            "name": "Ignite",
+            "slug": "ignite",
+            "url": "/actions/ignite.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionDamage",
+              "ActionApplyBuff"
+            ]
+          }
+        ],
+        "elite_trait": null
+      },
+      "perks": [
+        {
+          "name": "Crit Chance",
+          "slug": "crit-chance",
+          "url": "/perks/crit-chance.json",
+          "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+          "multiplier": 25.0
+        },
+        {
+          "name": "Health",
+          "slug": "health",
+          "url": "/perks/health.json",
+          "description": "Increases this monster’s maximum health by {0}.",
+          "multiplier": 5.0
+        },
+        {
+          "name": "Defense",
+          "slug": "defense",
+          "url": "/perks/defense.json",
+          "description": "Reduces damage of each incoming [Hit] by {0}.",
+          "multiplier": 1.0
+        }
+      ],
+      "shifts": [
+        {
+          "main_type": null,
+          "base_max_health": null,
+          "elements": [
+            "Fire",
+            "Water"
+          ],
+          "types": [
+            {
+              "name": "Critical",
+              "slug": "critical",
+              "url": "/types/critical.json",
+              "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+            },
+            {
+              "name": "Purge",
+              "slug": "purge",
+              "url": "/types/purge.json",
+              "description": "This Type focuses on purging enemy Aether, which can prevent enemy Actions and minimize the damage you take from them."
+            },
+            {
+              "name": "Terror",
+              "slug": "terror",
+              "url": "/types/terror.json",
+              "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise."
+            }
+          ],
+          "signature_trait": {
+            "name": "Scorched Earth Shifted",
+            "slug": "scorched-earth-shifted",
+            "url": "/traits/scorched-earth-shifted.json",
+            "description": "Whenever one or more {Terror} stacks are applied to an enemy: Breaks {1} {Poise} on them. Triggers up to 5 times per turn."
+          },
+          "start_actions": [
+            {
+              "name": "Char",
+              "slug": "char",
+              "url": "/actions/char.json",
+              "description": null,
+              "description_status": "runtime_generated_from_action_modifiers",
+              "effect_components": [
+                "ActionDamage",
+                "ActionApplyBuff"
+              ]
+            },
+            {
+              "name": "Explosion",
+              "slug": "explosion",
+              "url": "/actions/explosion.json",
+              "description": null,
+              "description_status": "runtime_generated_from_action_modifiers",
+              "effect_components": [
+                "ActionDamage"
+              ]
+            }
+          ],
+          "perks": []
+        }
+      ],
+      "source": {
+        "asset": "sharedassets1.assets",
+        "game_object_path_id": 47331,
+        "monster_component_path_id": 328351
+      }
+    },
+    {
+      "id": 1340,
+      "monster_id": 11,
+      "name": "Cockatrice",
+      "slug": "cockatrice",
+      "url": "/monsters/cockatrice.json",
+      "description": null,
+      "main_type": "hybrid",
+      "elements": [
+        "Fire",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Tank",
+          "slug": "tank",
+          "url": "/types/tank.json",
+          "description": "This Type focuses on protecting other allies and retaliating against enemies."
+        },
+        {
+          "name": "Burn",
+          "slug": "burn",
+          "url": "/types/burn.json",
+          "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether."
+        },
+        {
+          "name": "Dodge",
+          "slug": "dodge",
+          "url": "/types/dodge.json",
+          "description": "This Type focuses on Dodge stacks, allowing allies to avoid taking damage from enemy Attacks."
+        }
+      ],
+      "base_stats": {
+        "max_health": 45,
+        "start_perk_count": 1
+      },
+      "poise": {
+        "stagger_weaknesses": [
+          {
+            "element": "fire",
+            "hits": 3.5
+          }
+        ],
+        "boss_stagger_weaknesses": [],
+        "boss_alternative_stagger_weaknesses": [],
+        "impossible_to_stagger": false
+      },
+      "abilities": {
+        "signature_trait": {
+          "name": "Hot Temper",
+          "slug": "hot-temper",
+          "url": "/traits/hot-temper.json",
+          "description": "{Retaliate}: Applies {0;1} {Temporary Power} to self. Every {1;0} times this Trait triggers: Applies {1;1} {Burn} to each enemy."
+        },
+        "start_actions": [
+          {
+            "name": "Heat",
+            "slug": "heat",
+            "url": "/actions/heat.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionDamage"
+            ]
+          },
+          {
+            "name": "Flurry",
+            "slug": "flurry",
+            "url": "/actions/flurry.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionDamage",
+              "ActionApplyBuff"
+            ]
+          }
+        ],
+        "elite_trait": null
+      },
+      "perks": [
+        {
+          "name": "Aether",
+          "slug": "aether",
+          "url": "/perks/aether.json",
+          "description": "At the start of your turn: Generates {0} additional [Aether] semi-randomly, preferring [Aether] this monster is missing for any of their {Actions}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Initial Dodge",
+          "slug": "initial-dodge",
+          "url": "/perks/initial-dodge.json",
+          "description": "At the start of combat: Applies {1} {Dodge} to self.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Additional Hit",
+          "slug": "additional-hit",
+          "url": "/perks/additional-hit.json",
+          "description": "{On Attack}: Deals an additional {3} damage [Hit].",
+          "multiplier": 1.0
+        }
+      ],
+      "shifts": [
+        {
+          "main_type": null,
+          "base_max_health": null,
+          "elements": [],
+          "types": [
+            {
+              "name": "Tank",
+              "slug": "tank",
+              "url": "/types/tank.json",
+              "description": "This Type focuses on protecting other allies and retaliating against enemies."
+            },
+            {
+              "name": "Burn",
+              "slug": "burn",
+              "url": "/types/burn.json",
+              "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether."
+            },
+            {
+              "name": "Shield",
+              "slug": "shield",
+              "url": "/types/shield.json",
+              "description": "This Type focuses on protecting allies through Shielding, which can prevent Corruption."
+            }
+          ],
+          "signature_trait": null,
+          "start_actions": [
+            {
+              "name": "Roar",
+              "slug": "roar",
+              "url": "/actions/roar.json",
+              "description": null,
+              "description_status": "runtime_generated_from_action_modifiers",
+              "effect_components": [
+                "ActionShield",
+                "ActionApplyBuff"
+              ]
+            },
+            {
+              "name": "Ignite",
+              "slug": "ignite",
+              "url": "/actions/ignite.json",
+              "description": null,
+              "description_status": "runtime_generated_from_action_modifiers",
+              "effect_components": [
+                "ActionDamage",
+                "ActionApplyBuff"
+              ]
+            }
+          ],
+          "perks": [
+            {
+              "name": "Shield Generator",
+              "slug": "shield-generator",
+              "url": "/perks/shield-generator.json",
+              "description": "At the start of your turn: {Shields} self for {1}.",
+              "multiplier": 2.0
+            },
+            {
+              "name": "Defense",
+              "slug": "defense",
+              "url": "/perks/defense.json",
+              "description": "Reduces damage of each incoming [Hit] by {0}.",
+              "multiplier": 1.0
+            },
+            {
+              "name": "Additional Hit",
+              "slug": "additional-hit",
+              "url": "/perks/additional-hit.json",
+              "description": "{On Attack}: Deals an additional {3} damage [Hit].",
+              "multiplier": 1.0
+            }
+          ]
+        }
+      ],
+      "source": {
+        "asset": "sharedassets1.assets",
+        "game_object_path_id": 43635,
+        "monster_component_path_id": 326900
+      }
+    },
+    {
+      "id": 324,
+      "monster_id": 23,
+      "name": "Dark Elder",
+      "slug": "dark-elder",
+      "url": "/monsters/dark-elder.json",
+      "description": null,
+      "main_type": "support",
+      "elements": [
+        "Earth",
+        "Fire"
+      ],
+      "types": [
+        {
+          "name": "Age",
+          "slug": "age",
+          "url": "/types/age.json",
+          "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on."
+        },
+        {
+          "name": "Summon",
+          "slug": "summon",
+          "url": "/types/summon.json",
+          "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+        },
+        {
+          "name": "Terror",
+          "slug": "terror",
+          "url": "/types/terror.json",
+          "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise."
+        }
+      ],
+      "base_stats": {
+        "max_health": 40,
+        "start_perk_count": 1
+      },
+      "poise": {
+        "stagger_weaknesses": [
+          {
+            "element": "wind",
+            "hits": 3.5
+          }
+        ],
+        "boss_stagger_weaknesses": [
+          {
+            "element": "water",
+            "hits": 3.5
+          }
+        ],
+        "boss_alternative_stagger_weaknesses": [],
+        "impossible_to_stagger": false
+      },
+      "abilities": {
+        "signature_trait": {
+          "name": "Feed The Void",
+          "slug": "feed-the-void",
+          "url": "/traits/feed-the-void.json",
+          "description": "Gains {Aging}. When another allied {minion} dies: Generates {Wild} [Aether] and applies [X] {Terror} to the enemy with the lowest amount of {Terror}, where [X] is the amount of Age on this monster."
+        },
+        "start_actions": [
+          {
+            "name": "Sacrifice",
+            "slug": "sacrifice",
+            "url": "/actions/sacrifice.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionSacrificeMinion",
+              "ActionShield",
+              "ActionHeal"
+            ]
+          },
+          {
+            "name": "Summon Lance Earth",
+            "slug": "summon-lance-earth",
+            "url": "/actions/summon-lance-earth.json",
+            "description": null,
+            "description_status": "runtime_generated_from_action_modifiers",
+            "effect_components": [
+              "ActionSummon"
+            ]
+          }
+        ],
+        "elite_trait": null
+      },
+      "perks": [
+        {
+          "name": "Aether",
+          "slug": "aether",
+          "url": "/perks/aether.json",
+          "description": "At the start of your turn: Generates {0} additional [Aether] semi-randomly, preferring [Aether] this monster is missing for any of their {Actions}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Debuff Mitigation",
+          "slug": "debuff-mitigation",
+          "url": "/perks/debuff-mitigation.json",
+          "description": "Debuffs deal {0} less damage against allies.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Minion Damage Modifier",
+          "slug": "minion-damage-modifier",
+          "url": "/perks/minion-damage-modifier.json",
+          "description": "Increases damage of allied {minions} by {0}.",
+          "multiplier": 1.0
+        }
+      ],
+      "shifts": [
+        {
+          "main_type": null,
+          "base_max_health": 45,
+          "elements": [],
+          "types": [
+            {
+              "name": "Age",
+              "slug": "age",
+              "url": "/types/age.json",
+              "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on."
+            },
+            {
+              "name": "Summon",
+              "slug": "summon",
+              "url": "/types/summon.json",
+              "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+            },
+            {
+              "name": "Burn",
+              "slug": "burn",
+              "url": "/types/burn.json",
+              "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether."
+            }
+          ],
+          "signature_trait": {
+            "name": "Feed The Void Shifted",
+            "slug": "feed-the-void-shifted",
+            "url": "/traits/feed-the-void-shifted.json",
+            "description": "Gains {Aging}. When another allied {minion} dies: Generates {Wild} [Aether] and applies [X] {Burn} to the enemy with the lowest amount of {Burn}, where [X] is the amount of Age on this monster."
+          },
+          "start_actions": [],
+          "perks": [
+            {
+              "name": "Minion Damage Modifier",
+              "slug": "minion-damage-modifier",
+              "url": "/perks/minion-damage-modifier.json",
+              "description": "Increases damage of allied {minions} by {0}.",
+              "multiplier": 1.0
+            },
+            {
+              "name": "Burn Damage Bonus",
+              "slug": "burn-damage-bonus",
+              "url": "/perks/burn-damage-bonus.json",
+              "description": "Increases damage of {Burn} against enemies by {0}.",
+              "multiplier": 1.0
+            },
+            {
+              "name": "Corruption Cleanse",
+              "slug": "corruption-cleanse",
+              "url": "/perks/corruption-cleanse.json",
+              "description": "At the end of combat: Cleanses {1} {Corruption} from self.",
+              "multiplier": 2.0
+            }
+          ]
+        }
+      ],
+      "source": {
+        "asset": "sharedassets1.assets",
+        "game_object_path_id": 113416,
+        "monster_component_path_id": 351639
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Rare Evasion",
+  "slug": "rare-evasion",
+  "url": "/perks/rare-evasion.json",
+  "id": 635,
+  "kind": "perk",
+  "name_key": "Evasion",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "Grants a {0%} chance to evade each incoming [Hit].",
+  "description_key": "Grants a {0%} chance to evade each incoming [Hit].",
+  "perk_tag": 0,
+  "perk_type": 1,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24004
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Power",
+  "slug": "power",
+  "description": "This Type focuses on Power stacks, which can build up to huge raw damage the longer the fight goes on.",
+  "description_key": "This Type focuses on Power stacks, which can build up to huge raw damage the longer the fight goes on.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55422
+  }
+}

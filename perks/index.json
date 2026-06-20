@@ -1,0 +1,562 @@
+{
+  "count": 93,
+  "results": [
+    {
+      "name": "Additional Hit",
+      "slug": "additional-hit",
+      "url": "/perks/additional-hit.json",
+      "description": "{On Attack}: Deals an additional {3} damage [Hit]."
+    },
+    {
+      "name": "Aether",
+      "slug": "aether",
+      "url": "/perks/aether.json",
+      "description": "At the start of your turn: Generates {0} additional [Aether] semi-randomly, preferring [Aether] this monster is missing for any of their {Actions}."
+    },
+    {
+      "name": "Aether Chance",
+      "slug": "aether-chance",
+      "url": "/perks/aether-chance.json",
+      "description": "{On Action}: {2%} chance to generate {random Aether}."
+    },
+    {
+      "name": "Aether Consumption",
+      "slug": "aether-consumption",
+      "url": "/perks/aether-consumption.json",
+      "description": "At the end of your turn: {3%} chance to {purge} {1} of your own [Aether] at random."
+    },
+    {
+      "name": "Base Damage Modifier",
+      "slug": "base-damage-modifier",
+      "url": "/perks/base-damage-modifier.json",
+      "description": "Increases damage of each [Hit] by {0}."
+    },
+    {
+      "name": "Buff Consumption",
+      "slug": "buff-consumption",
+      "url": "/perks/buff-consumption.json",
+      "description": "At the end of your turn: {2%} chance to consume {1} random buff on self."
+    },
+    {
+      "name": "Burn Damage Bonus",
+      "slug": "burn-damage-bonus",
+      "url": "/perks/burn-damage-bonus.json",
+      "description": "Increases damage of {Burn} against enemies by {0}."
+    },
+    {
+      "name": "Corruption Cleanse",
+      "slug": "corruption-cleanse",
+      "url": "/perks/corruption-cleanse.json",
+      "description": "At the end of combat: Cleanses {1} {Corruption} from self."
+    },
+    {
+      "name": "Crit Chance",
+      "slug": "crit-chance",
+      "url": "/perks/crit-chance.json",
+      "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}."
+    },
+    {
+      "name": "Crit Damage Bonus",
+      "slug": "crit-damage-bonus",
+      "url": "/perks/crit-damage-bonus.json",
+      "description": "Increases damage of each {Critical Hit} by {0}."
+    },
+    {
+      "name": "Damage Modifier",
+      "slug": "damage-modifier",
+      "url": "/perks/damage-modifier.json",
+      "description": "Increases damage of each [Hit] by {0}."
+    },
+    {
+      "name": "Debuff Cleanse",
+      "slug": "debuff-cleanse",
+      "url": "/perks/debuff-cleanse.json",
+      "description": "At the start of your turn: Cleanses {1} debuff from this monster."
+    },
+    {
+      "name": "Debuff Damage Bonus",
+      "slug": "debuff-damage-bonus",
+      "url": "/perks/debuff-damage-bonus.json",
+      "description": "Increases damage of debuffs against enemies by {0}."
+    },
+    {
+      "name": "Debuff Mitigation",
+      "slug": "debuff-mitigation",
+      "url": "/perks/debuff-mitigation.json",
+      "description": "Debuffs deal {0} less damage against allies."
+    },
+    {
+      "name": "Defense",
+      "slug": "defense",
+      "url": "/perks/defense.json",
+      "description": "Reduces damage of each incoming [Hit] by {0}."
+    },
+    {
+      "name": "Element Damage Increase Earth",
+      "slug": "element-damage-increase-earth",
+      "url": "/perks/element-damage-increase-earth.json",
+      "description": "Increases damage of each {Earth} [Hit] by {0}."
+    },
+    {
+      "name": "Element Damage Increase Fire",
+      "slug": "element-damage-increase-fire",
+      "url": "/perks/element-damage-increase-fire.json",
+      "description": "Increases damage of each {Fire} [Hit] by {0}."
+    },
+    {
+      "name": "Element Damage Increase Water",
+      "slug": "element-damage-increase-water",
+      "url": "/perks/element-damage-increase-water.json",
+      "description": "Increases damage of each {Water} [Hit] by {0}."
+    },
+    {
+      "name": "Element Damage Increase Wind",
+      "slug": "element-damage-increase-wind",
+      "url": "/perks/element-damage-increase-wind.json",
+      "description": "Increases damage of each {Wind} [Hit] by {0}."
+    },
+    {
+      "name": "Elemental Affinity Earth",
+      "slug": "elemental-affinity-earth",
+      "url": "/perks/elemental-affinity-earth.json",
+      "description": "{Basic Attacks} do {Earth} damage and generate {0} additional {Earth} [Aether]."
+    },
+    {
+      "name": "Elemental Affinity Fire",
+      "slug": "elemental-affinity-fire",
+      "url": "/perks/elemental-affinity-fire.json",
+      "description": "{Basic Attacks} do {Fire} damage and generate {0} additional {Fire} [Aether]."
+    },
+    {
+      "name": "Elemental Affinity Water",
+      "slug": "elemental-affinity-water",
+      "url": "/perks/elemental-affinity-water.json",
+      "description": "{Basic Attacks} do {Water} damage and generate {0} additional {Water} [Aether]."
+    },
+    {
+      "name": "Elemental Affinity Wind",
+      "slug": "elemental-affinity-wind",
+      "url": "/perks/elemental-affinity-wind.json",
+      "description": "{Basic Attacks} do {Wind} damage and generate {0} additional {Wind} [Aether]."
+    },
+    {
+      "name": "Elemental Generator Earth",
+      "slug": "elemental-generator-earth",
+      "url": "/perks/elemental-generator-earth.json",
+      "description": "{Basic Attacks} generate {0} additional {Earth} [Aether]."
+    },
+    {
+      "name": "Elemental Generator Fire",
+      "slug": "elemental-generator-fire",
+      "url": "/perks/elemental-generator-fire.json",
+      "description": "{Basic Attacks} generate {0} additional {Fire} [Aether]."
+    },
+    {
+      "name": "Elemental Generator Water",
+      "slug": "elemental-generator-water",
+      "url": "/perks/elemental-generator-water.json",
+      "description": "{Basic Attacks} generate {0} additional {Water} [Aether]."
+    },
+    {
+      "name": "Elemental Generator Wild",
+      "slug": "elemental-generator-wild",
+      "url": "/perks/elemental-generator-wild.json",
+      "description": "{Basic Attacks} generate {0} additional {Wild} [Aether]."
+    },
+    {
+      "name": "Elemental Generator Wind",
+      "slug": "elemental-generator-wind",
+      "url": "/perks/elemental-generator-wind.json",
+      "description": "{Basic Attacks} generate {0} additional {Wind} [Aether]."
+    },
+    {
+      "name": "Essence Summoning",
+      "slug": "essence-summoning",
+      "url": "/perks/essence-summoning.json",
+      "description": "{Minions} summoned by this monster gain +{0} {Essence}."
+    },
+    {
+      "name": "Evasion",
+      "slug": "evasion",
+      "url": "/perks/evasion.json",
+      "description": "Grants a {0%} chance to evade each incoming [Hit]."
+    },
+    {
+      "name": "Gold Bonus",
+      "slug": "gold-bonus",
+      "url": "/perks/gold-bonus.json",
+      "description": "Gains 1 extra gold after each fight."
+    },
+    {
+      "name": "Heal Bonus",
+      "slug": "heal-bonus",
+      "url": "/perks/heal-bonus.json",
+      "description": "Increases healing of each heal by {0}."
+    },
+    {
+      "name": "Heal Generator",
+      "slug": "heal-generator",
+      "url": "/perks/heal-generator.json",
+      "description": "At the start of your turn: Heals self for {1}."
+    },
+    {
+      "name": "Health",
+      "slug": "health",
+      "url": "/perks/health.json",
+      "description": "Increases this monster’s maximum health by {0}."
+    },
+    {
+      "name": "Initial Aether",
+      "slug": "initial-aether",
+      "url": "/perks/initial-aether.json",
+      "description": "At the start of combat: Generates {1} {random Aether}."
+    },
+    {
+      "name": "Initial Affliction",
+      "slug": "initial-affliction",
+      "url": "/perks/initial-affliction.json",
+      "description": "At the start of combat: Applies {1} {Affliction} to self and to a random enemy."
+    },
+    {
+      "name": "Initial Age",
+      "slug": "initial-age",
+      "url": "/perks/initial-age.json",
+      "description": "At the start of combat: Applies {1} {Age} to self."
+    },
+    {
+      "name": "Initial Burn",
+      "slug": "initial-burn",
+      "url": "/perks/initial-burn.json",
+      "description": "At the start of combat: Applies {1} {Burn} to a random enemy."
+    },
+    {
+      "name": "Initial Dodge",
+      "slug": "initial-dodge",
+      "url": "/perks/initial-dodge.json",
+      "description": "At the start of combat: Applies {1} {Dodge} to self."
+    },
+    {
+      "name": "Initial Force",
+      "slug": "initial-force",
+      "url": "/perks/initial-force.json",
+      "description": "At the start of combat: Applies {1} {Force} to self."
+    },
+    {
+      "name": "Initial Poison",
+      "slug": "initial-poison",
+      "url": "/perks/initial-poison.json",
+      "description": "At the start of combat: Applies {1} {Poison} to a random enemy."
+    },
+    {
+      "name": "Initial Power",
+      "slug": "initial-power",
+      "url": "/perks/initial-power.json",
+      "description": "At the start of combat: Applies {1} {Power} to self."
+    },
+    {
+      "name": "Initial Purge",
+      "slug": "initial-purge",
+      "url": "/perks/initial-purge.json",
+      "description": "At the start of combat: {Purges} {1} enemy Aether."
+    },
+    {
+      "name": "Initial Regeneration",
+      "slug": "initial-regeneration",
+      "url": "/perks/initial-regeneration.json",
+      "description": "At the start of combat: Applies {1} {Regeneration} to self."
+    },
+    {
+      "name": "Initial Shield",
+      "slug": "initial-shield",
+      "url": "/perks/initial-shield.json",
+      "description": "At the start of combat: {Shields} self for {1}."
+    },
+    {
+      "name": "Initial Sidekick",
+      "slug": "initial-sidekick",
+      "url": "/perks/initial-sidekick.json",
+      "description": "At the start of combat: Applies {1} {Sidekick} to self."
+    },
+    {
+      "name": "Initial Temporary Power",
+      "slug": "initial-temporary-power",
+      "url": "/perks/initial-temporary-power.json",
+      "description": "At the start of combat: Applies {1} {temporary Power} to self."
+    },
+    {
+      "name": "Initial Weakness",
+      "slug": "initial-weakness",
+      "url": "/perks/initial-weakness.json",
+      "description": "At the start of combat: Applies {1} {Weakness} to a random enemy."
+    },
+    {
+      "name": "Maverick Skill Chance Increase",
+      "slug": "maverick-skill-chance-increase",
+      "url": "/perks/maverick-skill-chance-increase.json",
+      "description": "Increases the monster's chance for getting a Maverick Skill offered on level up. The default chance is 50%."
+    },
+    {
+      "name": "Minion Damage Modifier",
+      "slug": "minion-damage-modifier",
+      "url": "/perks/minion-damage-modifier.json",
+      "description": "Increases damage of allied {minions} by {0}."
+    },
+    {
+      "name": "Minion Limit",
+      "slug": "minion-limit",
+      "url": "/perks/minion-limit.json",
+      "description": "This monster can have {0} additional {Minion} attached to it."
+    },
+    {
+      "name": "On Action Gain Affliction",
+      "slug": "on-action-gain-affliction",
+      "url": "/perks/on-action-gain-affliction.json",
+      "description": "{On Action}: {2%} chance to apply {1} {Affliction} to self and to a random enemy."
+    },
+    {
+      "name": "On Action Gain Burn",
+      "slug": "on-action-gain-burn",
+      "url": "/perks/on-action-gain-burn.json",
+      "description": "{On Action}: {2%} chance to apply {1} {Burn} to self."
+    },
+    {
+      "name": "On Action Gain Corruption",
+      "slug": "on-action-gain-corruption",
+      "url": "/perks/on-action-gain-corruption.json",
+      "description": "{On Action}: {2%} chance to apply {1} {Corruption} to self."
+    },
+    {
+      "name": "On Action Gain Dodge",
+      "slug": "on-action-gain-dodge",
+      "url": "/perks/on-action-gain-dodge.json",
+      "description": "{On Action}: {2%} chance to apply {Dodge} to self."
+    },
+    {
+      "name": "On Action Gain Force",
+      "slug": "on-action-gain-force",
+      "url": "/perks/on-action-gain-force.json",
+      "description": "{On Action}: {2%} chance to apply {Force} to self."
+    },
+    {
+      "name": "On Action Gain Poison",
+      "slug": "on-action-gain-poison",
+      "url": "/perks/on-action-gain-poison.json",
+      "description": "{On Action}: {2%} chance to apply {1} {Poison} to self."
+    },
+    {
+      "name": "On Action Gain Power",
+      "slug": "on-action-gain-power",
+      "url": "/perks/on-action-gain-power.json",
+      "description": "{On Action}: {2%} chance to apply {Power} to self."
+    },
+    {
+      "name": "On Action Gain Regeneration",
+      "slug": "on-action-gain-regeneration",
+      "url": "/perks/on-action-gain-regeneration.json",
+      "description": "{On Action}: {2%} chance to apply {Regeneration} to self."
+    },
+    {
+      "name": "On Action Gain Sidekick",
+      "slug": "on-action-gain-sidekick",
+      "url": "/perks/on-action-gain-sidekick.json",
+      "description": "{On Action}: {2%} chance to apply {Sidekick} to self."
+    },
+    {
+      "name": "On Action Gain Terror",
+      "slug": "on-action-gain-terror",
+      "url": "/perks/on-action-gain-terror.json",
+      "description": "{On Action}: {2%} chance to apply {1} {Terror} to self."
+    },
+    {
+      "name": "On Hit Apply Burn",
+      "slug": "on-hit-apply-burn",
+      "url": "/perks/on-hit-apply-burn.json",
+      "description": "{On Hit}: {2%} chance to apply {Burn}."
+    },
+    {
+      "name": "On Hit Apply Poison",
+      "slug": "on-hit-apply-poison",
+      "url": "/perks/on-hit-apply-poison.json",
+      "description": "{On Hit}: {2%} chance to apply {Poison}."
+    },
+    {
+      "name": "On Hit Apply Terror",
+      "slug": "on-hit-apply-terror",
+      "url": "/perks/on-hit-apply-terror.json",
+      "description": "{On Hit}: {2%} chance to apply {Terror}."
+    },
+    {
+      "name": "Poison Damage Bonus",
+      "slug": "poison-damage-bonus",
+      "url": "/perks/poison-damage-bonus.json",
+      "description": "Increases damage of {Poison} against enemies by {0}."
+    },
+    {
+      "name": "Rare Aether Chance",
+      "slug": "rare-aether-chance",
+      "url": "/perks/rare-aether-chance.json",
+      "description": "{On Action}: {2%} chance to generate {random Aether}."
+    },
+    {
+      "name": "Rare Base Damage Modifier",
+      "slug": "rare-base-damage-modifier",
+      "url": "/perks/rare-base-damage-modifier.json",
+      "description": "Increases damage of each [Hit] by {0}."
+    },
+    {
+      "name": "Rare Corruption Cleanse",
+      "slug": "rare-corruption-cleanse",
+      "url": "/perks/rare-corruption-cleanse.json",
+      "description": "At the end of combat: Cleanses {1} {Corruption} from self."
+    },
+    {
+      "name": "Rare Crit Chance",
+      "slug": "rare-crit-chance",
+      "url": "/perks/rare-crit-chance.json",
+      "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}."
+    },
+    {
+      "name": "Rare Debuff Cleanse",
+      "slug": "rare-debuff-cleanse",
+      "url": "/perks/rare-debuff-cleanse.json",
+      "description": "At the start of your turn: Cleanses {1} debuff from this monster."
+    },
+    {
+      "name": "Rare Defense",
+      "slug": "rare-defense",
+      "url": "/perks/rare-defense.json",
+      "description": "Reduces damage of each incoming [Hit] by {0}."
+    },
+    {
+      "name": "Rare Elemental Generator Wild",
+      "slug": "rare-elemental-generator-wild",
+      "url": "/perks/rare-elemental-generator-wild.json",
+      "description": "{Basic Attacks} generate {0} additional {Wild} [Aether]."
+    },
+    {
+      "name": "Rare Evasion",
+      "slug": "rare-evasion",
+      "url": "/perks/rare-evasion.json",
+      "description": "Grants a {0%} chance to evade each incoming [Hit]."
+    },
+    {
+      "name": "Rare Health",
+      "slug": "rare-health",
+      "url": "/perks/rare-health.json",
+      "description": "Increases this monster’s maximum health by {0}."
+    },
+    {
+      "name": "Rare Initial Weakness",
+      "slug": "rare-initial-weakness",
+      "url": "/perks/rare-initial-weakness.json",
+      "description": "At the start of combat: Applies {1} {Weakness} to a random enemy."
+    },
+    {
+      "name": "Rare Minion Damage Modifier",
+      "slug": "rare-minion-damage-modifier",
+      "url": "/perks/rare-minion-damage-modifier.json",
+      "description": "Increases damage of allied {minions} by {0}."
+    },
+    {
+      "name": "Rare On Action Gain Force",
+      "slug": "rare-on-action-gain-force",
+      "url": "/perks/rare-on-action-gain-force.json",
+      "description": "{On Action}: {2%} chance to apply {Force} to self."
+    },
+    {
+      "name": "Rare On Action Gain Power",
+      "slug": "rare-on-action-gain-power",
+      "url": "/perks/rare-on-action-gain-power.json",
+      "description": "{On Action}: {2%} chance to apply {Power} to self."
+    },
+    {
+      "name": "Rare On Hit Apply Burn",
+      "slug": "rare-on-hit-apply-burn",
+      "url": "/perks/rare-on-hit-apply-burn.json",
+      "description": "{On Hit}: {2%} chance to apply {Burn}."
+    },
+    {
+      "name": "Rare On Hit Apply Poison",
+      "slug": "rare-on-hit-apply-poison",
+      "url": "/perks/rare-on-hit-apply-poison.json",
+      "description": "{On Hit}: {2%} chance to apply {Poison}."
+    },
+    {
+      "name": "Rare On Hit Apply Terror",
+      "slug": "rare-on-hit-apply-terror",
+      "url": "/perks/rare-on-hit-apply-terror.json",
+      "description": "{On Hit}: {2%} chance to apply {Terror}."
+    },
+    {
+      "name": "Rare Shield Generator",
+      "slug": "rare-shield-generator",
+      "url": "/perks/rare-shield-generator.json",
+      "description": "At the start of your turn: {Shields} self for {1}."
+    },
+    {
+      "name": "Regeneration Bonus",
+      "slug": "regeneration-bonus",
+      "url": "/perks/regeneration-bonus.json",
+      "description": "Increases healing of {Regeneration} on allies by {0}."
+    },
+    {
+      "name": "Shield Bonus",
+      "slug": "shield-bonus",
+      "url": "/perks/shield-bonus.json",
+      "description": "Increases {Shielding} of each {Shield} on allies by {0}."
+    },
+    {
+      "name": "Shield Generator",
+      "slug": "shield-generator",
+      "url": "/perks/shield-generator.json",
+      "description": "At the start of your turn: {Shields} self for {1}."
+    },
+    {
+      "name": "Sidekick Damage Bonus",
+      "slug": "sidekick-damage-bonus",
+      "url": "/perks/sidekick-damage-bonus.json",
+      "description": "Increases damage of {Sidekick} on allies by {0}."
+    },
+    {
+      "name": "Summon Action",
+      "slug": "summon-action",
+      "url": "/perks/summon-action.json"
+    },
+    {
+      "name": "Support Reduction",
+      "slug": "support-reduction",
+      "url": "/perks/support-reduction.json",
+      "description": "All healing and {Shielding} this monster receives is reduced by {0}."
+    },
+    {
+      "name": "Terror Application",
+      "slug": "terror-application",
+      "url": "/perks/terror-application.json",
+      "description": "{Actions} that apply {Terror} apply {0} additional {Terror}."
+    },
+    {
+      "name": "Torment Reflection",
+      "slug": "torment-reflection",
+      "url": "/perks/torment-reflection.json",
+      "description": "Whenever a debuff is applied to any other monster in combat: {10%} chance to apply the same debuff to self."
+    },
+    {
+      "name": "Unknown",
+      "slug": "unknown",
+      "url": "/perks/unknown.json",
+      "description": "Unknown effect, but I bet it's exciting"
+    },
+    {
+      "name": "Weakness Bonus",
+      "slug": "weakness-bonus",
+      "url": "/perks/weakness-bonus.json",
+      "description": "Increases damage reduction of {Weakness} against enemies by {0}."
+    },
+    {
+      "name": "Wild Conversion",
+      "slug": "wild-conversion",
+      "url": "/perks/wild-conversion.json",
+      "description": "Converts the first {1} [Aether] generated by this monster each turn into {Wild} [Aether]."
+    }
+  ]
+}

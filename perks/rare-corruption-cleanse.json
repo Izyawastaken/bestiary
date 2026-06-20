@@ -1,0 +1,18 @@
+{
+  "name": "Rare Corruption Cleanse",
+  "slug": "rare-corruption-cleanse",
+  "url": "/perks/rare-corruption-cleanse.json",
+  "id": 1032,
+  "kind": "perk",
+  "name_key": "Corruption Cleanse",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "At the end of combat: Cleanses {1} {Corruption} from self.",
+  "description_key": "At the end of combat: Cleanses {1} {Corruption} from self.",
+  "perk_tag": 0,
+  "perk_type": 1,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24001
+  }
+}

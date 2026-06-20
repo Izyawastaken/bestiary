@@ -1,0 +1,18 @@
+{
+  "name": "Grim Servitude",
+  "slug": "grim-servitude",
+  "url": "/traits/grim-servitude.json",
+  "id": 1416,
+  "kind": "trait",
+  "name_key": "Grim Servitude",
+  "description": "{On Action} from an allied {minion}: Consumes {1} {Essence} on that {minion} to apply {1;1} {Terror} to [target enemy].",
+  "description_key": "{On Action} from an allied {minion}: Consumes {1} {Essence} on that {minion} to apply {1;1} {Terror} to [target enemy].",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63125
+  }
+}

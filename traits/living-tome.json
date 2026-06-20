@@ -1,0 +1,18 @@
+{
+  "name": "Living Tome",
+  "slug": "living-tome",
+  "url": "/traits/living-tome.json",
+  "id": 676,
+  "kind": "trait",
+  "name_key": "Living Tome",
+  "description": "Whenever your allies spend {0} Aether of each element, [Unleash Tome] may be used once. \n[Unleash Tome]: Uses a powerful [Action] without spending Aether and as a {Free Action}, from a choice of three random Actions. Wild Aether spent fills the least filled element.",
+  "description_key": "Whenever your allies spend {0} Aether of each element, [Unleash Tome] may be used once. \r\n[Unleash Tome]: Uses a powerful [Action] without spending Aether and as a {Free Action}, from a choice of three random Actions.",
+  "sidenote_key": "Wild Aether spent fills the least filled element.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 98056
+  }
+}

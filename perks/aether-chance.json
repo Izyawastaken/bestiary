@@ -1,0 +1,18 @@
+{
+  "name": "Aether Chance",
+  "slug": "aether-chance",
+  "url": "/perks/aether-chance.json",
+  "id": 1355,
+  "kind": "perk",
+  "name_key": "Aether Chance",
+  "short_name": "Aether Ch.",
+  "short_name_key": "Aether Ch.",
+  "description": "{On Action}: {2%} chance to generate {random Aether}.",
+  "description_key": "{On Action}: {2%} chance to generate {random Aether}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23974
+  }
+}

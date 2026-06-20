@@ -1,0 +1,18 @@
+{
+  "name": "Incorruptible",
+  "slug": "incorruptible",
+  "url": "/traits/incorruptible.json",
+  "id": 884,
+  "kind": "trait",
+  "name_key": "Incorruptible",
+  "description": "{Retaliate}: {Shields} self for {0;1}. If this Trait triggers {1;0} times: Cleanses {1;1} {Corruption} from self. Only cleanses Corruption up to once per combat.",
+  "description_key": "{Retaliate}: Applies {0;1} {Shield} to self. On every {1;0} {Retaliates}: Additionally cleanses {1;1} {Corruption} from self.",
+  "sidenote_key": "Only cleanses Corruption up to once per combat.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 119008
+  }
+}

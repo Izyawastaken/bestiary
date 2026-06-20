@@ -1,0 +1,18 @@
+{
+  "name": "Element Damage Increase Water",
+  "slug": "element-damage-increase-water",
+  "url": "/perks/element-damage-increase-water.json",
+  "id": 640,
+  "kind": "perk",
+  "name_key": "Water Damage",
+  "short_name": "Water Dmg",
+  "short_name_key": "Water Dmg",
+  "description": "Increases damage of each {Water} [Hit] by {0}.",
+  "description_key": "Increases damage of each {Water} [Hit] by {0}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23983
+  }
+}

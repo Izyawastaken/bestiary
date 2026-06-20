@@ -1,0 +1,18 @@
+{
+  "name": "Fierce Summoning",
+  "slug": "fierce-summoning",
+  "url": "/traits/fierce-summoning.json",
+  "id": 1407,
+  "kind": "trait",
+  "name_key": "Fierce Summoning",
+  "description": "Whenever an allied {minion} is summoned or dies: Applies {1} {Force} to its attached monster and {Shields} them for {2;1}.",
+  "description_key": "Whenever an allied {minion} is summoned or dies: Applies {1} {Force} to its attached monster and {Shields} them for {2;1}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63117
+  }
+}

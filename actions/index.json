@@ -1,0 +1,1923 @@
+{
+  "count": 380,
+  "results": [
+    {
+      "name": "Aerial Strike",
+      "slug": "aerial-strike",
+      "url": "/actions/aerial-strike.json"
+    },
+    {
+      "name": "Aether Breath Attack",
+      "slug": "aether-breath-attack",
+      "url": "/actions/aether-breath-attack.json"
+    },
+    {
+      "name": "Aether Reaper",
+      "slug": "aether-reaper",
+      "url": "/actions/aether-reaper.json"
+    },
+    {
+      "name": "Air Dart",
+      "slug": "air-dart",
+      "url": "/actions/air-dart.json"
+    },
+    {
+      "name": "Air Shield",
+      "slug": "air-shield",
+      "url": "/actions/air-shield.json"
+    },
+    {
+      "name": "Alchemical Blast",
+      "slug": "alchemical-blast",
+      "url": "/actions/alchemical-blast.json"
+    },
+    {
+      "name": "Alchemical Charge",
+      "slug": "alchemical-charge",
+      "url": "/actions/alchemical-charge.json"
+    },
+    {
+      "name": "Ancient Blast",
+      "slug": "ancient-blast",
+      "url": "/actions/ancient-blast.json"
+    },
+    {
+      "name": "Aqua Pounce",
+      "slug": "aqua-pounce",
+      "url": "/actions/aqua-pounce.json"
+    },
+    {
+      "name": "Aquatic Armor",
+      "slug": "aquatic-armor",
+      "url": "/actions/aquatic-armor.json"
+    },
+    {
+      "name": "Attack Preset",
+      "slug": "attack-preset",
+      "url": "/actions/attack-preset.json"
+    },
+    {
+      "name": "Awaken",
+      "slug": "awaken",
+      "url": "/actions/awaken.json"
+    },
+    {
+      "name": "Awaken Shifted",
+      "slug": "awaken-shifted",
+      "url": "/actions/awaken-shifted.json"
+    },
+    {
+      "name": "Ball Lightning",
+      "slug": "ball-lightning",
+      "url": "/actions/ball-lightning.json"
+    },
+    {
+      "name": "Blood Drain",
+      "slug": "blood-drain",
+      "url": "/actions/blood-drain.json"
+    },
+    {
+      "name": "Blood Reaper",
+      "slug": "blood-reaper",
+      "url": "/actions/blood-reaper.json"
+    },
+    {
+      "name": "Blossoming Strike",
+      "slug": "blossoming-strike",
+      "url": "/actions/blossoming-strike.json"
+    },
+    {
+      "name": "Boil",
+      "slug": "boil",
+      "url": "/actions/boil.json"
+    },
+    {
+      "name": "Boiling Soup",
+      "slug": "boiling-soup",
+      "url": "/actions/boiling-soup.json"
+    },
+    {
+      "name": "Bolster",
+      "slug": "bolster",
+      "url": "/actions/bolster.json"
+    },
+    {
+      "name": "Bone Chill",
+      "slug": "bone-chill",
+      "url": "/actions/bone-chill.json"
+    },
+    {
+      "name": "Bonfire",
+      "slug": "bonfire",
+      "url": "/actions/bonfire.json"
+    },
+    {
+      "name": "Brace",
+      "slug": "brace",
+      "url": "/actions/brace.json"
+    },
+    {
+      "name": "Brace Attack",
+      "slug": "brace-attack",
+      "url": "/actions/brace-attack.json"
+    },
+    {
+      "name": "Breeze",
+      "slug": "breeze",
+      "url": "/actions/breeze.json"
+    },
+    {
+      "name": "Bubble Trick",
+      "slug": "bubble-trick",
+      "url": "/actions/bubble-trick.json"
+    },
+    {
+      "name": "Burn Conversion",
+      "slug": "burn-conversion",
+      "url": "/actions/burn-conversion.json"
+    },
+    {
+      "name": "Burn Wave",
+      "slug": "burn-wave",
+      "url": "/actions/burn-wave.json"
+    },
+    {
+      "name": "Chain Lightning",
+      "slug": "chain-lightning",
+      "url": "/actions/chain-lightning.json"
+    },
+    {
+      "name": "Char",
+      "slug": "char",
+      "url": "/actions/char.json"
+    },
+    {
+      "name": "Charge Beam",
+      "slug": "charge-beam",
+      "url": "/actions/charge-beam.json"
+    },
+    {
+      "name": "Charge Up",
+      "slug": "charge-up",
+      "url": "/actions/charge-up.json"
+    },
+    {
+      "name": "Chernobog Corrupted Aether Back Arm",
+      "slug": "chernobog-corrupted-aether-back-arm",
+      "url": "/actions/chernobog-corrupted-aether-back-arm.json"
+    },
+    {
+      "name": "Chernobog Corrupted Aether Base",
+      "slug": "chernobog-corrupted-aether-base",
+      "url": "/actions/chernobog-corrupted-aether-base.json"
+    },
+    {
+      "name": "Chernobog Corrupted Aether Front Arm",
+      "slug": "chernobog-corrupted-aether-front-arm",
+      "url": "/actions/chernobog-corrupted-aether-front-arm.json"
+    },
+    {
+      "name": "Chernobog Corruptions Grasp",
+      "slug": "chernobog-corruptions-grasp",
+      "url": "/actions/chernobog-corruptions-grasp.json"
+    },
+    {
+      "name": "Chilling Shield",
+      "slug": "chilling-shield",
+      "url": "/actions/chilling-shield.json"
+    },
+    {
+      "name": "Chilling Trap",
+      "slug": "chilling-trap",
+      "url": "/actions/chilling-trap.json"
+    },
+    {
+      "name": "Cleansing Flame",
+      "slug": "cleansing-flame",
+      "url": "/actions/cleansing-flame.json"
+    },
+    {
+      "name": "Cleansing Rain",
+      "slug": "cleansing-rain",
+      "url": "/actions/cleansing-rain.json"
+    },
+    {
+      "name": "Cleansing Strike",
+      "slug": "cleansing-strike",
+      "url": "/actions/cleansing-strike.json"
+    },
+    {
+      "name": "Clone Summoning Action",
+      "slug": "clone-summoning-action",
+      "url": "/actions/clone-summoning-action.json"
+    },
+    {
+      "name": "Comet Rush",
+      "slug": "comet-rush",
+      "url": "/actions/comet-rush.json"
+    },
+    {
+      "name": "Crystal Charge",
+      "slug": "crystal-charge",
+      "url": "/actions/crystal-charge.json"
+    },
+    {
+      "name": "Crystal Mark",
+      "slug": "crystal-mark",
+      "url": "/actions/crystal-mark.json"
+    },
+    {
+      "name": "Crystal Mark Attack",
+      "slug": "crystal-mark-attack",
+      "url": "/actions/crystal-mark-attack.json"
+    },
+    {
+      "name": "Crystal Smash",
+      "slug": "crystal-smash",
+      "url": "/actions/crystal-smash.json"
+    },
+    {
+      "name": "Crystalize",
+      "slug": "crystalize",
+      "url": "/actions/crystalize.json"
+    },
+    {
+      "name": "Cutting Wind",
+      "slug": "cutting-wind",
+      "url": "/actions/cutting-wind.json"
+    },
+    {
+      "name": "Dampen",
+      "slug": "dampen",
+      "url": "/actions/dampen.json"
+    },
+    {
+      "name": "Decay Attack",
+      "slug": "decay-attack",
+      "url": "/actions/decay-attack.json"
+    },
+    {
+      "name": "Deep Breath",
+      "slug": "deep-breath",
+      "url": "/actions/deep-breath.json"
+    },
+    {
+      "name": "Default Attack",
+      "slug": "default-attack",
+      "url": "/actions/default-attack.json"
+    },
+    {
+      "name": "Default Basic Heal",
+      "slug": "default-basic-heal",
+      "url": "/actions/default-basic-heal.json"
+    },
+    {
+      "name": "Defend Action",
+      "slug": "defend-action",
+      "url": "/actions/defend-action.json"
+    },
+    {
+      "name": "Deluge Strike",
+      "slug": "deluge-strike",
+      "url": "/actions/deluge-strike.json"
+    },
+    {
+      "name": "Diamond Charm",
+      "slug": "diamond-charm",
+      "url": "/actions/diamond-charm.json"
+    },
+    {
+      "name": "Diamond Shield",
+      "slug": "diamond-shield",
+      "url": "/actions/diamond-shield.json"
+    },
+    {
+      "name": "Dissolve",
+      "slug": "dissolve",
+      "url": "/actions/dissolve.json"
+    },
+    {
+      "name": "Doom Bloom",
+      "slug": "doom-bloom",
+      "url": "/actions/doom-bloom.json"
+    },
+    {
+      "name": "Drift Guard",
+      "slug": "drift-guard",
+      "url": "/actions/drift-guard.json"
+    },
+    {
+      "name": "Drift Punch",
+      "slug": "drift-punch",
+      "url": "/actions/drift-punch.json"
+    },
+    {
+      "name": "Drown",
+      "slug": "drown",
+      "url": "/actions/drown.json"
+    },
+    {
+      "name": "Dust Grasp",
+      "slug": "dust-grasp",
+      "url": "/actions/dust-grasp.json"
+    },
+    {
+      "name": "Dust Strike",
+      "slug": "dust-strike",
+      "url": "/actions/dust-strike.json"
+    },
+    {
+      "name": "Earth Bolt",
+      "slug": "earth-bolt",
+      "url": "/actions/earth-bolt.json"
+    },
+    {
+      "name": "Earth Ritual",
+      "slug": "earth-ritual",
+      "url": "/actions/earth-ritual.json"
+    },
+    {
+      "name": "Electrical Jolt",
+      "slug": "electrical-jolt",
+      "url": "/actions/electrical-jolt.json"
+    },
+    {
+      "name": "Elixir",
+      "slug": "elixir",
+      "url": "/actions/elixir.json"
+    },
+    {
+      "name": "Ember Dart",
+      "slug": "ember-dart",
+      "url": "/actions/ember-dart.json"
+    },
+    {
+      "name": "Empty Action",
+      "slug": "empty-action",
+      "url": "/actions/empty-action.json",
+      "description": "This Monster has no Actions."
+    },
+    {
+      "name": "Endure",
+      "slug": "endure",
+      "url": "/actions/endure.json"
+    },
+    {
+      "name": "Energizing Strike",
+      "slug": "energizing-strike",
+      "url": "/actions/energizing-strike.json"
+    },
+    {
+      "name": "Energy Charm",
+      "slug": "energy-charm",
+      "url": "/actions/energy-charm.json"
+    },
+    {
+      "name": "Energy Rush",
+      "slug": "energy-rush",
+      "url": "/actions/energy-rush.json"
+    },
+    {
+      "name": "Envenom",
+      "slug": "envenom",
+      "url": "/actions/envenom.json"
+    },
+    {
+      "name": "Eon Shield",
+      "slug": "eon-shield",
+      "url": "/actions/eon-shield.json"
+    },
+    {
+      "name": "Epic Broth",
+      "slug": "epic-broth",
+      "url": "/actions/epic-broth.json",
+      "description": "Applies [2] {Force} to target ally. {Reactivates} that ally. Applies [2] {Cooking} to self."
+    },
+    {
+      "name": "Essence Eruption",
+      "slug": "essence-eruption",
+      "url": "/actions/essence-eruption.json"
+    },
+    {
+      "name": "Explosion",
+      "slug": "explosion",
+      "url": "/actions/explosion.json"
+    },
+    {
+      "name": "Explosive Burst",
+      "slug": "explosive-burst",
+      "url": "/actions/explosive-burst.json"
+    },
+    {
+      "name": "Explosive Release",
+      "slug": "explosive-release",
+      "url": "/actions/explosive-release.json"
+    },
+    {
+      "name": "Explosive Rush",
+      "slug": "explosive-rush",
+      "url": "/actions/explosive-rush.json"
+    },
+    {
+      "name": "Fear Reaper",
+      "slug": "fear-reaper",
+      "url": "/actions/fear-reaper.json"
+    },
+    {
+      "name": "Fearless Attack",
+      "slug": "fearless-attack",
+      "url": "/actions/fearless-attack.json"
+    },
+    {
+      "name": "Fearless Shifted Attack",
+      "slug": "fearless-shifted-attack",
+      "url": "/actions/fearless-shifted-attack.json"
+    },
+    {
+      "name": "Fiery Stabs",
+      "slug": "fiery-stabs",
+      "url": "/actions/fiery-stabs.json"
+    },
+    {
+      "name": "Fire Blast",
+      "slug": "fire-blast",
+      "url": "/actions/fire-blast.json"
+    },
+    {
+      "name": "Fire Bolt",
+      "slug": "fire-bolt",
+      "url": "/actions/fire-bolt.json"
+    },
+    {
+      "name": "Fire Charm",
+      "slug": "fire-charm",
+      "url": "/actions/fire-charm.json"
+    },
+    {
+      "name": "Fire Claws",
+      "slug": "fire-claws",
+      "url": "/actions/fire-claws.json"
+    },
+    {
+      "name": "Fire Dash",
+      "slug": "fire-dash",
+      "url": "/actions/fire-dash.json"
+    },
+    {
+      "name": "Fire Fang",
+      "slug": "fire-fang",
+      "url": "/actions/fire-fang.json"
+    },
+    {
+      "name": "Fire Ritual",
+      "slug": "fire-ritual",
+      "url": "/actions/fire-ritual.json"
+    },
+    {
+      "name": "Fire Storm",
+      "slug": "fire-storm",
+      "url": "/actions/fire-storm.json"
+    },
+    {
+      "name": "Flame Skewer",
+      "slug": "flame-skewer",
+      "url": "/actions/flame-skewer.json"
+    },
+    {
+      "name": "Flare Strike",
+      "slug": "flare-strike",
+      "url": "/actions/flare-strike.json"
+    },
+    {
+      "name": "Flash Burn",
+      "slug": "flash-burn",
+      "url": "/actions/flash-burn.json"
+    },
+    {
+      "name": "Flash Guard",
+      "slug": "flash-guard",
+      "url": "/actions/flash-guard.json"
+    },
+    {
+      "name": "Flurry",
+      "slug": "flurry",
+      "url": "/actions/flurry.json"
+    },
+    {
+      "name": "Force Of Flowers",
+      "slug": "force-of-flowers",
+      "url": "/actions/force-of-flowers.json"
+    },
+    {
+      "name": "Foreboding Rain",
+      "slug": "foreboding-rain",
+      "url": "/actions/foreboding-rain.json"
+    },
+    {
+      "name": "Forever Soup",
+      "slug": "forever-soup",
+      "url": "/actions/forever-soup.json"
+    },
+    {
+      "name": "Fortify",
+      "slug": "fortify",
+      "url": "/actions/fortify.json"
+    },
+    {
+      "name": "Foul Shield",
+      "slug": "foul-shield",
+      "url": "/actions/foul-shield.json"
+    },
+    {
+      "name": "Frightful Lightning",
+      "slug": "frightful-lightning",
+      "url": "/actions/frightful-lightning.json"
+    },
+    {
+      "name": "Gas Burner",
+      "slug": "gas-burner",
+      "url": "/actions/gas-burner.json"
+    },
+    {
+      "name": "Gem Chaos",
+      "slug": "gem-chaos",
+      "url": "/actions/gem-chaos.json"
+    },
+    {
+      "name": "Gemstone Crash",
+      "slug": "gemstone-crash",
+      "url": "/actions/gemstone-crash.json"
+    },
+    {
+      "name": "Gemstone Fist",
+      "slug": "gemstone-fist",
+      "url": "/actions/gemstone-fist.json"
+    },
+    {
+      "name": "Gemstone Healing",
+      "slug": "gemstone-healing",
+      "url": "/actions/gemstone-healing.json"
+    },
+    {
+      "name": "Generate Force",
+      "slug": "generate-force",
+      "url": "/actions/generate-force.json"
+    },
+    {
+      "name": "Glacier Shield",
+      "slug": "glacier-shield",
+      "url": "/actions/glacier-shield.json"
+    },
+    {
+      "name": "Glacier Smash",
+      "slug": "glacier-smash",
+      "url": "/actions/glacier-smash.json"
+    },
+    {
+      "name": "Glimmer",
+      "slug": "glimmer",
+      "url": "/actions/glimmer.json"
+    },
+    {
+      "name": "Glow",
+      "slug": "glow",
+      "url": "/actions/glow.json"
+    },
+    {
+      "name": "Grapple",
+      "slug": "grapple",
+      "url": "/actions/grapple.json"
+    },
+    {
+      "name": "Guardian Angel Action",
+      "slug": "guardian-angel-action",
+      "url": "/actions/guardian-angel-action.json"
+    },
+    {
+      "name": "Hail Storm",
+      "slug": "hail-storm",
+      "url": "/actions/hail-storm.json"
+    },
+    {
+      "name": "Hardening",
+      "slug": "hardening",
+      "url": "/actions/hardening.json"
+    },
+    {
+      "name": "Haste",
+      "slug": "haste",
+      "url": "/actions/haste.json"
+    },
+    {
+      "name": "Healing Brew",
+      "slug": "healing-brew",
+      "url": "/actions/healing-brew.json"
+    },
+    {
+      "name": "Healing Dust",
+      "slug": "healing-dust",
+      "url": "/actions/healing-dust.json"
+    },
+    {
+      "name": "Healing Slime",
+      "slug": "healing-slime",
+      "url": "/actions/healing-slime.json"
+    },
+    {
+      "name": "Heat",
+      "slug": "heat",
+      "url": "/actions/heat.json"
+    },
+    {
+      "name": "Hellfire Bolt",
+      "slug": "hellfire-bolt",
+      "url": "/actions/hellfire-bolt.json"
+    },
+    {
+      "name": "Hellfire Slash",
+      "slug": "hellfire-slash",
+      "url": "/actions/hellfire-slash.json"
+    },
+    {
+      "name": "Hex Shock",
+      "slug": "hex-shock",
+      "url": "/actions/hex-shock.json"
+    },
+    {
+      "name": "Hibernation",
+      "slug": "hibernation",
+      "url": "/actions/hibernation.json"
+    },
+    {
+      "name": "Holy Breath",
+      "slug": "holy-breath",
+      "url": "/actions/holy-breath.json"
+    },
+    {
+      "name": "Hundred Handed Attack",
+      "slug": "hundred-handed-attack",
+      "url": "/actions/hundred-handed-attack.json"
+    },
+    {
+      "name": "Hundred Handed Shifted Attack",
+      "slug": "hundred-handed-shifted-attack",
+      "url": "/actions/hundred-handed-shifted-attack.json"
+    },
+    {
+      "name": "Hurricane Punch",
+      "slug": "hurricane-punch",
+      "url": "/actions/hurricane-punch.json"
+    },
+    {
+      "name": "Ice Hollow Shield",
+      "slug": "ice-hollow-shield",
+      "url": "/actions/ice-hollow-shield.json"
+    },
+    {
+      "name": "Ice Smash",
+      "slug": "ice-smash",
+      "url": "/actions/ice-smash.json"
+    },
+    {
+      "name": "Ice Spears",
+      "slug": "ice-spears",
+      "url": "/actions/ice-spears.json"
+    },
+    {
+      "name": "Icy Assault",
+      "slug": "icy-assault",
+      "url": "/actions/icy-assault.json"
+    },
+    {
+      "name": "Icy Purge",
+      "slug": "icy-purge",
+      "url": "/actions/icy-purge.json"
+    },
+    {
+      "name": "Ignite",
+      "slug": "ignite",
+      "url": "/actions/ignite.json"
+    },
+    {
+      "name": "Immersion",
+      "slug": "immersion",
+      "url": "/actions/immersion.json"
+    },
+    {
+      "name": "Invigorate",
+      "slug": "invigorate",
+      "url": "/actions/invigorate.json"
+    },
+    {
+      "name": "Item Action",
+      "slug": "item-action",
+      "url": "/actions/item-action.json",
+      "description": "Use consumable items"
+    },
+    {
+      "name": "Item Action Aethermancer Whip",
+      "slug": "item-action-aethermancer-whip",
+      "url": "/actions/item-action-aethermancer-whip.json"
+    },
+    {
+      "name": "Item Action Aethermancer Whip Epic",
+      "slug": "item-action-aethermancer-whip-epic",
+      "url": "/actions/item-action-aethermancer-whip-epic.json"
+    },
+    {
+      "name": "Item Action Antidote Flask",
+      "slug": "item-action-antidote-flask",
+      "url": "/actions/item-action-antidote-flask.json"
+    },
+    {
+      "name": "Item Action Antidote Flask Epic",
+      "slug": "item-action-antidote-flask-epic",
+      "url": "/actions/item-action-antidote-flask-epic.json"
+    },
+    {
+      "name": "Item Action Capture Monster",
+      "slug": "item-action-capture-monster",
+      "url": "/actions/item-action-capture-monster.json",
+      "description": "Crafts a Memento of target staggered monster (if it is not already owned)."
+    },
+    {
+      "name": "Item Action Chromatic Scroll",
+      "slug": "item-action-chromatic-scroll",
+      "url": "/actions/item-action-chromatic-scroll.json",
+      "description": "Breaks {3} {Poise} on target enemy."
+    },
+    {
+      "name": "Item Action Chromatic Scroll Epic",
+      "slug": "item-action-chromatic-scroll-epic",
+      "url": "/actions/item-action-chromatic-scroll-epic.json",
+      "description": "Breaks {5} {Poise} on target enemy."
+    },
+    {
+      "name": "Item Action Deck Of Cards",
+      "slug": "item-action-deck-of-cards",
+      "url": "/actions/item-action-deck-of-cards.json",
+      "description": "Consumes all of your [Aether]. Then generates [7] random [Aether]."
+    },
+    {
+      "name": "Item Action Deck Of Cards Epic",
+      "slug": "item-action-deck-of-cards-epic",
+      "url": "/actions/item-action-deck-of-cards-epic.json",
+      "description": "Consumes all of your [Aether]. Then generates [11] random [Aether]."
+    },
+    {
+      "name": "Item Action Heroic Horn",
+      "slug": "item-action-heroic-horn",
+      "url": "/actions/item-action-heroic-horn.json"
+    },
+    {
+      "name": "Item Action Heroic Horn Epic",
+      "slug": "item-action-heroic-horn-epic",
+      "url": "/actions/item-action-heroic-horn-epic.json"
+    },
+    {
+      "name": "Item Action Hexing Harp",
+      "slug": "item-action-hexing-harp",
+      "url": "/actions/item-action-hexing-harp.json"
+    },
+    {
+      "name": "Item Action Hexing Harp Epic",
+      "slug": "item-action-hexing-harp-epic",
+      "url": "/actions/item-action-hexing-harp-epic.json"
+    },
+    {
+      "name": "Item Action Hourglass Of Undoing",
+      "slug": "item-action-hourglass-of-undoing",
+      "url": "/actions/item-action-hourglass-of-undoing.json"
+    },
+    {
+      "name": "Item Action Hourglass Of Undoing Epic",
+      "slug": "item-action-hourglass-of-undoing-epic",
+      "url": "/actions/item-action-hourglass-of-undoing-epic.json"
+    },
+    {
+      "name": "Item Action Monster Flask",
+      "slug": "item-action-monster-flask",
+      "url": "/actions/item-action-monster-flask.json"
+    },
+    {
+      "name": "Item Action Rodof Command",
+      "slug": "item-action-rodof-command",
+      "url": "/actions/item-action-rodof-command.json",
+      "description": "{Reactivates} target monster and applies [3] Corruption to it."
+    },
+    {
+      "name": "Item Action Rodof Command Epic",
+      "slug": "item-action-rodof-command-epic",
+      "url": "/actions/item-action-rodof-command-epic.json",
+      "description": "{Reactivates} target monster."
+    },
+    {
+      "name": "Item Action Shielding Dust",
+      "slug": "item-action-shielding-dust",
+      "url": "/actions/item-action-shielding-dust.json"
+    },
+    {
+      "name": "Item Action Shielding Dust Epic",
+      "slug": "item-action-shielding-dust-epic",
+      "url": "/actions/item-action-shielding-dust-epic.json"
+    },
+    {
+      "name": "Item Action Tea Of Many Spices",
+      "slug": "item-action-tea-of-many-spices",
+      "url": "/actions/item-action-tea-of-many-spices.json"
+    },
+    {
+      "name": "Item Action Tea Of Many Spices Epic",
+      "slug": "item-action-tea-of-many-spices-epic",
+      "url": "/actions/item-action-tea-of-many-spices-epic.json"
+    },
+    {
+      "name": "Item Action Void Crystal",
+      "slug": "item-action-void-crystal",
+      "url": "/actions/item-action-void-crystal.json"
+    },
+    {
+      "name": "Item Action Void Crystal Epic",
+      "slug": "item-action-void-crystal-epic",
+      "url": "/actions/item-action-void-crystal-epic.json"
+    },
+    {
+      "name": "Jewel Charm",
+      "slug": "jewel-charm",
+      "url": "/actions/jewel-charm.json"
+    },
+    {
+      "name": "Jewel Cutter",
+      "slug": "jewel-cutter",
+      "url": "/actions/jewel-cutter.json"
+    },
+    {
+      "name": "Lamentation Of Woes Attack",
+      "slug": "lamentation-of-woes-attack",
+      "url": "/actions/lamentation-of-woes-attack.json"
+    },
+    {
+      "name": "Lamentation Of Woes Shifted Attack",
+      "slug": "lamentation-of-woes-shifted-attack",
+      "url": "/actions/lamentation-of-woes-shifted-attack.json"
+    },
+    {
+      "name": "Lava Bolt",
+      "slug": "lava-bolt",
+      "url": "/actions/lava-bolt.json"
+    },
+    {
+      "name": "Lava Fling",
+      "slug": "lava-fling",
+      "url": "/actions/lava-fling.json"
+    },
+    {
+      "name": "Lava Soup",
+      "slug": "lava-soup",
+      "url": "/actions/lava-soup.json"
+    },
+    {
+      "name": "Lava Surge",
+      "slug": "lava-surge",
+      "url": "/actions/lava-surge.json"
+    },
+    {
+      "name": "Lava Tide",
+      "slug": "lava-tide",
+      "url": "/actions/lava-tide.json"
+    },
+    {
+      "name": "Leaves In The Wind",
+      "slug": "leaves-in-the-wind",
+      "url": "/actions/leaves-in-the-wind.json"
+    },
+    {
+      "name": "Leech Soup",
+      "slug": "leech-soup",
+      "url": "/actions/leech-soup.json"
+    },
+    {
+      "name": "Leeching Strike",
+      "slug": "leeching-strike",
+      "url": "/actions/leeching-strike.json"
+    },
+    {
+      "name": "Life Reaper",
+      "slug": "life-reaper",
+      "url": "/actions/life-reaper.json"
+    },
+    {
+      "name": "Light Beam",
+      "slug": "light-beam",
+      "url": "/actions/light-beam.json"
+    },
+    {
+      "name": "Lightning Assault",
+      "slug": "lightning-assault",
+      "url": "/actions/lightning-assault.json"
+    },
+    {
+      "name": "Lightning Bolt Trap",
+      "slug": "lightning-bolt-trap",
+      "url": "/actions/lightning-bolt-trap.json"
+    },
+    {
+      "name": "Lightning Bolt Trap Attack",
+      "slug": "lightning-bolt-trap-attack",
+      "url": "/actions/lightning-bolt-trap-attack.json"
+    },
+    {
+      "name": "Lightning Chaos",
+      "slug": "lightning-chaos",
+      "url": "/actions/lightning-chaos.json"
+    },
+    {
+      "name": "Lightning Charge",
+      "slug": "lightning-charge",
+      "url": "/actions/lightning-charge.json"
+    },
+    {
+      "name": "Lightning Shield",
+      "slug": "lightning-shield",
+      "url": "/actions/lightning-shield.json"
+    },
+    {
+      "name": "Long Slash",
+      "slug": "long-slash",
+      "url": "/actions/long-slash.json"
+    },
+    {
+      "name": "Meteor Charm",
+      "slug": "meteor-charm",
+      "url": "/actions/meteor-charm.json"
+    },
+    {
+      "name": "Mineralize",
+      "slug": "mineralize",
+      "url": "/actions/mineralize.json"
+    },
+    {
+      "name": "Mist",
+      "slug": "mist",
+      "url": "/actions/mist.json"
+    },
+    {
+      "name": "Moisturize",
+      "slug": "moisturize",
+      "url": "/actions/moisturize.json"
+    },
+    {
+      "name": "Molten Stabs",
+      "slug": "molten-stabs",
+      "url": "/actions/molten-stabs.json"
+    },
+    {
+      "name": "Mud Fist",
+      "slug": "mud-fist",
+      "url": "/actions/mud-fist.json"
+    },
+    {
+      "name": "Mud Fling",
+      "slug": "mud-fling",
+      "url": "/actions/mud-fling.json"
+    },
+    {
+      "name": "Mud Tide",
+      "slug": "mud-tide",
+      "url": "/actions/mud-tide.json"
+    },
+    {
+      "name": "Natural Cure",
+      "slug": "natural-cure",
+      "url": "/actions/natural-cure.json"
+    },
+    {
+      "name": "Nature Guard",
+      "slug": "nature-guard",
+      "url": "/actions/nature-guard.json"
+    },
+    {
+      "name": "No Attack",
+      "slug": "no-attack",
+      "url": "/actions/no-attack.json"
+    },
+    {
+      "name": "Noise",
+      "slug": "noise",
+      "url": "/actions/noise.json"
+    },
+    {
+      "name": "Nourish",
+      "slug": "nourish",
+      "url": "/actions/nourish.json"
+    },
+    {
+      "name": "Overheated Smash",
+      "slug": "overheated-smash",
+      "url": "/actions/overheated-smash.json"
+    },
+    {
+      "name": "Overslime",
+      "slug": "overslime",
+      "url": "/actions/overslime.json"
+    },
+    {
+      "name": "Petal Burst",
+      "slug": "petal-burst",
+      "url": "/actions/petal-burst.json"
+    },
+    {
+      "name": "Petal Cleanse",
+      "slug": "petal-cleanse",
+      "url": "/actions/petal-cleanse.json"
+    },
+    {
+      "name": "Petal Spell",
+      "slug": "petal-spell",
+      "url": "/actions/petal-spell.json"
+    },
+    {
+      "name": "Petal Storm",
+      "slug": "petal-storm",
+      "url": "/actions/petal-storm.json"
+    },
+    {
+      "name": "Pheromone Trap",
+      "slug": "pheromone-trap",
+      "url": "/actions/pheromone-trap.json"
+    },
+    {
+      "name": "Pheromone Trap Attack",
+      "slug": "pheromone-trap-attack",
+      "url": "/actions/pheromone-trap-attack.json"
+    },
+    {
+      "name": "Poise Break",
+      "slug": "poise-break",
+      "url": "/actions/poise-break.json"
+    },
+    {
+      "name": "Poison Wave",
+      "slug": "poison-wave",
+      "url": "/actions/poison-wave.json"
+    },
+    {
+      "name": "Poisoned Soup",
+      "slug": "poisoned-soup",
+      "url": "/actions/poisoned-soup.json"
+    },
+    {
+      "name": "Polar Wind",
+      "slug": "polar-wind",
+      "url": "/actions/polar-wind.json"
+    },
+    {
+      "name": "Pollen Blast",
+      "slug": "pollen-blast",
+      "url": "/actions/pollen-blast.json"
+    },
+    {
+      "name": "Pollen Shield",
+      "slug": "pollen-shield",
+      "url": "/actions/pollen-shield.json"
+    },
+    {
+      "name": "Power Brand",
+      "slug": "power-brand",
+      "url": "/actions/power-brand.json"
+    },
+    {
+      "name": "Precision Meteor",
+      "slug": "precision-meteor",
+      "url": "/actions/precision-meteor.json"
+    },
+    {
+      "name": "Preset",
+      "slug": "preset",
+      "url": "/actions/preset.json"
+    },
+    {
+      "name": "Rain Of Life",
+      "slug": "rain-of-life",
+      "url": "/actions/rain-of-life.json"
+    },
+    {
+      "name": "Reactive Shield",
+      "slug": "reactive-shield",
+      "url": "/actions/reactive-shield.json"
+    },
+    {
+      "name": "Reactive Storm",
+      "slug": "reactive-storm",
+      "url": "/actions/reactive-storm.json"
+    },
+    {
+      "name": "Reactive Trap",
+      "slug": "reactive-trap",
+      "url": "/actions/reactive-trap.json"
+    },
+    {
+      "name": "Reaper",
+      "slug": "reaper",
+      "url": "/actions/reaper.json",
+      "description": "Choose one of three Actions"
+    },
+    {
+      "name": "Reflective Strike",
+      "slug": "reflective-strike",
+      "url": "/actions/reflective-strike.json"
+    },
+    {
+      "name": "Reflective Trap",
+      "slug": "reflective-trap",
+      "url": "/actions/reflective-trap.json"
+    },
+    {
+      "name": "Reflective Trap Attack",
+      "slug": "reflective-trap-attack",
+      "url": "/actions/reflective-trap-attack.json"
+    },
+    {
+      "name": "Refreshment",
+      "slug": "refreshment",
+      "url": "/actions/refreshment.json"
+    },
+    {
+      "name": "Regeneration Bloom",
+      "slug": "regeneration-bloom",
+      "url": "/actions/regeneration-bloom.json"
+    },
+    {
+      "name": "Regrow",
+      "slug": "regrow",
+      "url": "/actions/regrow.json"
+    },
+    {
+      "name": "Reset Action Aether",
+      "slug": "reset-action-aether",
+      "url": "/actions/reset-action-aether.json"
+    },
+    {
+      "name": "Reset Action Burn",
+      "slug": "reset-action-burn",
+      "url": "/actions/reset-action-burn.json"
+    },
+    {
+      "name": "Reset Action Casual",
+      "slug": "reset-action-casual",
+      "url": "/actions/reset-action-casual.json"
+    },
+    {
+      "name": "Reset Action Chernobog",
+      "slug": "reset-action-chernobog",
+      "url": "/actions/reset-action-chernobog.json"
+    },
+    {
+      "name": "Reset Action Dodge",
+      "slug": "reset-action-dodge",
+      "url": "/actions/reset-action-dodge.json"
+    },
+    {
+      "name": "Reset Action Force",
+      "slug": "reset-action-force",
+      "url": "/actions/reset-action-force.json"
+    },
+    {
+      "name": "Reset Action Heal",
+      "slug": "reset-action-heal",
+      "url": "/actions/reset-action-heal.json"
+    },
+    {
+      "name": "Reset Action Poison",
+      "slug": "reset-action-poison",
+      "url": "/actions/reset-action-poison.json"
+    },
+    {
+      "name": "Reset Action Power",
+      "slug": "reset-action-power",
+      "url": "/actions/reset-action-power.json"
+    },
+    {
+      "name": "Reset Action Purge",
+      "slug": "reset-action-purge",
+      "url": "/actions/reset-action-purge.json"
+    },
+    {
+      "name": "Reset Action Regeneration",
+      "slug": "reset-action-regeneration",
+      "url": "/actions/reset-action-regeneration.json"
+    },
+    {
+      "name": "Reset Action Shield",
+      "slug": "reset-action-shield",
+      "url": "/actions/reset-action-shield.json"
+    },
+    {
+      "name": "Reset Action Sidekick",
+      "slug": "reset-action-sidekick",
+      "url": "/actions/reset-action-sidekick.json"
+    },
+    {
+      "name": "Reset Action Summon",
+      "slug": "reset-action-summon",
+      "url": "/actions/reset-action-summon.json"
+    },
+    {
+      "name": "Reset Action Terror",
+      "slug": "reset-action-terror",
+      "url": "/actions/reset-action-terror.json"
+    },
+    {
+      "name": "Reset Action Weakness",
+      "slug": "reset-action-weakness",
+      "url": "/actions/reset-action-weakness.json"
+    },
+    {
+      "name": "Reset Poise Action",
+      "slug": "reset-poise-action",
+      "url": "/actions/reset-poise-action.json"
+    },
+    {
+      "name": "Restore",
+      "slug": "restore",
+      "url": "/actions/restore.json"
+    },
+    {
+      "name": "Roar",
+      "slug": "roar",
+      "url": "/actions/roar.json"
+    },
+    {
+      "name": "Sacrifice",
+      "slug": "sacrifice",
+      "url": "/actions/sacrifice.json"
+    },
+    {
+      "name": "Scald",
+      "slug": "scald",
+      "url": "/actions/scald.json"
+    },
+    {
+      "name": "Seismic Healing",
+      "slug": "seismic-healing",
+      "url": "/actions/seismic-healing.json"
+    },
+    {
+      "name": "Shifted Reaper",
+      "slug": "shifted-reaper",
+      "url": "/actions/shifted-reaper.json",
+      "description": "Choose one of three Actions"
+    },
+    {
+      "name": "Shriek",
+      "slug": "shriek",
+      "url": "/actions/shriek.json"
+    },
+    {
+      "name": "Sidekick Attack",
+      "slug": "sidekick-attack",
+      "url": "/actions/sidekick-attack.json"
+    },
+    {
+      "name": "Sidekick Attack Double",
+      "slug": "sidekick-attack-double",
+      "url": "/actions/sidekick-attack-double.json"
+    },
+    {
+      "name": "Slime Shot",
+      "slug": "slime-shot",
+      "url": "/actions/slime-shot.json"
+    },
+    {
+      "name": "Slime Volley",
+      "slug": "slime-volley",
+      "url": "/actions/slime-volley.json"
+    },
+    {
+      "name": "Smog",
+      "slug": "smog",
+      "url": "/actions/smog.json"
+    },
+    {
+      "name": "Smoke",
+      "slug": "smoke",
+      "url": "/actions/smoke.json"
+    },
+    {
+      "name": "Snow Charm",
+      "slug": "snow-charm",
+      "url": "/actions/snow-charm.json"
+    },
+    {
+      "name": "Snow Mark",
+      "slug": "snow-mark",
+      "url": "/actions/snow-mark.json"
+    },
+    {
+      "name": "Snow Support",
+      "slug": "snow-support",
+      "url": "/actions/snow-support.json"
+    },
+    {
+      "name": "Snowy Embrace",
+      "slug": "snowy-embrace",
+      "url": "/actions/snowy-embrace.json"
+    },
+    {
+      "name": "Solar Ray",
+      "slug": "solar-ray",
+      "url": "/actions/solar-ray.json"
+    },
+    {
+      "name": "Solar Wind",
+      "slug": "solar-wind",
+      "url": "/actions/solar-wind.json"
+    },
+    {
+      "name": "Soothe",
+      "slug": "soothe",
+      "url": "/actions/soothe.json"
+    },
+    {
+      "name": "Sorcery",
+      "slug": "sorcery",
+      "url": "/actions/sorcery.json"
+    },
+    {
+      "name": "Sound Wave",
+      "slug": "sound-wave",
+      "url": "/actions/sound-wave.json"
+    },
+    {
+      "name": "Speed Of Sound",
+      "slug": "speed-of-sound",
+      "url": "/actions/speed-of-sound.json"
+    },
+    {
+      "name": "Spel Petal Shield",
+      "slug": "spel-petal-shield",
+      "url": "/actions/spel-petal-shield.json"
+    },
+    {
+      "name": "Spel Vampiric Seed",
+      "slug": "spel-vampiric-seed",
+      "url": "/actions/spel-vampiric-seed.json"
+    },
+    {
+      "name": "Sphinx Wild Aether Attack",
+      "slug": "sphinx-wild-aether-attack",
+      "url": "/actions/sphinx-wild-aether-attack.json"
+    },
+    {
+      "name": "Spore",
+      "slug": "spore",
+      "url": "/actions/spore.json"
+    },
+    {
+      "name": "Sprout",
+      "slug": "sprout",
+      "url": "/actions/sprout.json"
+    },
+    {
+      "name": "Star Beam",
+      "slug": "star-beam",
+      "url": "/actions/star-beam.json"
+    },
+    {
+      "name": "Stardust",
+      "slug": "stardust",
+      "url": "/actions/stardust.json",
+      "description": "If this Monster has [3] or fewer {Age} stacks, applies {Age} on it. Otherwise generates {Wild} / {Wild} Aether. "
+    },
+    {
+      "name": "Stealing Dust",
+      "slug": "stealing-dust",
+      "url": "/actions/stealing-dust.json"
+    },
+    {
+      "name": "Stoke The Fire",
+      "slug": "stoke-the-fire",
+      "url": "/actions/stoke-the-fire.json"
+    },
+    {
+      "name": "Stolen Gemstone",
+      "slug": "stolen-gemstone",
+      "url": "/actions/stolen-gemstone.json"
+    },
+    {
+      "name": "Stone Edge",
+      "slug": "stone-edge",
+      "url": "/actions/stone-edge.json"
+    },
+    {
+      "name": "Stone Fist",
+      "slug": "stone-fist",
+      "url": "/actions/stone-fist.json"
+    },
+    {
+      "name": "Stone Punch",
+      "slug": "stone-punch",
+      "url": "/actions/stone-punch.json"
+    },
+    {
+      "name": "Storm Slash",
+      "slug": "storm-slash",
+      "url": "/actions/storm-slash.json"
+    },
+    {
+      "name": "Strength",
+      "slug": "strength",
+      "url": "/actions/strength.json"
+    },
+    {
+      "name": "Sudden Splash",
+      "slug": "sudden-splash",
+      "url": "/actions/sudden-splash.json"
+    },
+    {
+      "name": "Summon Attack Faun",
+      "slug": "summon-attack-faun",
+      "url": "/actions/summon-attack-faun.json"
+    },
+    {
+      "name": "Summon Attack Impundulu",
+      "slug": "summon-attack-impundulu",
+      "url": "/actions/summon-attack-impundulu.json"
+    },
+    {
+      "name": "Summon Attack Kami",
+      "slug": "summon-attack-kami",
+      "url": "/actions/summon-attack-kami.json"
+    },
+    {
+      "name": "Summon Attack Lance Earth",
+      "slug": "summon-attack-lance-earth",
+      "url": "/actions/summon-attack-lance-earth.json"
+    },
+    {
+      "name": "Summon Attack Lance Fire",
+      "slug": "summon-attack-lance-fire",
+      "url": "/actions/summon-attack-lance-fire.json"
+    },
+    {
+      "name": "Summon Attack Lance Lightning",
+      "slug": "summon-attack-lance-lightning",
+      "url": "/actions/summon-attack-lance-lightning.json"
+    },
+    {
+      "name": "Summon Attack Lance Water",
+      "slug": "summon-attack-lance-water",
+      "url": "/actions/summon-attack-lance-water.json"
+    },
+    {
+      "name": "Summon Attack Lance Wind",
+      "slug": "summon-attack-lance-wind",
+      "url": "/actions/summon-attack-lance-wind.json"
+    },
+    {
+      "name": "Summon Attack Salamander",
+      "slug": "summon-attack-salamander",
+      "url": "/actions/summon-attack-salamander.json"
+    },
+    {
+      "name": "Summon Attack Totem Earth",
+      "slug": "summon-attack-totem-earth",
+      "url": "/actions/summon-attack-totem-earth.json"
+    },
+    {
+      "name": "Summon Attack Totem Fire",
+      "slug": "summon-attack-totem-fire",
+      "url": "/actions/summon-attack-totem-fire.json"
+    },
+    {
+      "name": "Summon Attack Totem Ice",
+      "slug": "summon-attack-totem-ice",
+      "url": "/actions/summon-attack-totem-ice.json"
+    },
+    {
+      "name": "Summon Attack Totem Water",
+      "slug": "summon-attack-totem-water",
+      "url": "/actions/summon-attack-totem-water.json"
+    },
+    {
+      "name": "Summon Attack Totem Wind",
+      "slug": "summon-attack-totem-wind",
+      "url": "/actions/summon-attack-totem-wind.json"
+    },
+    {
+      "name": "Summon Attack Wisp",
+      "slug": "summon-attack-wisp",
+      "url": "/actions/summon-attack-wisp.json"
+    },
+    {
+      "name": "Summon Attack Yokai",
+      "slug": "summon-attack-yokai",
+      "url": "/actions/summon-attack-yokai.json"
+    },
+    {
+      "name": "Summon Faun",
+      "slug": "summon-faun",
+      "url": "/actions/summon-faun.json"
+    },
+    {
+      "name": "Summon Impundulu",
+      "slug": "summon-impundulu",
+      "url": "/actions/summon-impundulu.json"
+    },
+    {
+      "name": "Summon Kami",
+      "slug": "summon-kami",
+      "url": "/actions/summon-kami.json"
+    },
+    {
+      "name": "Summon Lance Earth",
+      "slug": "summon-lance-earth",
+      "url": "/actions/summon-lance-earth.json"
+    },
+    {
+      "name": "Summon Lance Fire",
+      "slug": "summon-lance-fire",
+      "url": "/actions/summon-lance-fire.json"
+    },
+    {
+      "name": "Summon Lance Lightning",
+      "slug": "summon-lance-lightning",
+      "url": "/actions/summon-lance-lightning.json"
+    },
+    {
+      "name": "Summon Lance Water",
+      "slug": "summon-lance-water",
+      "url": "/actions/summon-lance-water.json"
+    },
+    {
+      "name": "Summon Lance Wind",
+      "slug": "summon-lance-wind",
+      "url": "/actions/summon-lance-wind.json"
+    },
+    {
+      "name": "Summon Salamander",
+      "slug": "summon-salamander",
+      "url": "/actions/summon-salamander.json"
+    },
+    {
+      "name": "Summon Totem Earth",
+      "slug": "summon-totem-earth",
+      "url": "/actions/summon-totem-earth.json"
+    },
+    {
+      "name": "Summon Totem Fire",
+      "slug": "summon-totem-fire",
+      "url": "/actions/summon-totem-fire.json"
+    },
+    {
+      "name": "Summon Totem Ice",
+      "slug": "summon-totem-ice",
+      "url": "/actions/summon-totem-ice.json"
+    },
+    {
+      "name": "Summon Totem Water",
+      "slug": "summon-totem-water",
+      "url": "/actions/summon-totem-water.json"
+    },
+    {
+      "name": "Summon Totem Wind",
+      "slug": "summon-totem-wind",
+      "url": "/actions/summon-totem-wind.json"
+    },
+    {
+      "name": "Summon Wisp",
+      "slug": "summon-wisp",
+      "url": "/actions/summon-wisp.json"
+    },
+    {
+      "name": "Summon Yokai",
+      "slug": "summon-yokai",
+      "url": "/actions/summon-yokai.json"
+    },
+    {
+      "name": "Supersonic Strike",
+      "slug": "supersonic-strike",
+      "url": "/actions/supersonic-strike.json"
+    },
+    {
+      "name": "Support",
+      "slug": "support",
+      "url": "/actions/support.json"
+    },
+    {
+      "name": "Swipe",
+      "slug": "swipe",
+      "url": "/actions/swipe.json"
+    },
+    {
+      "name": "Tempering",
+      "slug": "tempering",
+      "url": "/actions/tempering.json"
+    },
+    {
+      "name": "Temporal Borealis",
+      "slug": "temporal-borealis",
+      "url": "/actions/temporal-borealis.json",
+      "description": "Applies {Sidekick} to self. {Reactivates} target ally."
+    },
+    {
+      "name": "Thorn Of Ages",
+      "slug": "thorn-of-ages",
+      "url": "/actions/thorn-of-ages.json"
+    },
+    {
+      "name": "Thorns",
+      "slug": "thorns",
+      "url": "/actions/thorns.json"
+    },
+    {
+      "name": "Thorns Attack",
+      "slug": "thorns-attack",
+      "url": "/actions/thorns-attack.json"
+    },
+    {
+      "name": "Three Wishes",
+      "slug": "three-wishes",
+      "url": "/actions/three-wishes.json",
+      "description": "Choose one of three [Wish] Actions that have not been used in this combat yet."
+    },
+    {
+      "name": "Three Wishes Aether",
+      "slug": "three-wishes-aether",
+      "url": "/actions/three-wishes-aether.json"
+    },
+    {
+      "name": "Three Wishes Dodge",
+      "slug": "three-wishes-dodge",
+      "url": "/actions/three-wishes-dodge.json"
+    },
+    {
+      "name": "Three Wishes Force",
+      "slug": "three-wishes-force",
+      "url": "/actions/three-wishes-force.json"
+    },
+    {
+      "name": "Three Wishes Purge",
+      "slug": "three-wishes-purge",
+      "url": "/actions/three-wishes-purge.json"
+    },
+    {
+      "name": "Three Wishes Shifted",
+      "slug": "three-wishes-shifted",
+      "url": "/actions/three-wishes-shifted.json",
+      "description": "Choose one of three [Wish] Actions that have not been used in this combat yet."
+    },
+    {
+      "name": "Tides Of The Void Action",
+      "slug": "tides-of-the-void-action",
+      "url": "/actions/tides-of-the-void-action.json"
+    },
+    {
+      "name": "Torment Eruption",
+      "slug": "torment-eruption",
+      "url": "/actions/torment-eruption.json"
+    },
+    {
+      "name": "Torment Flux",
+      "slug": "torment-flux",
+      "url": "/actions/torment-flux.json"
+    },
+    {
+      "name": "Torment Nexus",
+      "slug": "torment-nexus",
+      "url": "/actions/torment-nexus.json"
+    },
+    {
+      "name": "Toxic Eruption",
+      "slug": "toxic-eruption",
+      "url": "/actions/toxic-eruption.json"
+    },
+    {
+      "name": "Toxic Healing",
+      "slug": "toxic-healing",
+      "url": "/actions/toxic-healing.json"
+    },
+    {
+      "name": "Toxic Slash",
+      "slug": "toxic-slash",
+      "url": "/actions/toxic-slash.json"
+    },
+    {
+      "name": "Toxic Sprawl",
+      "slug": "toxic-sprawl",
+      "url": "/actions/toxic-sprawl.json"
+    },
+    {
+      "name": "Transmutation",
+      "slug": "transmutation",
+      "url": "/actions/transmutation.json"
+    },
+    {
+      "name": "Tremble",
+      "slug": "tremble",
+      "url": "/actions/tremble.json"
+    },
+    {
+      "name": "Unknown",
+      "slug": "unknown",
+      "url": "/actions/unknown.json",
+      "description": "Unknown Action"
+    },
+    {
+      "name": "Unleash Tome",
+      "slug": "unleash-tome",
+      "url": "/actions/unleash-tome.json",
+      "description": "Uses a powerful action without spending Aether and as a Free Action, from a choice of three random actions."
+    },
+    {
+      "name": "Unstable Charm",
+      "slug": "unstable-charm",
+      "url": "/actions/unstable-charm.json"
+    },
+    {
+      "name": "Uplift",
+      "slug": "uplift",
+      "url": "/actions/uplift.json"
+    },
+    {
+      "name": "Vampiric Bite",
+      "slug": "vampiric-bite",
+      "url": "/actions/vampiric-bite.json"
+    },
+    {
+      "name": "Venom Fang",
+      "slug": "venom-fang",
+      "url": "/actions/venom-fang.json"
+    },
+    {
+      "name": "Viral Bloom",
+      "slug": "viral-bloom",
+      "url": "/actions/viral-bloom.json"
+    },
+    {
+      "name": "Viral Bloom Guard",
+      "slug": "viral-bloom-guard",
+      "url": "/actions/viral-bloom-guard.json"
+    },
+    {
+      "name": "Viral Burst",
+      "slug": "viral-burst",
+      "url": "/actions/viral-burst.json"
+    },
+    {
+      "name": "Void Blitz Earth",
+      "slug": "void-blitz-earth",
+      "url": "/actions/void-blitz-earth.json"
+    },
+    {
+      "name": "Void Blitz Fire",
+      "slug": "void-blitz-fire",
+      "url": "/actions/void-blitz-fire.json"
+    },
+    {
+      "name": "Void Blitz Neutral",
+      "slug": "void-blitz-neutral",
+      "url": "/actions/void-blitz-neutral.json"
+    },
+    {
+      "name": "Void Blitz Water",
+      "slug": "void-blitz-water",
+      "url": "/actions/void-blitz-water.json"
+    },
+    {
+      "name": "Void Blitz Wind",
+      "slug": "void-blitz-wind",
+      "url": "/actions/void-blitz-wind.json"
+    },
+    {
+      "name": "Void Lightning",
+      "slug": "void-lightning",
+      "url": "/actions/void-lightning.json"
+    },
+    {
+      "name": "Volcanic Essence",
+      "slug": "volcanic-essence",
+      "url": "/actions/volcanic-essence.json"
+    },
+    {
+      "name": "Volcanic Growth",
+      "slug": "volcanic-growth",
+      "url": "/actions/volcanic-growth.json"
+    },
+    {
+      "name": "Volcanic Guard",
+      "slug": "volcanic-guard",
+      "url": "/actions/volcanic-guard.json"
+    },
+    {
+      "name": "Volcanic Guard Attack",
+      "slug": "volcanic-guard-attack",
+      "url": "/actions/volcanic-guard-attack.json"
+    },
+    {
+      "name": "Volcanic Unity",
+      "slug": "volcanic-unity",
+      "url": "/actions/volcanic-unity.json"
+    },
+    {
+      "name": "Volcanic Uprise",
+      "slug": "volcanic-uprise",
+      "url": "/actions/volcanic-uprise.json"
+    },
+    {
+      "name": "Water Bolt",
+      "slug": "water-bolt",
+      "url": "/actions/water-bolt.json"
+    },
+    {
+      "name": "Water Charm",
+      "slug": "water-charm",
+      "url": "/actions/water-charm.json"
+    },
+    {
+      "name": "Water Ritual",
+      "slug": "water-ritual",
+      "url": "/actions/water-ritual.json"
+    },
+    {
+      "name": "Water Tone",
+      "slug": "water-tone",
+      "url": "/actions/water-tone.json"
+    },
+    {
+      "name": "Whirlpool",
+      "slug": "whirlpool",
+      "url": "/actions/whirlpool.json"
+    },
+    {
+      "name": "Wild Mark",
+      "slug": "wild-mark",
+      "url": "/actions/wild-mark.json"
+    },
+    {
+      "name": "Wild Mark Attack",
+      "slug": "wild-mark-attack",
+      "url": "/actions/wild-mark-attack.json"
+    },
+    {
+      "name": "Wild Ritual",
+      "slug": "wild-ritual",
+      "url": "/actions/wild-ritual.json"
+    },
+    {
+      "name": "Wildflower Harvest",
+      "slug": "wildflower-harvest",
+      "url": "/actions/wildflower-harvest.json"
+    },
+    {
+      "name": "Wildflower Shield",
+      "slug": "wildflower-shield",
+      "url": "/actions/wildflower-shield.json"
+    },
+    {
+      "name": "Wind Bolt",
+      "slug": "wind-bolt",
+      "url": "/actions/wind-bolt.json"
+    },
+    {
+      "name": "Wind Charm",
+      "slug": "wind-charm",
+      "url": "/actions/wind-charm.json"
+    },
+    {
+      "name": "Wind Heist",
+      "slug": "wind-heist",
+      "url": "/actions/wind-heist.json"
+    },
+    {
+      "name": "Wind Kick",
+      "slug": "wind-kick",
+      "url": "/actions/wind-kick.json"
+    },
+    {
+      "name": "Wind Ritual",
+      "slug": "wind-ritual",
+      "url": "/actions/wind-ritual.json"
+    },
+    {
+      "name": "Windfall",
+      "slug": "windfall",
+      "url": "/actions/windfall.json"
+    },
+    {
+      "name": "Windswept Strike",
+      "slug": "windswept-strike",
+      "url": "/actions/windswept-strike.json"
+    },
+    {
+      "name": "Winter Guard",
+      "slug": "winter-guard",
+      "url": "/actions/winter-guard.json"
+    },
+    {
+      "name": "Zephyr Punch",
+      "slug": "zephyr-punch",
+      "url": "/actions/zephyr-punch.json"
+    }
+  ]
+}

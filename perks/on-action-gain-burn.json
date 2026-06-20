@@ -1,0 +1,18 @@
+{
+  "name": "On Action Gain Burn",
+  "slug": "on-action-gain-burn",
+  "url": "/perks/on-action-gain-burn.json",
+  "id": 1259,
+  "kind": "perk",
+  "name_key": "Burn Chance",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "{On Action}: {2%} chance to apply {1} {Burn} to self.",
+  "description_key": "{On Action}: {2%} chance to apply {1} {Burn} to self.",
+  "perk_tag": 0,
+  "perk_type": 2,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23991
+  }
+}

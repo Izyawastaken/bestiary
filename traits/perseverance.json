@@ -1,0 +1,18 @@
+{
+  "name": "Perseverance",
+  "slug": "perseverance",
+  "url": "/traits/perseverance.json",
+  "id": 1200,
+  "kind": "trait",
+  "name_key": "Perseverance",
+  "description": "Whenever a debuff is applied to an ally: {2%} chance to apply {Dodge} to them.",
+  "description_key": "Whenever a debuff is applied to an ally: {2%} chance to apply {Dodge} to them.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 21472
+  }
+}

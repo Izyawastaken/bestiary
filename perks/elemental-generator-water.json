@@ -1,0 +1,18 @@
+{
+  "name": "Elemental Generator Water",
+  "slug": "elemental-generator-water",
+  "url": "/perks/elemental-generator-water.json",
+  "id": 624,
+  "kind": "perk",
+  "name_key": "Water Generator",
+  "short_name": "Water Gen.",
+  "short_name_key": "Water Gen.",
+  "description": "{Basic Attacks} generate {0} additional {Water} [Aether].",
+  "description_key": "{Basic Attacks} generate {0} additional {Water} [Aether].",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23984
+  }
+}

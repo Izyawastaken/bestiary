@@ -1,0 +1,18 @@
+{
+  "name": "Tailwind",
+  "slug": "tailwind",
+  "url": "/traits/tailwind.json",
+  "id": 1176,
+  "kind": "trait",
+  "name_key": "Tailwind",
+  "description": "Whenever an ally evades a [Hit]: Generates {Wind} [Aether]; if you have {3} or more {Wind} [Aether], {Wild} [Aether] is generated instead.  Triggers up to once per ally per turn.",
+  "description_key": "Whenever an ally evades a [Hit]: Generates {Wind} Aether; if you have {3} or more {Wind} Aether, {Wild} Aether is generated instead. ",
+  "sidenote_key": "Triggers up to once per ally per turn.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 107832
+  }
+}

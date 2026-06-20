@@ -1,0 +1,18 @@
+{
+  "name": "Synchronous Aging",
+  "slug": "synchronous-aging",
+  "url": "/traits/synchronous-aging.json",
+  "id": 1006,
+  "kind": "trait",
+  "name_key": "Synchronous Aging",
+  "description": "Whenever you reach [5] [Aether] of the same element: Applies {Age} and {Shields} all allies with {Age} for {1;1}. Triggers up to once per element per combat.",
+  "description_key": "Whenever you reach [5] [Aether] of the same element: Applies {Age} and {Shields} all allies with {Age} for {1;1}.",
+  "sidenote_key": "Triggers up to once per element per combat.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 114171
+  }
+}

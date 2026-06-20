@@ -1,0 +1,18 @@
+{
+  "name": "Shield Hit",
+  "slug": "shield-hit",
+  "url": "/traits/shield-hit.json",
+  "id": 1081,
+  "kind": "trait",
+  "name_key": "Shield Hit",
+  "description": "{On Attack}: Deals a [Hit] with damage equal to half this monster's {Shield}, rounded up.",
+  "description_key": "{On Attack}: Deals a [Hit] with damage equal to half this monster's {Shield}, rounded up.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 80425
+  }
+}

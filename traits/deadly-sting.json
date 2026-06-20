@@ -1,0 +1,18 @@
+{
+  "name": "Deadly Sting",
+  "slug": "deadly-sting",
+  "url": "/traits/deadly-sting.json",
+  "id": 1654,
+  "kind": "trait",
+  "name_key": "Deadly Sting",
+  "description": "{On Crit}, if it was triggered by {Force}: Applies {1} {Poison}.",
+  "description_key": "{On Crit}, if it was triggered by {Force}: Applies {1} {Poison}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 121916
+  }
+}

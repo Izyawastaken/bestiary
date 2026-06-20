@@ -1,0 +1,18 @@
+{
+  "name": "Aether",
+  "slug": "aether",
+  "url": "/perks/aether.json",
+  "id": 614,
+  "kind": "perk",
+  "name_key": "Aether",
+  "short_name": "Aether",
+  "short_name_key": "Aether",
+  "description": "At the start of your turn: Generates {0} additional [Aether] semi-randomly, preferring [Aether] this monster is missing for any of their {Actions}.",
+  "description_key": "At the start of your turn, generates {0} additional [Aether] based on this monster’s {Actions}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24007
+  }
+}

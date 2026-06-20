@@ -1,0 +1,18 @@
+{
+  "name": "On Action Gain Terror",
+  "slug": "on-action-gain-terror",
+  "url": "/perks/on-action-gain-terror.json",
+  "id": 1262,
+  "kind": "perk",
+  "name_key": "Terror Chance",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "{On Action}: {2%} chance to apply {1} {Terror} to self.",
+  "description_key": "{On Action}: {2%} chance to apply {1} {Terror} to self.",
+  "perk_tag": 0,
+  "perk_type": 2,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23958
+  }
+}

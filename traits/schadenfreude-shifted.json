@@ -1,0 +1,18 @@
+{
+  "name": "Schadenfreude Shifted",
+  "slug": "schadenfreude-shifted",
+  "url": "/traits/schadenfreude-shifted.json",
+  "id": 1570,
+  "kind": "trait",
+  "name_key": "Schadenfreude",
+  "description": "The first ally and the first enemy that use an [Action] each turn get {0} {Poison} or {0} {Burn} applied to them. \nThis monster gains +{2} Damage and +{3%} {Evasion} for every {1} debuff stacks among all monsters in combat.",
+  "description_key": "The first ally and the first enemy that use an [Action] each turn get {0} {Poison} or {0} {Burn} applied to them. This monster gains +{2} Damage and +{3%} {Evasion} for every {1} debuff stacks among all monsters in combat.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": true,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 108807
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Debuff Mitigation",
+  "slug": "debuff-mitigation",
+  "url": "/perks/debuff-mitigation.json",
+  "id": 1313,
+  "kind": "perk",
+  "name_key": "Debuff Mitigation",
+  "short_name": "Debuff Mtg.",
+  "short_name_key": "Debuff Mtg.",
+  "description": "Debuffs deal {0} less damage against allies.",
+  "description_key": "Debuffs deal {0} less damage against allies.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23997
+  }
+}

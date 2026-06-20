@@ -1,0 +1,35 @@
+{
+  "name": "Boil",
+  "slug": "boil",
+  "url": "/actions/boil.json",
+  "id": 1112,
+  "kind": "action",
+  "name_key": "Boil",
+  "description": null,
+  "description_key": null,
+  "description_status": "runtime_generated_from_action_modifiers",
+  "effect_components": [
+    "ActionGenerateAether",
+    "ActionApplyBuff"
+  ],
+  "skill_type": "shared",
+  "types": [],
+  "cost": {
+    "fire": 2,
+    "water": 0,
+    "wind": 0,
+    "earth": 0,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "self_or_owner",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": true,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 33769
+  }
+}

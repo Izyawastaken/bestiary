@@ -1,0 +1,18 @@
+{
+  "name": "Shining Spark Shifted",
+  "slug": "shining-spark-shifted",
+  "url": "/traits/shining-spark-shifted.json",
+  "id": 1577,
+  "kind": "trait",
+  "name_key": "Shining Spark",
+  "description": "Gains {Aging}. The first Hit of each {Attack} of this monster deals +[1] damage for every {0} buff stacks on it and {Shields} self equal to that amount.",
+  "description_key": "Gains {Aging}. The first Hit of each {Attack} of this monster deals +[1] damage for every {0} buff stacks on it and {Shields} self equal to that amount.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": true,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 98060
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Purge",
+  "slug": "purge",
+  "description": "This Type focuses on purging enemy Aether, which can prevent enemy Actions and minimize the damage you take from them.",
+  "description_key": "This Type focuses on purging enemy Aether, which can prevent enemy Actions and minimize the damage you take from them.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55426
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Elemental Affinity Water",
+  "slug": "elemental-affinity-water",
+  "url": "/perks/elemental-affinity-water.json",
+  "id": 987,
+  "kind": "perk",
+  "name_key": "Water Affinity",
+  "short_name": "Water Aff.",
+  "short_name_key": "Water Aff.",
+  "description": "{Basic Attacks} do {Water} damage and generate {0} additional {Water} [Aether].",
+  "description_key": "{Basic Attacks} do {Water} damage and generate {0} additional {Water} [Aether].",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23994
+  }
+}

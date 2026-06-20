@@ -1,0 +1,18 @@
+{
+  "name": "Primevel Blight",
+  "slug": "primevel-blight",
+  "url": "/traits/primevel-blight.json",
+  "id": 120,
+  "kind": "trait",
+  "name_key": "Primeval Blight",
+  "description": "{On Crit}: Applies {Poison}. \nThis monster gains +{0%} {Crit Chance} for every {Poison} stack on enemies.",
+  "description_key": "{On Crit}: Applies {Poison}. \nThis monster gains +{0%} {Crit Chance} for every {Poison} stack on enemies.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63309
+  }
+}

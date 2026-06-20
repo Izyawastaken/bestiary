@@ -1,0 +1,18 @@
+{
+  "name": "Toxic Summoning",
+  "slug": "toxic-summoning",
+  "url": "/traits/toxic-summoning.json",
+  "id": 1404,
+  "kind": "trait",
+  "name_key": "Toxic Summoning",
+  "description": "When an allied {minion} is summoned: Applies {1} {Poison} to all enemies. When an allied {minion} dies: Triggers {Poison} on all enemies.",
+  "description_key": "When an allied {minion} is summoned: Applies {1} {Poison} to all enemies. When an allied {minion} dies: Triggers {Poison} on all enemies.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63119
+  }
+}

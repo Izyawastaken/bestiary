@@ -1,0 +1,18 @@
+{
+  "name": "Heroic Defense",
+  "slug": "heroic-defense",
+  "url": "/traits/heroic-defense.json",
+  "id": 1382,
+  "kind": "trait",
+  "name_key": "Heroic Defense",
+  "description": "While this monster has {Force}, it gains +{0} {Defense} and takes {1;0} less {Corruption} from enemy [Attacks].",
+  "description_key": "While this monster has {Force}, it gains +{0} {Defense} and takes {1;0} less {Corruption} from enemy [Attacks].",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 73746
+  }
+}

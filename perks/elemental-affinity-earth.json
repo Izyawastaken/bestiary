@@ -1,0 +1,18 @@
+{
+  "name": "Elemental Affinity Earth",
+  "slug": "elemental-affinity-earth",
+  "url": "/perks/elemental-affinity-earth.json",
+  "id": 986,
+  "kind": "perk",
+  "name_key": "Earth Affinity",
+  "short_name": "Earth Aff.",
+  "short_name_key": "Earth Aff.",
+  "description": "{Basic Attacks} do {Earth} damage and generate {0} additional {Earth} [Aether].",
+  "description_key": "{Basic Attacks} do {Earth} damage and generate {0} additional {Earth} [Aether].",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24025
+  }
+}

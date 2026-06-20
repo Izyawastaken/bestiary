@@ -1,0 +1,18 @@
+{
+  "name": "Cosmic Wisdom",
+  "slug": "cosmic-wisdom",
+  "url": "/traits/cosmic-wisdom.json",
+  "id": 1361,
+  "kind": "trait",
+  "name_key": "Cosmic Wisdom",
+  "description": "Gains {Aging}. For every {0} Age: Generates {Wild} [Aether].",
+  "description_key": "Gains {Aging}. For every {0} Age: Generates {Wild} [Aether].",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 100071
+  }
+}

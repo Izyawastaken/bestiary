@@ -1,0 +1,18 @@
+{
+  "name": "Critical Purging",
+  "slug": "critical-purging",
+  "url": "/traits/critical-purging.json",
+  "id": 852,
+  "kind": "trait",
+  "name_key": "Critical Purging",
+  "description": "{Crit Chance} +{0;0%}.\nOn every {1;0} [Crits]: {Purges} {1;1} enemy [Aether].",
+  "description_key": "{Crit Chance} +{0;0%}.\nOn every {1;0} [Crits]: {Purges} {1;1} enemy [Aether].",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 27040
+  }
+}

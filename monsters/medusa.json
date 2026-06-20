@@ -1,0 +1,172 @@
+{
+  "id": 1525,
+  "monster_id": 28,
+  "name": "Medusa",
+  "slug": "medusa",
+  "url": "/monsters/medusa.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Earth",
+    "Water"
+  ],
+  "types": [
+    {
+      "name": "Poison",
+      "slug": "poison",
+      "url": "/types/poison.json",
+      "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn."
+    },
+    {
+      "name": "Affliction",
+      "slug": "affliction",
+      "url": "/types/affliction.json",
+      "description": "This Type focuses on applying debuffs to your own monsters, providing benefits for doing so."
+    },
+    {
+      "name": "Terror",
+      "slug": "terror",
+      "url": "/types/terror.json",
+      "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise."
+    }
+  ],
+  "base_stats": {
+    "max_health": 40,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "fire",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Lamentation Of Woes",
+      "slug": "lamentation-of-woes",
+      "url": "/traits/lamentation-of-woes.json",
+      "description": "{Retaliate}: Cleanses {0;1} debuff from self.\nFor every {1;0} debuffs cleansed from self: Triggers an [Attack] that deals [1] x [5] {Earth} / {Water} damage to all enemies and applies [4] {Affliction} to each enemy."
+    },
+    "start_actions": [
+      {
+        "name": "Endure",
+        "slug": "endure",
+        "url": "/actions/endure.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionHeal",
+          "ActionApplyBuff",
+          "ActionModifyCorruption"
+        ]
+      },
+      {
+        "name": "Cleansing Strike",
+        "slug": "cleansing-strike",
+        "url": "/actions/cleansing-strike.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionRemoveBuff"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Initial Affliction",
+      "slug": "initial-affliction",
+      "url": "/perks/initial-affliction.json",
+      "description": "At the start of combat: Applies {1} {Affliction} to self and to a random enemy.",
+      "multiplier": 3.0
+    },
+    {
+      "name": "Debuff Mitigation",
+      "slug": "debuff-mitigation",
+      "url": "/perks/debuff-mitigation.json",
+      "description": "Debuffs deal {0} less damage against allies.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Corruption Cleanse",
+      "slug": "corruption-cleanse",
+      "url": "/perks/corruption-cleanse.json",
+      "description": "At the end of combat: Cleanses {1} {Corruption} from self.",
+      "multiplier": 2.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Earth",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Poison",
+          "slug": "poison",
+          "url": "/types/poison.json",
+          "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn."
+        },
+        {
+          "name": "Affliction",
+          "slug": "affliction",
+          "url": "/types/affliction.json",
+          "description": "This Type focuses on applying debuffs to your own monsters, providing benefits for doing so."
+        },
+        {
+          "name": "Weakness",
+          "slug": "weakness",
+          "url": "/types/weakness.json",
+          "description": "This Type focuses on Weakness stacks, which can come in clutch to prevent damage from big enemy attacks."
+        }
+      ],
+      "signature_trait": {
+        "name": "Lamentation Of Woes Shifted",
+        "slug": "lamentation-of-woes-shifted",
+        "url": "/traits/lamentation-of-woes-shifted.json",
+        "description": "{Retaliate}: Cleanses {0;1} debuff from self.\nFor every {1;0} debuffs cleansed from self: Triggers an [Attack] that deals [1] x [6] {Earth} / {Wind} damage to all enemies and applies [4] {Affliction} to each enemy."
+      },
+      "start_actions": [
+        {
+          "name": "Endure",
+          "slug": "endure",
+          "url": "/actions/endure.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionHeal",
+            "ActionApplyBuff",
+            "ActionModifyCorruption"
+          ]
+        },
+        {
+          "name": "Windswept Strike",
+          "slug": "windswept-strike",
+          "url": "/actions/windswept-strike.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionRemoveBuff"
+          ]
+        }
+      ],
+      "perks": []
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 37823,
+    "monster_component_path_id": 343724
+  }
+}

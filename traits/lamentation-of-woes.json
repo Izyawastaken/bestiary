@@ -1,0 +1,18 @@
+{
+  "name": "Lamentation Of Woes",
+  "slug": "lamentation-of-woes",
+  "url": "/traits/lamentation-of-woes.json",
+  "id": 1524,
+  "kind": "trait",
+  "name_key": "Lamentation of Woes",
+  "description": "{Retaliate}: Cleanses {0;1} debuff from self.\nFor every {1;0} debuffs cleansed from self: Triggers an [Attack] that deals [1] x [5] {Earth} / {Water} damage to all enemies and applies [4] {Affliction} to each enemy.",
+  "description_key": "{Retaliate:} Cleanses {0;1} debuff from self.\nFor every {1;0} debuffs cleansed from self: Triggers an [Attack] that deals [1] x [4] {Earth} / {Water} damage to all enemies and applies [4] {Affliction} to each enemy.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 39232
+  }
+}

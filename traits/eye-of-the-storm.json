@@ -1,0 +1,18 @@
+{
+  "name": "Eye Of The Storm",
+  "slug": "eye-of-the-storm",
+  "url": "/traits/eye-of-the-storm.json",
+  "id": 1175,
+  "kind": "trait",
+  "name_key": "Eye of the Storm",
+  "description": "For every {0} {Wind} or {Wild damage} dealt by allies: Applies {Dodge} to the ally with the lowest amount of {Dodge}.",
+  "description_key": "For every {0} {Wind} or {Wild damage} dealt by allies: Applies {Dodge} to the ally with the lowest amount of {Dodge}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 118604
+  }
+}

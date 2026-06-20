@@ -1,0 +1,18 @@
+{
+  "name": "Into The Fray",
+  "slug": "into-the-fray",
+  "url": "/traits/into-the-fray.json",
+  "id": 1374,
+  "kind": "trait",
+  "name_key": "Into the Fray",
+  "description": "{On Dedicated Support Action}: Applies {1} {Force} to each ally.",
+  "description_key": "{On Dedicated Support Action}: Applies {1} {Force} to each ally.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 73744
+  }
+}

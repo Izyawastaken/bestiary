@@ -1,0 +1,18 @@
+{
+  "name": "Sword Song",
+  "slug": "sword-song",
+  "url": "/traits/sword-song.json",
+  "id": 1851,
+  "kind": "trait",
+  "name_key": "Sword Song",
+  "description": "{On Attack}, if {C0} or more Aether was consumed by it: Applies {Echo} to each ally and the [Attack] additionally counts as a {Support Action}.",
+  "description_key": "On Attack, if {C0} or more Aether was consumed by it: Applies Echo to each ally and the Attack additionally counts as a Support Action.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 22817
+  }
+}

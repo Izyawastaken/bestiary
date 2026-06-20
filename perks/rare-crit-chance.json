@@ -1,0 +1,18 @@
+{
+  "name": "Rare Crit Chance",
+  "slug": "rare-crit-chance",
+  "url": "/perks/rare-crit-chance.json",
+  "id": 1332,
+  "kind": "perk",
+  "name_key": "Crit Chance",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+  "description_key": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+  "perk_tag": 0,
+  "perk_type": 1,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24014
+  }
+}

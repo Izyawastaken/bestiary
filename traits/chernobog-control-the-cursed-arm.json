@@ -1,0 +1,18 @@
+{
+  "name": "Chernobog Control The Cursed Arm",
+  "slug": "chernobog-control-the-cursed-arm",
+  "url": "/traits/chernobog-control-the-cursed-arm.json",
+  "id": 1710,
+  "kind": "trait",
+  "name_key": "Control the Cursed",
+  "description": "Chernobog steals {1} of the corrupted Actions from the enemy this arm corrupted. As long as Chernobog uses it, the enemy cannot. If this arm is staggered, the {Action} will be {interrupted} and become available to the enemy again.",
+  "description_key": "Chernobog steals {1} of the corrupted Actions from the enemy this arm corrupted. As long as Chernobog uses it, the enemy cannot. If this arm is staggered, the {Action} will be {interrupted} and become available to the enemy again.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 71549
+  }
+}

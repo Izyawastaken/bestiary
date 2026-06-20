@@ -1,0 +1,191 @@
+{
+  "id": 273,
+  "monster_id": 1,
+  "name": "Jotunn",
+  "slug": "jotunn",
+  "url": "/monsters/jotunn.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Water",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Tank",
+      "slug": "tank",
+      "url": "/types/tank.json",
+      "description": "This Type focuses on protecting other allies and retaliating against enemies."
+    },
+    {
+      "name": "Shield",
+      "slug": "shield",
+      "url": "/types/shield.json",
+      "description": "This Type focuses on protecting allies through Shielding, which can prevent Corruption."
+    },
+    {
+      "name": "Age",
+      "slug": "age",
+      "url": "/types/age.json",
+      "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on."
+    }
+  ],
+  "base_stats": {
+    "max_health": 45,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "fire",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Rime Wind",
+      "slug": "rime-wind",
+      "url": "/traits/rime-wind.json",
+      "description": "Whenever damage is dealt to this monster’s {Shield}: Deals a combined {Water}/{Wind} hit to the attacker with that much damage."
+    },
+    "start_actions": [
+      {
+        "name": "Roar",
+        "slug": "roar",
+        "url": "/actions/roar.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionShield",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Ice Smash",
+        "slug": "ice-smash",
+        "url": "/actions/ice-smash.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Shield Generator",
+      "slug": "shield-generator",
+      "url": "/perks/shield-generator.json",
+      "description": "At the start of your turn: {Shields} self for {1}.",
+      "multiplier": 2.0
+    },
+    {
+      "name": "Defense",
+      "slug": "defense",
+      "url": "/perks/defense.json",
+      "description": "Reduces damage of each incoming [Hit] by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Shield Bonus",
+      "slug": "shield-bonus",
+      "url": "/perks/shield-bonus.json",
+      "description": "Increases {Shielding} of each {Shield} on allies by {0}.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Earth",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Tank",
+          "slug": "tank",
+          "url": "/types/tank.json",
+          "description": "This Type focuses on protecting other allies and retaliating against enemies."
+        },
+        {
+          "name": "Shield",
+          "slug": "shield",
+          "url": "/types/shield.json",
+          "description": "This Type focuses on protecting allies through Shielding, which can prevent Corruption."
+        },
+        {
+          "name": "Poison",
+          "slug": "poison",
+          "url": "/types/poison.json",
+          "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn."
+        }
+      ],
+      "signature_trait": {
+        "name": "Rime Wind Shifted",
+        "slug": "rime-wind-shifted",
+        "url": "/traits/rime-wind-shifted.json",
+        "description": "Whenever damage is dealt to this monster’s {Shield}: Deals a combined {Earth}/{Wind} hit to the attacker with that much damage."
+      },
+      "start_actions": [
+        {
+          "name": "Roar",
+          "slug": "roar",
+          "url": "/actions/roar.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionShield",
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Crystal Smash",
+          "slug": "crystal-smash",
+          "url": "/actions/crystal-smash.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Shield Generator",
+          "slug": "shield-generator",
+          "url": "/perks/shield-generator.json",
+          "description": "At the start of your turn: {Shields} self for {1}.",
+          "multiplier": 2.0
+        },
+        {
+          "name": "Defense",
+          "slug": "defense",
+          "url": "/perks/defense.json",
+          "description": "Reduces damage of each incoming [Hit] by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Poison Damage Bonus",
+          "slug": "poison-damage-bonus",
+          "url": "/perks/poison-damage-bonus.json",
+          "description": "Increases damage of {Poison} against enemies by {0}.",
+          "multiplier": 1.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 51839,
+    "monster_component_path_id": 329029
+  }
+}

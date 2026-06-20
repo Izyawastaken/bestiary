@@ -1,0 +1,190 @@
+{
+  "id": 1042,
+  "monster_id": 3,
+  "name": "Minokawa",
+  "slug": "minokawa",
+  "url": "/monsters/minokawa.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Fire",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Sidekick",
+      "slug": "sidekick",
+      "url": "/types/sidekick.json",
+      "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+    },
+    {
+      "name": "Dodge",
+      "slug": "dodge",
+      "url": "/types/dodge.json",
+      "description": "This Type focuses on Dodge stacks, allowing allies to avoid taking damage from enemy Attacks."
+    },
+    {
+      "name": "Force",
+      "slug": "force",
+      "url": "/types/force.json",
+      "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+    }
+  ],
+  "base_stats": {
+    "max_health": 35,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "earth",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Shining Spark",
+      "slug": "shining-spark",
+      "url": "/traits/shining-spark.json",
+      "description": "The first Hit of each {Attack} of this monster deals +[1] damage for every {0} buff stacks on it and {Shields} self equal to that amount."
+    },
+    "start_actions": [
+      {
+        "name": "Tempering",
+        "slug": "tempering",
+        "url": "/actions/tempering.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Supersonic Strike",
+        "slug": "supersonic-strike",
+        "url": "/actions/supersonic-strike.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Crit Damage Bonus",
+      "slug": "crit-damage-bonus",
+      "url": "/perks/crit-damage-bonus.json",
+      "description": "Increases damage of each {Critical Hit} by {0}.",
+      "multiplier": 2.0
+    },
+    {
+      "name": "Initial Dodge",
+      "slug": "initial-dodge",
+      "url": "/perks/initial-dodge.json",
+      "description": "At the start of combat: Applies {1} {Dodge} to self.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Initial Force",
+      "slug": "initial-force",
+      "url": "/perks/initial-force.json",
+      "description": "At the start of combat: Applies {1} {Force} to self.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": 30,
+      "elements": [
+        "Earth",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Sidekick",
+          "slug": "sidekick",
+          "url": "/types/sidekick.json",
+          "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+        },
+        {
+          "name": "Age",
+          "slug": "age",
+          "url": "/types/age.json",
+          "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on."
+        },
+        {
+          "name": "Force",
+          "slug": "force",
+          "url": "/types/force.json",
+          "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+        }
+      ],
+      "signature_trait": {
+        "name": "Shining Spark Shifted",
+        "slug": "shining-spark-shifted",
+        "url": "/traits/shining-spark-shifted.json",
+        "description": "Gains {Aging}. The first Hit of each {Attack} of this monster deals +[1] damage for every {0} buff stacks on it and {Shields} self equal to that amount."
+      },
+      "start_actions": [
+        {
+          "name": "Hardening",
+          "slug": "hardening",
+          "url": "/actions/hardening.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Supersonic Strike",
+          "slug": "supersonic-strike",
+          "url": "/actions/supersonic-strike.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Crit Damage Bonus",
+          "slug": "crit-damage-bonus",
+          "url": "/perks/crit-damage-bonus.json",
+          "description": "Increases damage of each {Critical Hit} by {0}.",
+          "multiplier": 2.0
+        },
+        {
+          "name": "Evasion",
+          "slug": "evasion",
+          "url": "/perks/evasion.json",
+          "description": "Grants a {0%} chance to evade each incoming [Hit].",
+          "multiplier": 15.0
+        },
+        {
+          "name": "Initial Force",
+          "slug": "initial-force",
+          "url": "/perks/initial-force.json",
+          "description": "At the start of combat: Applies {1} {Force} to self.",
+          "multiplier": 1.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 47332,
+    "monster_component_path_id": 328352
+  }
+}

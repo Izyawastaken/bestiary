@@ -1,0 +1,13 @@
+{
+  "name": "Burn",
+  "slug": "burn",
+  "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether.",
+  "description_key": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55424
+  }
+}

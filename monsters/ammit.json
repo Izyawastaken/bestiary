@@ -1,0 +1,193 @@
+{
+  "id": 323,
+  "monster_id": 27,
+  "name": "Ammit",
+  "slug": "ammit",
+  "url": "/monsters/ammit.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Earth",
+    "Fire"
+  ],
+  "types": [
+    {
+      "name": "Tank",
+      "slug": "tank",
+      "url": "/types/tank.json",
+      "description": "This Type focuses on protecting other allies and retaliating against enemies."
+    },
+    {
+      "name": "Summon",
+      "slug": "summon",
+      "url": "/types/summon.json",
+      "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+    },
+    {
+      "name": "Regeneration",
+      "slug": "regeneration",
+      "url": "/types/regeneration.json",
+      "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+    }
+  ],
+  "base_stats": {
+    "max_health": 45,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "wind",
+        "hits": 3.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Glutton",
+      "slug": "glutton",
+      "url": "/traits/glutton.json",
+      "description": "{Regeneration} heals this monster for {0%} of its max health, rounded up, but doesn’t trigger at the start of turn. {On Attack} from this monster or its {minions}: Triggers {Regeneration} on self and deals an {Earth} / {Fire} [Hit] to target enemy equal to the healed amount."
+    },
+    "start_actions": [
+      {
+        "name": "Sprout",
+        "slug": "sprout",
+        "url": "/actions/sprout.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionApplyBuff",
+          "ActionApplyBuff",
+          "ActionModifyMaxHealth"
+        ]
+      },
+      {
+        "name": "Summon Lance Fire",
+        "slug": "summon-lance-fire",
+        "url": "/actions/summon-lance-fire.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionSummon"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Defense",
+      "slug": "defense",
+      "url": "/perks/defense.json",
+      "description": "Reduces damage of each incoming [Hit] by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Initial Regeneration",
+      "slug": "initial-regeneration",
+      "url": "/perks/initial-regeneration.json",
+      "description": "At the start of combat: Applies {1} {Regeneration} to self.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Health",
+      "slug": "health",
+      "url": "/perks/health.json",
+      "description": "Increases this monster’s maximum health by {0}.",
+      "multiplier": 5.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Earth",
+        "Water"
+      ],
+      "types": [
+        {
+          "name": "Tank",
+          "slug": "tank",
+          "url": "/types/tank.json",
+          "description": "This Type focuses on protecting other allies and retaliating against enemies."
+        },
+        {
+          "name": "Critical",
+          "slug": "critical",
+          "url": "/types/critical.json",
+          "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+        },
+        {
+          "name": "Regeneration",
+          "slug": "regeneration",
+          "url": "/types/regeneration.json",
+          "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+        }
+      ],
+      "signature_trait": {
+        "name": "Glutton Shifted",
+        "slug": "glutton-shifted",
+        "url": "/traits/glutton-shifted.json",
+        "description": "{Regeneration} heals this monster for {0%} of its max health, rounded up, but doesn’t trigger at the start of turn. {On Attack} from this monster or its {minions}: Triggers {Regeneration} on self and deals an {Earth} / {Water} [Hit] to target enemy equal to the healed amount."
+      },
+      "start_actions": [
+        {
+          "name": "Sprout",
+          "slug": "sprout",
+          "url": "/actions/sprout.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionApplyBuff",
+            "ActionApplyBuff",
+            "ActionModifyMaxHealth"
+          ]
+        },
+        {
+          "name": "Cleansing Strike",
+          "slug": "cleansing-strike",
+          "url": "/actions/cleansing-strike.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionRemoveBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Crit Chance",
+          "slug": "crit-chance",
+          "url": "/perks/crit-chance.json",
+          "description": "Grants each [Hit] a {0%} chance to land a {Critical Hit}.",
+          "multiplier": 25.0
+        },
+        {
+          "name": "Initial Regeneration",
+          "slug": "initial-regeneration",
+          "url": "/perks/initial-regeneration.json",
+          "description": "At the start of combat: Applies {1} {Regeneration} to self.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Health",
+          "slug": "health",
+          "url": "/perks/health.json",
+          "description": "Increases this monster’s maximum health by {0}.",
+          "multiplier": 5.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 113769,
+    "monster_component_path_id": 351783
+  }
+}

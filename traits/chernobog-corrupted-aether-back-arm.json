@@ -1,0 +1,18 @@
+{
+  "name": "Chernobog Corrupted Aether Back Arm",
+  "slug": "chernobog-corrupted-aether-back-arm",
+  "url": "/traits/chernobog-corrupted-aether-back-arm.json",
+  "id": 1701,
+  "kind": "trait",
+  "name_key": "Corrupted Aether",
+  "description": "At the start of each round, {0} random enemy is chosen. All non-basic Actions on the chosen enemy will become {Corrupted} {2} ({Corrupted} {3} for Free Actions) for the remainder of that round or until this arm is staggered.",
+  "description_key": "At the start of each round, {0} random enemy is chosen. {1} random Actions on the chosen enemy will become {Corrupted} {2} for the remainder of that round or until this arm is staggered.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 76524
+  }
+}

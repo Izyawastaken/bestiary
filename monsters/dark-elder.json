@@ -1,0 +1,171 @@
+{
+  "id": 324,
+  "monster_id": 23,
+  "name": "Dark Elder",
+  "slug": "dark-elder",
+  "url": "/monsters/dark-elder.json",
+  "description": null,
+  "main_type": "support",
+  "elements": [
+    "Earth",
+    "Fire"
+  ],
+  "types": [
+    {
+      "name": "Age",
+      "slug": "age",
+      "url": "/types/age.json",
+      "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on."
+    },
+    {
+      "name": "Summon",
+      "slug": "summon",
+      "url": "/types/summon.json",
+      "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+    },
+    {
+      "name": "Terror",
+      "slug": "terror",
+      "url": "/types/terror.json",
+      "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise."
+    }
+  ],
+  "base_stats": {
+    "max_health": 40,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "wind",
+        "hits": 3.5
+      }
+    ],
+    "boss_stagger_weaknesses": [
+      {
+        "element": "water",
+        "hits": 3.5
+      }
+    ],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Feed The Void",
+      "slug": "feed-the-void",
+      "url": "/traits/feed-the-void.json",
+      "description": "Gains {Aging}. When another allied {minion} dies: Generates {Wild} [Aether] and applies [X] {Terror} to the enemy with the lowest amount of {Terror}, where [X] is the amount of Age on this monster."
+    },
+    "start_actions": [
+      {
+        "name": "Sacrifice",
+        "slug": "sacrifice",
+        "url": "/actions/sacrifice.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionSacrificeMinion",
+          "ActionShield",
+          "ActionHeal"
+        ]
+      },
+      {
+        "name": "Summon Lance Earth",
+        "slug": "summon-lance-earth",
+        "url": "/actions/summon-lance-earth.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionSummon"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Aether",
+      "slug": "aether",
+      "url": "/perks/aether.json",
+      "description": "At the start of your turn: Generates {0} additional [Aether] semi-randomly, preferring [Aether] this monster is missing for any of their {Actions}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Debuff Mitigation",
+      "slug": "debuff-mitigation",
+      "url": "/perks/debuff-mitigation.json",
+      "description": "Debuffs deal {0} less damage against allies.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Minion Damage Modifier",
+      "slug": "minion-damage-modifier",
+      "url": "/perks/minion-damage-modifier.json",
+      "description": "Increases damage of allied {minions} by {0}.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": 45,
+      "elements": [],
+      "types": [
+        {
+          "name": "Age",
+          "slug": "age",
+          "url": "/types/age.json",
+          "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on."
+        },
+        {
+          "name": "Summon",
+          "slug": "summon",
+          "url": "/types/summon.json",
+          "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+        },
+        {
+          "name": "Burn",
+          "slug": "burn",
+          "url": "/types/burn.json",
+          "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether."
+        }
+      ],
+      "signature_trait": {
+        "name": "Feed The Void Shifted",
+        "slug": "feed-the-void-shifted",
+        "url": "/traits/feed-the-void-shifted.json",
+        "description": "Gains {Aging}. When another allied {minion} dies: Generates {Wild} [Aether] and applies [X] {Burn} to the enemy with the lowest amount of {Burn}, where [X] is the amount of Age on this monster."
+      },
+      "start_actions": [],
+      "perks": [
+        {
+          "name": "Minion Damage Modifier",
+          "slug": "minion-damage-modifier",
+          "url": "/perks/minion-damage-modifier.json",
+          "description": "Increases damage of allied {minions} by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Burn Damage Bonus",
+          "slug": "burn-damage-bonus",
+          "url": "/perks/burn-damage-bonus.json",
+          "description": "Increases damage of {Burn} against enemies by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Corruption Cleanse",
+          "slug": "corruption-cleanse",
+          "url": "/perks/corruption-cleanse.json",
+          "description": "At the end of combat: Cleanses {1} {Corruption} from self.",
+          "multiplier": 2.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 113416,
+    "monster_component_path_id": 351639
+  }
+}

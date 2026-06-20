@@ -1,0 +1,18 @@
+{
+  "name": "Mesmerize",
+  "slug": "mesmerize",
+  "url": "/traits/mesmerize.json",
+  "id": 930,
+  "kind": "trait",
+  "name_key": "Mesmerize",
+  "description": "Whenever allies apply {0} or more {Weakness} in the same turn: Applies {Redirect} and {Shields} self for {1;1}. Triggers up to once per round.",
+  "description_key": "Whenever allies apply {0} or more {Weakness} in the same turn: Applies {Redirect} and {Shields} self for {1;1}.",
+  "sidenote_key": "Triggers up to once per round.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 69838
+  }
+}

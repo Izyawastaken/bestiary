@@ -1,0 +1,18 @@
+{
+  "name": "Flawless Defense",
+  "slug": "flawless-defense",
+  "url": "/traits/flawless-defense.json",
+  "id": 887,
+  "kind": "trait",
+  "name_key": "Flawless Defense",
+  "description": "{Retaliate}: {Shields} self for {0;1}.\nFor every {1;0} {Shield} applied to this monster: Applies {Power} to self.",
+  "description_key": "{Retaliate}: Applies {0;1} {Shield} to self.\nFor every {1;0} {Shield} gained, gain {Power}.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 80882
+  }
+}

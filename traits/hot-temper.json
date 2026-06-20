@@ -1,0 +1,18 @@
+{
+  "name": "Hot Temper",
+  "slug": "hot-temper",
+  "url": "/traits/hot-temper.json",
+  "id": 1337,
+  "kind": "trait",
+  "name_key": "Hot Temper",
+  "description": "{Retaliate}: Applies {0;1} {Temporary Power} to self. Every {1;0} times this Trait triggers: Applies {1;1} {Burn} to each enemy.",
+  "description_key": "{Retaliate}: Applies {0;1} {Temporary Power} to self. Every {1;0} times this Trait triggers: Applies {1;1} {Burn} to each enemy.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 119016
+  }
+}

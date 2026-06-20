@@ -1,0 +1,18 @@
+{
+  "name": "Synchronous Force",
+  "slug": "synchronous-force",
+  "url": "/traits/synchronous-force.json",
+  "id": 1481,
+  "kind": "trait",
+  "name_key": "Synchronous Force",
+  "description": "When you reach {5} [Aether] of the same element: Generates {1} additional [Aether] of the same element and applies {1;1} {Force} to each ally. Triggers up to once per element per combat.",
+  "description_key": "When you reach {5} [Aether] of the same element: Generates {1} additional [Aether] of the same element and applies {1;1} {Force} to each ally.",
+  "sidenote_key": "Triggers up to once per element per combat.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 65526
+  }
+}

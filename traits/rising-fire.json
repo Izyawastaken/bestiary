@@ -1,0 +1,18 @@
+{
+  "name": "Rising Fire",
+  "slug": "rising-fire",
+  "url": "/traits/rising-fire.json",
+  "id": 1095,
+  "kind": "trait",
+  "name_key": "Rising Fire",
+  "description": "Whenever {Burn} triggers on an enemy: Applies {Burn} to the enemy with the lowest amount of {Burn}.",
+  "description_key": "Whenever {Burn} triggers on an enemy: Applies {Burn} to the enemy with the lowest amount of {Burn}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55959
+  }
+}

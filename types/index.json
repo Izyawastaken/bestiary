@@ -1,0 +1,138 @@
+{
+  "count": 23,
+  "results": [
+    {
+      "name": "Aether",
+      "slug": "aether",
+      "url": "/types/aether.json",
+      "description": "This Type focuses on generating Aether and also provides you with strong options to utilize excess Aether."
+    },
+    {
+      "name": "Affliction",
+      "slug": "affliction",
+      "url": "/types/affliction.json",
+      "description": "This Type focuses on applying debuffs to your own monsters, providing benefits for doing so."
+    },
+    {
+      "name": "Age",
+      "slug": "age",
+      "url": "/types/age.json",
+      "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on."
+    },
+    {
+      "name": "Burn",
+      "slug": "burn",
+      "url": "/types/burn.json",
+      "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether."
+    },
+    {
+      "name": "Critical",
+      "slug": "critical",
+      "url": "/types/critical.json",
+      "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise."
+    },
+    {
+      "name": "Dodge",
+      "slug": "dodge",
+      "url": "/types/dodge.json",
+      "description": "This Type focuses on Dodge stacks, allowing allies to avoid taking damage from enemy Attacks."
+    },
+    {
+      "name": "Enemy Skills",
+      "slug": "enemy_skills",
+      "url": "/types/enemy_skills.json"
+    },
+    {
+      "name": "Force",
+      "slug": "force",
+      "url": "/types/force.json",
+      "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once."
+    },
+    {
+      "name": "Heal",
+      "slug": "heal",
+      "url": "/types/heal.json",
+      "description": "This Type focuses on healing allies and providing strong utility effects through healing."
+    },
+    {
+      "name": "Poison",
+      "slug": "poison",
+      "url": "/types/poison.json",
+      "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn."
+    },
+    {
+      "name": "Power",
+      "slug": "power",
+      "url": "/types/power.json",
+      "description": "This Type focuses on Power stacks, which can build up to huge raw damage the longer the fight goes on."
+    },
+    {
+      "name": "Purge",
+      "slug": "purge",
+      "url": "/types/purge.json",
+      "description": "This Type focuses on purging enemy Aether, which can prevent enemy Actions and minimize the damage you take from them."
+    },
+    {
+      "name": "Regeneration",
+      "slug": "regeneration",
+      "url": "/types/regeneration.json",
+      "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+    },
+    {
+      "name": "Shield",
+      "slug": "shield",
+      "url": "/types/shield.json",
+      "description": "This Type focuses on protecting allies through Shielding, which can prevent Corruption."
+    },
+    {
+      "name": "Sidekick",
+      "slug": "sidekick",
+      "url": "/types/sidekick.json",
+      "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+    },
+    {
+      "name": "Signature Traits",
+      "slug": "signature_traits",
+      "url": "/types/signature_traits.json"
+    },
+    {
+      "name": "Starting Actions",
+      "slug": "starting_actions",
+      "url": "/types/starting_actions.json"
+    },
+    {
+      "name": "Summon",
+      "slug": "summon",
+      "url": "/types/summon.json",
+      "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+    },
+    {
+      "name": "Tank",
+      "slug": "tank",
+      "url": "/types/tank.json",
+      "description": "This Type focuses on protecting other allies and retaliating against enemies."
+    },
+    {
+      "name": "Terror",
+      "slug": "terror",
+      "url": "/types/terror.json",
+      "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise."
+    },
+    {
+      "name": "Ui Skills",
+      "slug": "ui_skills",
+      "url": "/types/ui_skills.json"
+    },
+    {
+      "name": "Unknown",
+      "slug": "unknown",
+      "url": "/types/unknown.json"
+    },
+    {
+      "name": "Weakness",
+      "slug": "weakness",
+      "url": "/types/weakness.json",
+      "description": "This Type focuses on Weakness stacks, which can come in clutch to prevent damage from big enemy attacks."
+    }
+  ]
+}

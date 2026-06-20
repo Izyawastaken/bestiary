@@ -1,0 +1,18 @@
+{
+  "name": "Torment Doubling",
+  "slug": "torment-doubling",
+  "url": "/traits/torment-doubling.json",
+  "id": 893,
+  "kind": "trait",
+  "name_key": "Torment Doubling",
+  "description": "{On Action}, if the {Action} applied debuffs to enemies: Applies those debuffs another time to the enemies and to self. Triggers up to once per turn.",
+  "description_key": "{On Action}, if the {Action} applied debuffs to enemies: Applies those debuffs another time to the enemies and to self.",
+  "sidenote_key": "Triggers up to once per turn.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 90954
+  }
+}

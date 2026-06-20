@@ -1,0 +1,18 @@
+{
+  "name": "Contagion",
+  "slug": "contagion",
+  "url": "/traits/contagion.json",
+  "id": 825,
+  "kind": "trait",
+  "name_key": "Contagion",
+  "description": "Whenever an enemy’s {Weakness} is consumed: {2%} chance to apply {Weakness} to another random enemy.",
+  "description_key": "Whenever an enemy’s {Weakness} is consumed: {2%} chance to apply {Weakness} to another random enemy.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 50104
+  }
+}

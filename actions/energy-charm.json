@@ -1,0 +1,35 @@
+{
+  "name": "Energy Charm",
+  "slug": "energy-charm",
+  "url": "/actions/energy-charm.json",
+  "id": 959,
+  "kind": "action",
+  "name_key": "Energy Charm",
+  "description": null,
+  "description_key": null,
+  "description_status": "runtime_generated_from_action_modifiers",
+  "effect_components": [
+    "ActionHeal",
+    "ActionGenerateAether"
+  ],
+  "skill_type": "attacker",
+  "types": [],
+  "cost": {
+    "fire": 1,
+    "water": 0,
+    "wind": 1,
+    "earth": 0,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "single_ally",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": true,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 98083
+  }
+}

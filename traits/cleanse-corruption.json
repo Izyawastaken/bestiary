@@ -1,0 +1,18 @@
+{
+  "name": "Cleanse Corruption",
+  "slug": "cleanse-corruption",
+  "url": "/traits/cleanse-corruption.json",
+  "id": 843,
+  "kind": "trait",
+  "name_key": "Cleanse Corruption",
+  "description": "Whenever an ally is healed to full health: Cleanses {1} {Corruption} from them. Triggers up to once per monster per combat.",
+  "description_key": "Whenever an ally is healed to full health: Cleanses {1} {Corruption} from them.",
+  "sidenote_key": "Triggers up to once per monster per combat.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 50320
+  }
+}

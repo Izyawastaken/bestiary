@@ -1,0 +1,191 @@
+{
+  "id": 994,
+  "monster_id": 5,
+  "name": "Ooze",
+  "slug": "ooze",
+  "url": "/monsters/ooze.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Earth",
+    "Water"
+  ],
+  "types": [
+    {
+      "name": "Poison",
+      "slug": "poison",
+      "url": "/types/poison.json",
+      "description": "This Type focuses on Poison stacks, which deal constant damage to enemies each turn."
+    },
+    {
+      "name": "Tank",
+      "slug": "tank",
+      "url": "/types/tank.json",
+      "description": "This Type focuses on protecting other allies and retaliating against enemies."
+    },
+    {
+      "name": "Affliction",
+      "slug": "affliction",
+      "url": "/types/affliction.json",
+      "description": "This Type focuses on applying debuffs to your own monsters, providing benefits for doing so."
+    }
+  ],
+  "base_stats": {
+    "max_health": 45,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "earth",
+        "hits": 3.5
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Putrid Odor",
+      "slug": "putrid-odor",
+      "url": "/traits/putrid-odor.json",
+      "description": "{On Action}: Applies {0;1} {Poison} to self. \nWhenever {Poison} triggers on this monster: Enemies also take damage from it. Doesn't trigger Retaliate."
+    },
+    "start_actions": [
+      {
+        "name": "Toxic Slash",
+        "slug": "toxic-slash",
+        "url": "/actions/toxic-slash.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Healing Slime",
+        "slug": "healing-slime",
+        "url": "/actions/healing-slime.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionHeal",
+          "ActionApplyBuff"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Corruption Cleanse",
+      "slug": "corruption-cleanse",
+      "url": "/perks/corruption-cleanse.json",
+      "description": "At the end of combat: Cleanses {1} {Corruption} from self.",
+      "multiplier": 2.0
+    },
+    {
+      "name": "Poison Damage Bonus",
+      "slug": "poison-damage-bonus",
+      "url": "/perks/poison-damage-bonus.json",
+      "description": "Increases damage of {Poison} against enemies by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Health",
+      "slug": "health",
+      "url": "/perks/health.json",
+      "description": "Increases this monster’s maximum health by {0}.",
+      "multiplier": 15.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Fire",
+        "Water"
+      ],
+      "types": [
+        {
+          "name": "Burn",
+          "slug": "burn",
+          "url": "/types/burn.json",
+          "description": "This Type focuses on Burn stacks, which deal increasing damage to enemies whenever they try to use Aether."
+        },
+        {
+          "name": "Tank",
+          "slug": "tank",
+          "url": "/types/tank.json",
+          "description": "This Type focuses on protecting other allies and retaliating against enemies."
+        },
+        {
+          "name": "Affliction",
+          "slug": "affliction",
+          "url": "/types/affliction.json",
+          "description": "This Type focuses on applying debuffs to your own monsters, providing benefits for doing so."
+        }
+      ],
+      "signature_trait": {
+        "name": "Putrid Odor Shifted",
+        "slug": "putrid-odor-shifted",
+        "url": "/traits/putrid-odor-shifted.json",
+        "description": "{On Action}: Applies {0;1} {Burn} to self. \nWhenever {Burn} triggers on this monster: Enemies also take damage from it. Doesn't trigger Retaliate."
+      },
+      "start_actions": [
+        {
+          "name": "Heat",
+          "slug": "heat",
+          "url": "/actions/heat.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage"
+          ]
+        },
+        {
+          "name": "Scald",
+          "slug": "scald",
+          "url": "/actions/scald.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Corruption Cleanse",
+          "slug": "corruption-cleanse",
+          "url": "/perks/corruption-cleanse.json",
+          "description": "At the end of combat: Cleanses {1} {Corruption} from self.",
+          "multiplier": 2.0
+        },
+        {
+          "name": "Burn Damage Bonus",
+          "slug": "burn-damage-bonus",
+          "url": "/perks/burn-damage-bonus.json",
+          "description": "Increases damage of {Burn} against enemies by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Health",
+          "slug": "health",
+          "url": "/perks/health.json",
+          "description": "Increases this monster’s maximum health by {0}.",
+          "multiplier": 15.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 46572,
+    "monster_component_path_id": 328299
+  }
+}

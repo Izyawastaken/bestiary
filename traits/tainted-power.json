@@ -1,0 +1,18 @@
+{
+  "name": "Tainted Power",
+  "slug": "tainted-power",
+  "url": "/traits/tainted-power.json",
+  "id": 1167,
+  "kind": "trait",
+  "name_key": "Tainted Power",
+  "description": "Whenever {Power} is applied to an ally: Applies {Power} and {1;1} {Affliction} to them.  Triggers up to once per ally per turn.",
+  "description_key": "Whenever {Power} is applied to an ally: Applies {Power} and {1;1} {Affliction} to them. ",
+  "sidenote_key": "Triggers up to once per ally per turn.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 80883
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Force",
+  "slug": "force",
+  "description": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once.",
+  "description_key": "This Type focuses on Force stacks, which can enable explosive Attacks that deal a lot of damage at once.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55427
+  }
+}

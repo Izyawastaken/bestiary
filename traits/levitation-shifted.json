@@ -1,0 +1,18 @@
+{
+  "name": "Levitation Shifted",
+  "slug": "levitation-shifted",
+  "url": "/traits/levitation-shifted.json",
+  "id": 1583,
+  "kind": "trait",
+  "name_key": "Levitation",
+  "description": "For every {0;0} [Aether] consumed by allies: Applies {Dodge} to this monster. Each [Attack] consumes a {Dodge} stack to gain +[1] [Damage] and {steal} [1] [Aether].",
+  "description_key": "For every {0;0} [Aether] consumed by allies: Applies {Dodge} to this monster. Each [Attack] consumes a {Dodge} stack to gain +1 [Damage] and {steal} 1 [Aether].",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": true,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 76403
+  }
+}

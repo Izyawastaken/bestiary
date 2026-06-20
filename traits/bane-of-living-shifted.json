@@ -1,0 +1,18 @@
+{
+  "name": "Bane Of Living Shifted",
+  "slug": "bane-of-living-shifted",
+  "url": "/traits/bane-of-living-shifted.json",
+  "id": 1802,
+  "kind": "trait",
+  "name_key": "Bane of Living",
+  "description": "{On Attack} of an enemy: Applies {0} {Bane} to that enemy, and an additional [1] {Bane} for every {1} damage absorbed by {Shield}. Once an enemy has {2} or more {Bane}, {Reaper} can be used.",
+  "description_key": "{On Attack} of an enemy: Applies {0} {Bane} to that enemy, and an additional [1] {Bane} for every {1} damage absorbed by {Shield}. Once an enemy has {2} or more {Bane}, {Reaper} can be used.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": true,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 98058
+  }
+}

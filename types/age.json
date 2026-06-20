@@ -1,0 +1,13 @@
+{
+  "name": "Age",
+  "slug": "age",
+  "description": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on.",
+  "description_key": "This Type focuses on Age stacks, which provide a variety of different effects that become more powerful the longer the fight goes on.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55434
+  }
+}

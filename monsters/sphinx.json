@@ -1,0 +1,184 @@
+{
+  "id": 278,
+  "monster_id": 25,
+  "name": "Sphinx",
+  "slug": "sphinx",
+  "url": "/monsters/sphinx.json",
+  "description": null,
+  "main_type": "support",
+  "elements": [
+    "Earth",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Sidekick",
+      "slug": "sidekick",
+      "url": "/types/sidekick.json",
+      "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+    },
+    {
+      "name": "Heal",
+      "slug": "heal",
+      "url": "/types/heal.json",
+      "description": "This Type focuses on healing allies and providing strong utility effects through healing."
+    },
+    {
+      "name": "Summon",
+      "slug": "summon",
+      "url": "/types/summon.json",
+      "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+    }
+  ],
+  "base_stats": {
+    "max_health": 40,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "earth",
+        "hits": 3.5
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Exalted",
+      "slug": "exalted",
+      "url": "/traits/exalted.json",
+      "description": "At the start of your turn: Applies {Sidekick} to this monster and applies {1;1} {Essence} to its attached {minions}. This monster cannot learn any [Attacks]."
+    },
+    "start_actions": [
+      {
+        "name": "Bolster",
+        "slug": "bolster",
+        "url": "/actions/bolster.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionHeal",
+          "ActionModifyMaxHealth"
+        ]
+      },
+      {
+        "name": "Summon Lance Wind",
+        "slug": "summon-lance-wind",
+        "url": "/actions/summon-lance-wind.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionSummon"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Elemental Generator Wild",
+      "slug": "elemental-generator-wild",
+      "url": "/perks/elemental-generator-wild.json",
+      "description": "{Basic Attacks} generate {0} additional {Wild} [Aether].",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Heal Bonus",
+      "slug": "heal-bonus",
+      "url": "/perks/heal-bonus.json",
+      "description": "Increases healing of each heal by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Minion Damage Modifier",
+      "slug": "minion-damage-modifier",
+      "url": "/perks/minion-damage-modifier.json",
+      "description": "Increases damage of allied {minions} by {0}.",
+      "multiplier": 2.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Water",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Sidekick",
+          "slug": "sidekick",
+          "url": "/types/sidekick.json",
+          "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+        },
+        {
+          "name": "Aether",
+          "slug": "aether",
+          "url": "/types/aether.json",
+          "description": "This Type focuses on generating Aether and also provides you with strong options to utilize excess Aether."
+        },
+        {
+          "name": "Summon",
+          "slug": "summon",
+          "url": "/types/summon.json",
+          "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects."
+        }
+      ],
+      "signature_trait": null,
+      "start_actions": [
+        {
+          "name": "Summon Lance Wind",
+          "slug": "summon-lance-wind",
+          "url": "/actions/summon-lance-wind.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionSummon"
+          ]
+        },
+        {
+          "name": "Summon Totem Water",
+          "slug": "summon-totem-water",
+          "url": "/actions/summon-totem-water.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionSummon"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Aether",
+          "slug": "aether",
+          "url": "/perks/aether.json",
+          "description": "At the start of your turn: Generates {0} additional [Aether] semi-randomly, preferring [Aether] this monster is missing for any of their {Actions}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Wild Conversion",
+          "slug": "wild-conversion",
+          "url": "/perks/wild-conversion.json",
+          "description": "Converts the first {1} [Aether] generated by this monster each turn into {Wild} [Aether].",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Minion Damage Modifier",
+          "slug": "minion-damage-modifier",
+          "url": "/perks/minion-damage-modifier.json",
+          "description": "Increases damage of allied {minions} by {0}.",
+          "multiplier": 2.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 67955,
+    "monster_component_path_id": 334407
+  }
+}

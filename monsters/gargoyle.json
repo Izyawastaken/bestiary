@@ -1,0 +1,183 @@
+{
+  "id": 1248,
+  "monster_id": 15,
+  "name": "Gargoyle",
+  "slug": "gargoyle",
+  "url": "/monsters/gargoyle.json",
+  "description": null,
+  "main_type": "hybrid",
+  "elements": [
+    "Earth",
+    "Wind"
+  ],
+  "types": [
+    {
+      "name": "Sidekick",
+      "slug": "sidekick",
+      "url": "/types/sidekick.json",
+      "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+    },
+    {
+      "name": "Shield",
+      "slug": "shield",
+      "url": "/types/shield.json",
+      "description": "This Type focuses on protecting allies through Shielding, which can prevent Corruption."
+    },
+    {
+      "name": "Power",
+      "slug": "power",
+      "url": "/types/power.json",
+      "description": "This Type focuses on Power stacks, which can build up to huge raw damage the longer the fight goes on."
+    }
+  ],
+  "base_stats": {
+    "max_health": 35,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "water",
+        "hits": 3.25
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Earthen Striker",
+      "slug": "earthen-striker",
+      "url": "/traits/earthen-striker.json",
+      "description": "For every {0} {Shield} this monster receives or applies to allies: Applies {Sidekick} to self. \n{Sidekick} {Attacks} of this monster consume all {Sidekick} stacks at once to deal their combined damage to the enemy. Additional stacks consumed are affected by damage modifiers."
+    },
+    "start_actions": [
+      {
+        "name": "Mineralize",
+        "slug": "mineralize",
+        "url": "/actions/mineralize.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionShield",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Hurricane Punch",
+        "slug": "hurricane-punch",
+        "url": "/actions/hurricane-punch.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionShield"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Defense",
+      "slug": "defense",
+      "url": "/perks/defense.json",
+      "description": "Reduces damage of each incoming [Hit] by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Shield Bonus",
+      "slug": "shield-bonus",
+      "url": "/perks/shield-bonus.json",
+      "description": "Increases {Shielding} of each {Shield} on allies by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Sidekick Damage Bonus",
+      "slug": "sidekick-damage-bonus",
+      "url": "/perks/sidekick-damage-bonus.json",
+      "description": "Increases damage of {Sidekick} on allies by {0}.",
+      "multiplier": 1.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": "support",
+      "base_max_health": null,
+      "elements": [],
+      "types": [
+        {
+          "name": "Sidekick",
+          "slug": "sidekick",
+          "url": "/types/sidekick.json",
+          "description": "This Type focuses on Sidekick stacks, which can trigger extra Attacks and quickly overwhelm enemies."
+        },
+        {
+          "name": "Shield",
+          "slug": "shield",
+          "url": "/types/shield.json",
+          "description": "This Type focuses on protecting allies through Shielding, which can prevent Corruption."
+        },
+        {
+          "name": "Tank",
+          "slug": "tank",
+          "url": "/types/tank.json",
+          "description": "This Type focuses on protecting other allies and retaliating against enemies."
+        }
+      ],
+      "signature_trait": null,
+      "start_actions": [
+        {
+          "name": "Roar",
+          "slug": "roar",
+          "url": "/actions/roar.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionShield",
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Stone Punch",
+          "slug": "stone-punch",
+          "url": "/actions/stone-punch.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage"
+          ]
+        }
+      ],
+      "perks": [
+        {
+          "name": "Defense",
+          "slug": "defense",
+          "url": "/perks/defense.json",
+          "description": "Reduces damage of each incoming [Hit] by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Shield Bonus",
+          "slug": "shield-bonus",
+          "url": "/perks/shield-bonus.json",
+          "description": "Increases {Shielding} of each {Shield} on allies by {0}.",
+          "multiplier": 1.0
+        },
+        {
+          "name": "Shield Generator",
+          "slug": "shield-generator",
+          "url": "/perks/shield-generator.json",
+          "description": "At the start of your turn: {Shields} self for {1}.",
+          "multiplier": 2.0
+        }
+      ]
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 47335,
+    "monster_component_path_id": 328354
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Shield Bonus",
+  "slug": "shield-bonus",
+  "url": "/perks/shield-bonus.json",
+  "id": 631,
+  "kind": "perk",
+  "name_key": "Shielding",
+  "short_name": "Shielding",
+  "short_name_key": "Shielding",
+  "description": "Increases {Shielding} of each {Shield} on allies by {0}.",
+  "description_key": "Increases {Shielding} of each {Shield} by {0}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 24028
+  }
+}

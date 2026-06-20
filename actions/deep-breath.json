@@ -1,0 +1,36 @@
+{
+  "name": "Deep Breath",
+  "slug": "deep-breath",
+  "url": "/actions/deep-breath.json",
+  "id": 1106,
+  "kind": "action",
+  "name_key": "Deep Breath",
+  "description": null,
+  "description_key": null,
+  "description_status": "runtime_generated_from_action_modifiers",
+  "effect_components": [
+    "ActionApplyBuff",
+    "ActionHeal",
+    "ActionRemoveBuff"
+  ],
+  "skill_type": "shared",
+  "types": [],
+  "cost": {
+    "fire": 0,
+    "water": 0,
+    "wind": 2,
+    "earth": 0,
+    "wild": 0,
+    "neutral": 0,
+    "any": 0
+  },
+  "elements": [],
+  "target_type": "self_or_owner",
+  "action_type": "spell",
+  "animation_type": "cast_spell",
+  "free_action": true,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 26303
+  }
+}

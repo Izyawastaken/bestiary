@@ -1,0 +1,18 @@
+{
+  "name": "Glutton",
+  "slug": "glutton",
+  "url": "/traits/glutton.json",
+  "id": 1444,
+  "kind": "trait",
+  "name_key": "Glutton",
+  "description": "{Regeneration} heals this monster for {0%} of its max health, rounded up, but doesn’t trigger at the start of turn. {On Attack} from this monster or its {minions}: Triggers {Regeneration} on self and deals an {Earth} / {Fire} [Hit] to target enemy equal to the healed amount.",
+  "description_key": "Regeneration heals this monster for {0%} of its max health, rounded up, but doesn’t trigger at the start of turn. On Attack from this monster or its minions: Triggers Regeneration on self and deals an {Earth} / {Fire} Hit to target enemy equal to the healed amount.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 99607
+  }
+}

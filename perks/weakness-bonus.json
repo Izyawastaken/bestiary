@@ -1,0 +1,18 @@
+{
+  "name": "Weakness Bonus",
+  "slug": "weakness-bonus",
+  "url": "/perks/weakness-bonus.json",
+  "id": 1727,
+  "kind": "perk",
+  "name_key": "Weakness Reduction",
+  "short_name": "Weak Red.",
+  "short_name_key": "Weak Red.",
+  "description": "Increases damage reduction of {Weakness} against enemies by {0}.",
+  "description_key": "Increases damage reduction of {Weakness} against enemies by {0}.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23982
+  }
+}

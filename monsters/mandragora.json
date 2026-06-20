@@ -1,0 +1,165 @@
+{
+  "id": 1017,
+  "monster_id": 8,
+  "name": "Mandragora",
+  "slug": "mandragora",
+  "url": "/monsters/mandragora.json",
+  "description": null,
+  "main_type": "support",
+  "elements": [
+    "Earth",
+    "Water"
+  ],
+  "types": [
+    {
+      "name": "Heal",
+      "slug": "heal",
+      "url": "/types/heal.json",
+      "description": "This Type focuses on healing allies and providing strong utility effects through healing."
+    },
+    {
+      "name": "Regeneration",
+      "slug": "regeneration",
+      "url": "/types/regeneration.json",
+      "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+    },
+    {
+      "name": "Weakness",
+      "slug": "weakness",
+      "url": "/types/weakness.json",
+      "description": "This Type focuses on Weakness stacks, which can come in clutch to prevent damage from big enemy attacks."
+    }
+  ],
+  "base_stats": {
+    "max_health": 40,
+    "start_perk_count": 1
+  },
+  "poise": {
+    "stagger_weaknesses": [
+      {
+        "element": "fire",
+        "hits": 4.0
+      }
+    ],
+    "boss_stagger_weaknesses": [],
+    "boss_alternative_stagger_weaknesses": [],
+    "impossible_to_stagger": false
+  },
+  "abilities": {
+    "signature_trait": {
+      "name": "Wholesome",
+      "slug": "wholesome",
+      "url": "/traits/wholesome.json",
+      "description": "At the start of combat: Applies {0} {Regeneration} to self. \nWhenever {Regeneration} triggers on this monster: Applies {Regeneration} to another ally with least health, then triggers {Regeneration} on them."
+    },
+    "start_actions": [
+      {
+        "name": "Spore",
+        "slug": "spore",
+        "url": "/actions/spore.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionDamage",
+          "ActionApplyBuff"
+        ]
+      },
+      {
+        "name": "Refreshment",
+        "slug": "refreshment",
+        "url": "/actions/refreshment.json",
+        "description": null,
+        "description_status": "runtime_generated_from_action_modifiers",
+        "effect_components": [
+          "ActionHeal",
+          "ActionApplyBuff"
+        ]
+      }
+    ],
+    "elite_trait": null
+  },
+  "perks": [
+    {
+      "name": "Heal Bonus",
+      "slug": "heal-bonus",
+      "url": "/perks/heal-bonus.json",
+      "description": "Increases healing of each heal by {0}.",
+      "multiplier": 1.0
+    },
+    {
+      "name": "Regeneration Bonus",
+      "slug": "regeneration-bonus",
+      "url": "/perks/regeneration-bonus.json",
+      "description": "Increases healing of {Regeneration} on allies by {0}.",
+      "multiplier": 2.0
+    },
+    {
+      "name": "Evasion",
+      "slug": "evasion",
+      "url": "/perks/evasion.json",
+      "description": "Grants a {0%} chance to evade each incoming [Hit].",
+      "multiplier": 20.0
+    }
+  ],
+  "shifts": [
+    {
+      "main_type": null,
+      "base_max_health": null,
+      "elements": [
+        "Earth",
+        "Wind"
+      ],
+      "types": [
+        {
+          "name": "Heal",
+          "slug": "heal",
+          "url": "/types/heal.json",
+          "description": "This Type focuses on healing allies and providing strong utility effects through healing."
+        },
+        {
+          "name": "Regeneration",
+          "slug": "regeneration",
+          "url": "/types/regeneration.json",
+          "description": "This Type focuses on Regeneration stacks, which provide constant sustain throughout combat."
+        },
+        {
+          "name": "Terror",
+          "slug": "terror",
+          "url": "/types/terror.json",
+          "description": "This Type focuses on Terror stacks, which increase damage from Attacks and help with breaking Poise."
+        }
+      ],
+      "signature_trait": null,
+      "start_actions": [
+        {
+          "name": "Nourish",
+          "slug": "nourish",
+          "url": "/actions/nourish.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionHeal",
+            "ActionApplyBuff"
+          ]
+        },
+        {
+          "name": "Shriek",
+          "slug": "shriek",
+          "url": "/actions/shriek.json",
+          "description": null,
+          "description_status": "runtime_generated_from_action_modifiers",
+          "effect_components": [
+            "ActionDamage",
+            "ActionApplyBuff"
+          ]
+        }
+      ],
+      "perks": []
+    }
+  ],
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 37824,
+    "monster_component_path_id": 343725
+  }
+}

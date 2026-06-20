@@ -1,0 +1,18 @@
+{
+  "name": "Leeching Bond",
+  "slug": "leeching-bond",
+  "url": "/traits/leeching-bond.json",
+  "id": 836,
+  "kind": "trait",
+  "name_key": "Leeching Bond",
+  "description": "Whenever one or more {Regeneration} stacks are consumed on this monster: Deals a {3} {Earth}/{Water} damage hit to all enemies with {Weakness}.",
+  "description_key": "Whenever one or more {Regeneration} stacks are consumed on this monster: Deals a {3} {Earth}/{Water} damage hit to all enemies with {Weakness}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 93216
+  }
+}

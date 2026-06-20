@@ -1,0 +1,13 @@
+{
+  "name": "Critical",
+  "slug": "critical",
+  "description": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise.",
+  "description_key": "This Type focuses on dealing Critical hits. Great at dealing damage and breaking Poise.",
+  "required_to_learn_actions": false,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55418
+  }
+}

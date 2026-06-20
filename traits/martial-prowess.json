@@ -1,0 +1,18 @@
+{
+  "name": "Martial Prowess",
+  "slug": "martial-prowess",
+  "url": "/traits/martial-prowess.json",
+  "id": 1199,
+  "kind": "trait",
+  "name_key": "Martial Prowess",
+  "description": "Whenever an ally evades a [Hit]: Applies {Sidekick} to them.  Triggers up to once per ally per turn.",
+  "description_key": "Whenever an ally evades a [Hit]: Applies {Sidekick} to them. ",
+  "sidenote_key": "Triggers up to once per ally per turn.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 21470
+  }
+}

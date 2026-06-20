@@ -1,0 +1,18 @@
+{
+  "name": "Impactful Summoning",
+  "slug": "impactful-summoning",
+  "url": "/traits/impactful-summoning.json",
+  "id": 1412,
+  "kind": "trait",
+  "name_key": "Impactful Summoning",
+  "description": "When this monster summons a {minion}: Deals a {0} damage [Hit] of the {minion}’s Elements to all enemies. Doesn't trigger retaliates.",
+  "description_key": "When this monster summons a {minion}: Deals a {0} damage [Hit] of the minion’s Elements to all enemies.",
+  "sidenote_key": "Doesn't trigger retaliates.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63122
+  }
+}

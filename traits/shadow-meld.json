@@ -1,0 +1,18 @@
+{
+  "name": "Shadow Meld",
+  "slug": "shadow-meld",
+  "url": "/traits/shadow-meld.json",
+  "id": 1206,
+  "kind": "trait",
+  "name_key": "Shadow Meld",
+  "description": "Whenever an ally [attacks] an enemy with {0} or more {Terror}: Applies {Dodge} to that ally.",
+  "description_key": "Whenever an ally [attacks] an enemy with {0} or more {Terror}: Applies {Dodge} to that ally.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 81306
+  }
+}

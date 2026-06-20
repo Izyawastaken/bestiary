@@ -1,0 +1,18 @@
+{
+  "name": "Hour Of Glory",
+  "slug": "hour-of-glory",
+  "url": "/traits/hour-of-glory.json",
+  "id": 1379,
+  "kind": "trait",
+  "name_key": "Hour of Glory",
+  "description": "When your allies land {0} [Crits] within a single round: Applies {1;1} {Power} to each ally and heals each ally for {1}.",
+  "description_key": "When your allies land {0} [Crits] within a single round: Applies {1;1} {Power} to each ally and heals each ally for {1}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 73741
+  }
+}

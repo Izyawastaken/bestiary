@@ -1,0 +1,18 @@
+{
+  "name": "Massive Regeneration",
+  "slug": "massive-regeneration",
+  "url": "/traits/massive-regeneration.json",
+  "id": 1438,
+  "kind": "trait",
+  "name_key": "Massive Regeneration",
+  "description": "This monster gains +{0} max health for every level it has. It heals {1} more health from {Regeneration} for every {2} max health.",
+  "description_key": "This monster gains +{0} max health for every level it has. It heals {1} more health from Regeneration for every {2} max health.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 33060
+  }
+}

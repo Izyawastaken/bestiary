@@ -1,0 +1,18 @@
+{
+  "name": "Maverick Skill Chance Increase",
+  "slug": "maverick-skill-chance-increase",
+  "url": "/perks/maverick-skill-chance-increase.json",
+  "id": 1831,
+  "kind": "perk",
+  "name_key": "Maverick Skill Chance",
+  "short_name": "Mav. Chance",
+  "short_name_key": "Mav. Chance",
+  "description": "Increases the monster's chance for getting a Maverick Skill offered on level up. The default chance is 50%.",
+  "description_key": "Increases the monster's chance for getting a Maverick Skill offered on level up. The default chance is 50%.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23978
+  }
+}

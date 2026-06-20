@@ -1,0 +1,18 @@
+{
+  "name": "Cosmic Absorption",
+  "slug": "cosmic-absorption",
+  "url": "/traits/cosmic-absorption.json",
+  "id": 1097,
+  "kind": "trait",
+  "name_key": "Cosmic Absorption",
+  "description": "For every {0} damage absorbed by {Shield} on this monster: Generates {Wild} Aether.",
+  "description_key": "For every {0} damage absorbed by {Shield} on this monster: Generates {Wild} Aether.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 114168
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Sleight Of Hand",
+  "slug": "sleight-of-hand",
+  "url": "/traits/sleight-of-hand.json",
+  "id": 513,
+  "kind": "trait",
+  "name_key": "Sleight of Hand",
+  "description": "+{0} {Crit Damage}. Every {third} [Hit] of an {Action} is a {Critical Hit}. For multi-target {Actions}, it is every {second} [Hit] against each monster instead.",
+  "description_key": "+{0} {Crit Damage}. Every {third} [Hit] of an {Action} is a {Critical Hit}. For multi-target {Actions}, it is every {second} hit against each enemy instead.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 114734
+  }
+}

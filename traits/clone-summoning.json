@@ -1,0 +1,18 @@
+{
+  "name": "Clone Summoning",
+  "slug": "clone-summoning",
+  "url": "/traits/clone-summoning.json",
+  "id": 1409,
+  "kind": "trait",
+  "name_key": "Clone Summoning",
+  "description": "When a {minion} is summoned on another ally: Summons a copy of it attached to this monster; both of them have half of the {Essence}, rounded up. Triggers up to once per turn.",
+  "description_key": "When a {minion} is summoned on another ally: Summons a copy of it attached to this monster; both of them have half of the {Essence}, rounded up.",
+  "sidenote_key": "Triggers up to once per turn.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 63126
+  }
+}

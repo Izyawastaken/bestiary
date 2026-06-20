@@ -1,0 +1,18 @@
+{
+  "name": "Burning Mark",
+  "slug": "burning-mark",
+  "url": "/traits/burning-mark.json",
+  "id": 1100,
+  "kind": "trait",
+  "name_key": "Burning Mark",
+  "description": "Allies gain +{0%} {Crit Chance} against enemies for every stack of {Burn} on them.",
+  "description_key": "Allies gain +{0%} {Crit Chance} against enemies for every stack of {Burn} on them.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 50858
+  }
+}

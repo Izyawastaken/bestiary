@@ -1,0 +1,18 @@
+{
+  "name": "Smite",
+  "slug": "smite",
+  "url": "/traits/smite.json",
+  "id": 1380,
+  "kind": "trait",
+  "name_key": "Smite",
+  "description": "For every {0} damage the first [Hit] of an [Attack] deals, it gains +{1} {Poise Damage}.",
+  "description_key": "For every {0} damage the first [Hit] of an [Attack] deals, it gains +{1} {Poise Damage}.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 73742
+  }
+}

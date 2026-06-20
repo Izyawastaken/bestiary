@@ -1,0 +1,18 @@
+{
+  "name": "On Action Gain Force",
+  "slug": "on-action-gain-force",
+  "url": "/perks/on-action-gain-force.json",
+  "id": 1510,
+  "kind": "perk",
+  "name_key": "Force Chance",
+  "short_name": "Force Chance",
+  "short_name_key": "Force Chance",
+  "description": "{On Action}: {2%} chance to apply {Force} to self.",
+  "description_key": "{On Action}: {2%} chance to apply {Force} to self.",
+  "perk_tag": 0,
+  "perk_type": 0,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23970
+  }
+}

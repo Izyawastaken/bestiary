@@ -1,0 +1,18 @@
+{
+  "name": "Breach The Void",
+  "slug": "breach-the-void",
+  "url": "/traits/breach-the-void.json",
+  "id": 1275,
+  "kind": "trait",
+  "name_key": "Breach The Void",
+  "description": "This monster can copy its last Action and use it once, with its cost replaced by {Wild} [Aether] and as a {Free Action}. Its Element becomes {Wild}.",
+  "description_key": "This monster can copy its last action and use it once, with its cost replaced by Wild Aether and as a Free Action.",
+  "sidenote_key": "Its Element becomes Wild.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 36254
+  }
+}

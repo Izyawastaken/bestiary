@@ -1,0 +1,1455 @@
+{
+  "count": 242,
+  "results": [
+    {
+      "name": "Accelerated Generation",
+      "slug": "accelerated-generation",
+      "url": "/traits/accelerated-generation.json",
+      "description": "{On Action}, if it was this monster’s second {Action} of the same turn: Generates {Wild Aether}."
+    },
+    {
+      "name": "Aether Breath",
+      "slug": "aether-breath",
+      "url": "/traits/aether-breath.json",
+      "description": "For every {0} Aether consumed by allies: Applies {1} {Power} to this monster and triggers an {Attack} against all enemies for [3] x [2] {Wild damage}. Triggers up to once per combat."
+    },
+    {
+      "name": "Aether Cycle",
+      "slug": "aether-cycle",
+      "url": "/traits/aether-cycle.json",
+      "description": "For every {0} [Aether] consumed by allies: Generates {Wild} [Aether]."
+    },
+    {
+      "name": "Aether Fiend",
+      "slug": "aether-fiend",
+      "url": "/traits/aether-fiend.json",
+      "description": "Whenever this monster {purges} or {steals} [Aether]: Generates {1} additional [Aether] of the same element. This monster takes {0} more damage from all [Hits]."
+    },
+    {
+      "name": "Aether Shield",
+      "slug": "aether-shield",
+      "url": "/traits/aether-shield.json",
+      "description": "Whenever this monster generates or consumes [Aether]: {Shields} self equal to the amount of generated or consumed [Aether]."
+    },
+    {
+      "name": "Aethereal Regeneration",
+      "slug": "aethereal-regeneration",
+      "url": "/traits/aethereal-regeneration.json",
+      "description": "For every {0} consumed {Regeneration} stacks: Generates {1} {Random Aether}."
+    },
+    {
+      "name": "Afterstorm",
+      "slug": "afterstorm",
+      "url": "/traits/afterstorm.json",
+      "description": "Allies gain +{0;0%} {Evasion}.\nWhenever an ally evades a [Hit]: Deals a {1;3} {Wind} damage [Hit] to the attacker. Triggers up to once per enemy per turn."
+    },
+    {
+      "name": "Age Absorption",
+      "slug": "age-absorption",
+      "url": "/traits/age-absorption.json",
+      "description": "For every {0} damage absorbed by {Shield} on this monster: Applies {Age} to self."
+    },
+    {
+      "name": "Age Of Fire",
+      "slug": "age-of-fire",
+      "url": "/traits/age-of-fire.json",
+      "description": "Gains {Aging}. For every {0} {Age}: Applies {Burn} stacks to all enemies equal to half of the amount of {Age} stacks on this monster."
+    },
+    {
+      "name": "Aggressive Purging",
+      "slug": "aggressive-purging",
+      "url": "/traits/aggressive-purging.json",
+      "description": "On every {0} [Attacks] from allies: {Purges} {1} enemy [Aether]."
+    },
+    {
+      "name": "Ancient Power",
+      "slug": "ancient-power",
+      "url": "/traits/ancient-power.json",
+      "description": "Gains {Aging}. For every {0} Age: Applies {1} {Power} to self."
+    },
+    {
+      "name": "Ascension",
+      "slug": "ascension",
+      "url": "/traits/ascension.json",
+      "description": "For every {0} {healing} of your allies: Applies {1} {Power} to each ally. Triggers up to once per combat."
+    },
+    {
+      "name": "Assault Shield",
+      "slug": "assault-shield",
+      "url": "/traits/assault-shield.json",
+      "description": "{On Crit from an ally}: {Shields} them for {1}."
+    },
+    {
+      "name": "Auto Heal",
+      "slug": "auto-heal",
+      "url": "/traits/auto-heal.json",
+      "description": "{On Attack}: Heals the ally with the lowest health by {2} x {1}."
+    },
+    {
+      "name": "Bane Of Living",
+      "slug": "bane-of-living",
+      "url": "/traits/bane-of-living.json",
+      "description": "{On Attack} of an enemy: Applies {0} {Bane} to that enemy, and an additional [1] {Bane} for every {1} damage absorbed by {Shield}. Once an enemy has {2} or more {Bane}, {Reaper} can be used."
+    },
+    {
+      "name": "Bane Of Living Shifted",
+      "slug": "bane-of-living-shifted",
+      "url": "/traits/bane-of-living-shifted.json",
+      "description": "{On Attack} of an enemy: Applies {0} {Bane} to that enemy, and an additional [1] {Bane} for every {1} damage absorbed by {Shield}. Once an enemy has {2} or more {Bane}, {Reaper} can be used."
+    },
+    {
+      "name": "Beacon",
+      "slug": "beacon",
+      "url": "/traits/beacon.json",
+      "description": "Whenever one or more {Regeneration} stacks are consumed by an ally: Consumes a {Burn} stack on a random enemy to apply another {Regeneration} stack to the ally."
+    },
+    {
+      "name": "Blind",
+      "slug": "blind",
+      "url": "/traits/blind.json",
+      "description": "Enemies with {Terror} have a {0%} chance to miss each [Hit]. Whenever an enemy misses a [Hit]: Applies {Terror} to them."
+    },
+    {
+      "name": "Blood Pact",
+      "slug": "blood-pact",
+      "url": "/traits/blood-pact.json",
+      "description": "At the end of your turn: Deals a {Water} [Hit] to all enemies; damage equals [1] for every {0} healing received by allies this round. Doesn't trigger Retaliate."
+    },
+    {
+      "name": "Breach The Void",
+      "slug": "breach-the-void",
+      "url": "/traits/breach-the-void.json",
+      "description": "This monster can copy its last Action and use it once, with its cost replaced by {Wild} [Aether] and as a {Free Action}. Its Element becomes {Wild}."
+    },
+    {
+      "name": "Burning Desire",
+      "slug": "burning-desire",
+      "url": "/traits/burning-desire.json",
+      "description": "For every {0} {Burn} applied to enemies: {Shields} all allies for {1}."
+    },
+    {
+      "name": "Burning Fire",
+      "slug": "burning-fire",
+      "url": "/traits/burning-fire.json",
+      "description": "For every {0} {Fire} [Aether] consumed by allies: Applies {Burn} to all enemies."
+    },
+    {
+      "name": "Burning Mark",
+      "slug": "burning-mark",
+      "url": "/traits/burning-mark.json",
+      "description": "Allies gain +{0%} {Crit Chance} against enemies for every stack of {Burn} on them."
+    },
+    {
+      "name": "Chernobog Arm Unending",
+      "slug": "chernobog-arm-unending",
+      "url": "/traits/chernobog-arm-unending.json",
+      "description": "This limb is immune to damage, cannot gain buffs or debuffs, and can only be temporarily knocked out through being staggered, which lasts for {3} rounds."
+    },
+    {
+      "name": "Chernobog Arm Utility",
+      "slug": "chernobog-arm-utility",
+      "url": "/traits/chernobog-arm-utility.json"
+    },
+    {
+      "name": "Chernobog Control The Cursed Arm",
+      "slug": "chernobog-control-the-cursed-arm",
+      "url": "/traits/chernobog-control-the-cursed-arm.json",
+      "description": "Chernobog steals {1} of the corrupted Actions from the enemy this arm corrupted. As long as Chernobog uses it, the enemy cannot. If this arm is staggered, the {Action} will be {interrupted} and become available to the enemy again."
+    },
+    {
+      "name": "Chernobog Control The Cursed Core",
+      "slug": "chernobog-control-the-cursed-core",
+      "url": "/traits/chernobog-control-the-cursed-core.json",
+      "description": "Chernobog steals {1} of the corrupted Actions from the enemy this arm corrupted. As long as Chernobog uses it, the enemy cannot. If this arm is staggered, the {Action} will be {interrupted} and become available to the enemy again."
+    },
+    {
+      "name": "Chernobog Corrupted Aether Back Arm",
+      "slug": "chernobog-corrupted-aether-back-arm",
+      "url": "/traits/chernobog-corrupted-aether-back-arm.json",
+      "description": "At the start of each round, {0} random enemy is chosen. All non-basic Actions on the chosen enemy will become {Corrupted} {2} ({Corrupted} {3} for Free Actions) for the remainder of that round or until this arm is staggered."
+    },
+    {
+      "name": "Chernobog Corrupted Aether Base",
+      "slug": "chernobog-corrupted-aether-base",
+      "url": "/traits/chernobog-corrupted-aether-base.json",
+      "description": "At the start of each round, {0} random enemy is chosen. All non-basic Actions on the chosen enemy will become {Corrupted} {2} ({Corrupted} {3} for Free Actions) for the remainder of that round or until this arm is staggered."
+    },
+    {
+      "name": "Chernobog Corrupted Aether Front Arm",
+      "slug": "chernobog-corrupted-aether-front-arm",
+      "url": "/traits/chernobog-corrupted-aether-front-arm.json",
+      "description": "At the start of each round, {0} random enemy is chosen. All non-basic Actions on the chosen enemy will become {Corrupted} {2} ({Corrupted} {3} for Free Actions) for the remainder of that round or until this arm is staggered."
+    },
+    {
+      "name": "Chernobog Corruptions Grasp",
+      "slug": "chernobog-corruptions-grasp",
+      "url": "/traits/chernobog-corruptions-grasp.json",
+      "description": "Chernobog summons {Copies} of the two most corrupted enemies. Chernobog heals themself scaling with the amount of {Corruption} on them, fully cleansing it. When a {Copy} dies, another is summoned after {0} rounds."
+    },
+    {
+      "name": "Chernobog Torments Acolyte",
+      "slug": "chernobog-torments-acolyte",
+      "url": "/traits/chernobog-torments-acolyte.json",
+      "description": "{On Action}: Applies {1} {Terror} to all enemies and heals Chernobog for {2}."
+    },
+    {
+      "name": "Chernobog Utility",
+      "slug": "chernobog-utility",
+      "url": "/traits/chernobog-utility.json",
+      "description": "This limb is immune to damage, cannot gain buffs or debuffs, and can only be temporarily knocked out through being staggered, which lasts for {3} rounds."
+    },
+    {
+      "name": "Cleanse Corruption",
+      "slug": "cleanse-corruption",
+      "url": "/traits/cleanse-corruption.json",
+      "description": "Whenever an ally is healed to full health: Cleanses {1} {Corruption} from them. Triggers up to once per monster per combat."
+    },
+    {
+      "name": "Clone Summoning",
+      "slug": "clone-summoning",
+      "url": "/traits/clone-summoning.json",
+      "description": "When a {minion} is summoned on another ally: Summons a copy of it attached to this monster; both of them have half of the {Essence}, rounded up. Triggers up to once per turn."
+    },
+    {
+      "name": "Concealed",
+      "slug": "concealed",
+      "url": "/traits/concealed.json",
+      "description": "At the start of combat and {on Dedicated Support Action}: Applies {1} {Dodge} to self and {Shields} each ally for {2;1}."
+    },
+    {
+      "name": "Contagion",
+      "slug": "contagion",
+      "url": "/traits/contagion.json",
+      "description": "Whenever an enemy’s {Weakness} is consumed: {2%} chance to apply {Weakness} to another random enemy."
+    },
+    {
+      "name": "Controlled Burn",
+      "slug": "controlled-burn",
+      "url": "/traits/controlled-burn.json",
+      "description": "For every [Aether] {purged} or {stolen} by allies: Applies {1} {Burn} to the enemy with the lowest amount of {Burn}."
+    },
+    {
+      "name": "Conversion Pact",
+      "slug": "conversion-pact",
+      "url": "/traits/conversion-pact.json",
+      "description": "At the end of your turn: Deals a {Fire}/{Water} hit to all enemies; damage equals debuffs cleansed or consumed from allies this round. Doesn't trigger Retaliate."
+    },
+    {
+      "name": "Converter",
+      "slug": "converter",
+      "url": "/traits/converter.json",
+      "description": "{On Action}: Applies {1;1} {Affliction} to self and converts {1} random [Aether] into {Wild} [Aether]."
+    },
+    {
+      "name": "Cosmic Absorption",
+      "slug": "cosmic-absorption",
+      "url": "/traits/cosmic-absorption.json",
+      "description": "For every {0} damage absorbed by {Shield} on this monster: Generates {Wild} Aether."
+    },
+    {
+      "name": "Cosmic Fire",
+      "slug": "cosmic-fire",
+      "url": "/traits/cosmic-fire.json",
+      "description": "Every [3rd] {Fire} [Aether] generated by your allies is converted into {Wild} [Aether]. {Wild} [Aether] also counts as {Fire} [Aether] for the effects of your skills."
+    },
+    {
+      "name": "Cosmic Healing",
+      "slug": "cosmic-healing",
+      "url": "/traits/cosmic-healing.json",
+      "description": "For every {0} healing of your allies: Generates {1} {Wild} [Aether]."
+    },
+    {
+      "name": "Cosmic Hex",
+      "slug": "cosmic-hex",
+      "url": "/traits/cosmic-hex.json",
+      "description": "Whenever an enemy is staggered: Consumes all stacks of {Weakness} on them to generate {Wild} [Aether] for each one."
+    },
+    {
+      "name": "Cosmic Horror",
+      "slug": "cosmic-horror",
+      "url": "/traits/cosmic-horror.json",
+      "description": "At the start of your turn: Generates {Wild} [Aether] for every enemy with {C0} or more {Terror}."
+    },
+    {
+      "name": "Cosmic Torment",
+      "slug": "cosmic-torment",
+      "url": "/traits/cosmic-torment.json",
+      "description": "For every {0} debuffs applied to allies: Generates {Wild} [Aether]."
+    },
+    {
+      "name": "Cosmic Wisdom",
+      "slug": "cosmic-wisdom",
+      "url": "/traits/cosmic-wisdom.json",
+      "description": "Gains {Aging}. For every {0} Age: Generates {Wild} [Aether]."
+    },
+    {
+      "name": "Critical Aether",
+      "slug": "critical-aether",
+      "url": "/traits/critical-aether.json",
+      "description": "On every {0} [Crits]: Generates {Wild} [Aether]."
+    },
+    {
+      "name": "Critical Bleed",
+      "slug": "critical-bleed",
+      "url": "/traits/critical-bleed.json",
+      "description": "{On Crit}: Applies {1} {Bleed}."
+    },
+    {
+      "name": "Critical Hybridization",
+      "slug": "critical-hybridization",
+      "url": "/traits/critical-hybridization.json",
+      "description": "{On Crit from an ally}: It deals a {3} {Wild Damage} [Hit]. Triggers up to once per Action."
+    },
+    {
+      "name": "Critical Mass",
+      "slug": "critical-mass",
+      "url": "/traits/critical-mass.json",
+      "description": "{On Crit}: {0;2%} chance to apply a {Random Buff} to self. \nWhenever this monster applies a buff: Heals the buffed monster for {1;1}."
+    },
+    {
+      "name": "Critical Purging",
+      "slug": "critical-purging",
+      "url": "/traits/critical-purging.json",
+      "description": "{Crit Chance} +{0;0%}.\nOn every {1;0} [Crits]: {Purges} {1;1} enemy [Aether]."
+    },
+    {
+      "name": "Cruelty",
+      "slug": "cruelty",
+      "url": "/traits/cruelty.json",
+      "description": "At the start of combat and whenever an enemy is staggered: Applies {1} {Force} and {2;1} {temporary Power} to self."
+    },
+    {
+      "name": "Cunning Minions",
+      "slug": "cunning-minions",
+      "url": "/traits/cunning-minions.json",
+      "description": "Each allied monster gains +{1;0%} {Crit Chance} and +{2;0} {Crit Damage} for each [Minion] attached to it."
+    },
+    {
+      "name": "Cursed",
+      "slug": "cursed",
+      "url": "/traits/cursed.json",
+      "description": "Whenever an enemy’s {Weakness} is consumed: Applies {1} {Terror} to that enemy."
+    },
+    {
+      "name": "Cursed Blood",
+      "slug": "cursed-blood",
+      "url": "/traits/cursed-blood.json",
+      "description": "For every {1} [Critical] or {Wild damage} dealt by allies: Applies {0} {Bleed} to target enemy."
+    },
+    {
+      "name": "Dark Exchange",
+      "slug": "dark-exchange",
+      "url": "/traits/dark-exchange.json",
+      "description": "Whenever this monster deals {Wild Damage} to an enemy: Cleanses {0} debuffs from self and applies them to that enemy. Triggers up to once per enemy per turn."
+    },
+    {
+      "name": "Deadly Sting",
+      "slug": "deadly-sting",
+      "url": "/traits/deadly-sting.json",
+      "description": "{On Crit}, if it was triggered by {Force}: Applies {1} {Poison}."
+    },
+    {
+      "name": "Decay",
+      "slug": "decay",
+      "url": "/traits/decay.json",
+      "description": "Gains {Aging}. For every {0} Age: Triggers an {Attack} against all enemies with [2] {Earth}/{Water} [Hits]; damage of each [Hit] equals the amount of {Age} stacks on this monster."
+    },
+    {
+      "name": "Disruptive Prime",
+      "slug": "disruptive-prime",
+      "url": "/traits/disruptive-prime.json",
+      "description": "For every {0} [Aether] {purged} or {stolen} by this monster: Applies {Power} to self."
+    },
+    {
+      "name": "Dread And Gore",
+      "slug": "dread-and-gore",
+      "url": "/traits/dread-and-gore.json",
+      "description": "Whenever {Terror} stacks are consumed on an enemy: Applies {1} {Bleed} for every {0} {Terror} stacks consumed. Whenever {Bleed} stacks are consumed on an enemy: Applies {1;1} {Terror} for every {1;0} {Bleed} stacks consumed."
+    },
+    {
+      "name": "Eagle Eyes",
+      "slug": "eagle-eyes",
+      "url": "/traits/eagle-eyes.json",
+      "description": "This monster can copy the last {0} enemy {Actions} and use them once. \n{On Copied Action}: {Purges} the same amounts and elements of [Aether] as were spent on the {Action}."
+    },
+    {
+      "name": "Earthen Striker",
+      "slug": "earthen-striker",
+      "url": "/traits/earthen-striker.json",
+      "description": "For every {0} {Shield} this monster receives or applies to allies: Applies {Sidekick} to self. \n{Sidekick} {Attacks} of this monster consume all {Sidekick} stacks at once to deal their combined damage to the enemy. Additional stacks consumed are affected by damage modifiers."
+    },
+    {
+      "name": "Eidolon",
+      "slug": "eidolon",
+      "url": "/traits/eidolon.json",
+      "description": "Whenever a [buff] on another ally gets consumed, except for [Redirect] or [Cooking]: Stores a dormant copy of that [buff] on [Eidolon], up to a limit of {0}. [Awaken] can be used once this limit is reached."
+    },
+    {
+      "name": "Eidolon Shifted",
+      "slug": "eidolon-shifted",
+      "url": "/traits/eidolon-shifted.json",
+      "description": "Whenever a [buff] on another ally gets consumed, except for [Redirect] or [Cooking]: Stores a dormant copy of that [buff] on [Eidolon], up to a limit of {0}. [Awaken] can be used once this limit is reached."
+    },
+    {
+      "name": "Eldritch Horror",
+      "slug": "eldritch-horror",
+      "url": "/traits/eldritch-horror.json",
+      "description": "Gains {Aging}. For every {0} {Age}: Applies {Terror} stacks to the enemy with the lowest amount of {Terror} equal to the total amount of {Age} on all allies."
+    },
+    {
+      "name": "Electrical Burn",
+      "slug": "electrical-burn",
+      "url": "/traits/electrical-burn.json",
+      "description": "Whenever an enemy reaches [5] {Burn} stacks: Deals a {Fire}/{Wind} [Hit] with {3} damage to that enemy and applies {Dodge} to self. Triggers only once per enemy per combat."
+    },
+    {
+      "name": "Ember Pact",
+      "slug": "ember-pact",
+      "url": "/traits/ember-pact.json",
+      "description": "At the end of your turn: {Shields} all allies and deals a [Fire] [Hit] to all enemies; {Shield} and damage equal {0} for every [1] [Aether] {stolen} or {purged} by allies this turn."
+    },
+    {
+      "name": "Emergency Response",
+      "slug": "emergency-response",
+      "url": "/traits/emergency-response.json",
+      "description": "At the start of your turn: {Shields} all allies for {1}; triggers one more time for allies with {C0%} or less health."
+    },
+    {
+      "name": "Empty Trait",
+      "slug": "empty-trait",
+      "url": "/traits/empty-trait.json",
+      "description": "This Monster has no Traits."
+    },
+    {
+      "name": "Endless Endurance",
+      "slug": "endless-endurance",
+      "url": "/traits/endless-endurance.json",
+      "description": "Gains {Aging}. For every {0} Age: Applies {Redirect} and {Shields} self for {1;2} x {1;1}."
+    },
+    {
+      "name": "Enkindled Aether",
+      "slug": "enkindled-aether",
+      "url": "/traits/enkindled-aether.json",
+      "description": "{On Attack}: Consumes up to one {Fire} [Aether] to deal a {0;3} {Fire} damage [Hit] and apply {1;1} {Burn} to {target enemy}."
+    },
+    {
+      "name": "Evasion Mastery",
+      "slug": "evasion-mastery",
+      "url": "/traits/evasion-mastery.json",
+      "description": "{Crit Chance} on allies also increases their {Evasion} by {0%} of that amount."
+    },
+    {
+      "name": "Exalted",
+      "slug": "exalted",
+      "url": "/traits/exalted.json",
+      "description": "At the start of your turn: Applies {Sidekick} to this monster and applies {1;1} {Essence} to its attached {minions}. This monster cannot learn any [Attacks]."
+    },
+    {
+      "name": "Experienced Strikes",
+      "slug": "experienced-strikes",
+      "url": "/traits/experienced-strikes.json",
+      "description": "Gains {Aging}. For every {0} {Age}: Applies {Sidekick} to self. {Sidekick} on this monster deals additional damage equal to the amount of {Age} stacks on it."
+    },
+    {
+      "name": "Exploit",
+      "slug": "exploit",
+      "url": "/traits/exploit.json",
+      "description": "{On Interrupt}: Applies {Sidekick} to self."
+    },
+    {
+      "name": "Eye Of The Storm",
+      "slug": "eye-of-the-storm",
+      "url": "/traits/eye-of-the-storm.json",
+      "description": "For every {0} {Wind} or {Wild damage} dealt by allies: Applies {Dodge} to the ally with the lowest amount of {Dodge}."
+    },
+    {
+      "name": "Fast Metabolism",
+      "slug": "fast-metabolism",
+      "url": "/traits/fast-metabolism.json",
+      "description": "{On Attack}, if this monster has {C0} or more {Regeneration}: Applies {Sidekick} to self, triggers {Regeneration} on self, and then consumes another {Regeneration} stack."
+    },
+    {
+      "name": "Fatal Upkeep",
+      "slug": "fatal-upkeep",
+      "url": "/traits/fatal-upkeep.json",
+      "description": "Debuffs deal {0} more damage against enemies."
+    },
+    {
+      "name": "Fear Toxin",
+      "slug": "fear-toxin",
+      "url": "/traits/fear-toxin.json",
+      "description": "{Poison} on enemies with {Terror} does {Wild Damage} and deals [1] extra damage for every {0} {Terror} stacks on the enemy."
+    },
+    {
+      "name": "Fearless",
+      "slug": "fearless",
+      "url": "/traits/fearless.json",
+      "description": "While this monster has {0} or more {Force}, it evades the first [Hit] of each enemy [Attack] and has: \"{Retaliate}: Triggers a [2] x [4] [Fire]/[Water] [Attack] against the enemy.\""
+    },
+    {
+      "name": "Fearless Shifted",
+      "slug": "fearless-shifted",
+      "url": "/traits/fearless-shifted.json",
+      "description": "While this monster has {0} or more {Power}, it evades the first [Hit] of each enemy [Attack] and has: \"{Retaliate}: Triggers a [2] x [1] [Earth]/[Fire] [Attack] against the enemy.\""
+    },
+    {
+      "name": "Feed The Void",
+      "slug": "feed-the-void",
+      "url": "/traits/feed-the-void.json",
+      "description": "Gains {Aging}. When another allied {minion} dies: Generates {Wild} [Aether] and applies [X] {Terror} to the enemy with the lowest amount of {Terror}, where [X] is the amount of Age on this monster."
+    },
+    {
+      "name": "Feed The Void Shifted",
+      "slug": "feed-the-void-shifted",
+      "url": "/traits/feed-the-void-shifted.json",
+      "description": "Gains {Aging}. When another allied {minion} dies: Generates {Wild} [Aether] and applies [X] {Burn} to the enemy with the lowest amount of {Burn}, where [X] is the amount of Age on this monster."
+    },
+    {
+      "name": "Fierce Summoning",
+      "slug": "fierce-summoning",
+      "url": "/traits/fierce-summoning.json",
+      "description": "Whenever an allied {minion} is summoned or dies: Applies {1} {Force} to its attached monster and {Shields} them for {2;1}."
+    },
+    {
+      "name": "First Aid",
+      "slug": "first-aid",
+      "url": "/traits/first-aid.json",
+      "description": "Whenever {Regeneration} is applied to an ally: Heals them for {1}."
+    },
+    {
+      "name": "Flawless Defense",
+      "slug": "flawless-defense",
+      "url": "/traits/flawless-defense.json",
+      "description": "{Retaliate}: {Shields} self for {0;1}.\nFor every {1;0} {Shield} applied to this monster: Applies {Power} to self."
+    },
+    {
+      "name": "Forceful Generation",
+      "slug": "forceful-generation",
+      "url": "/traits/forceful-generation.json",
+      "description": "When an ally reaches {C0} {Force} stacks: It generates {1} {Random Aether}.  Triggers up to once per ally per combat."
+    },
+    {
+      "name": "Frenzy",
+      "slug": "frenzy",
+      "url": "/traits/frenzy.json",
+      "description": "For every {0;0} allied [Actions]: Generates {1;1} {Random Aether} and applies {Sidekick} to self."
+    },
+    {
+      "name": "Gift Of The Wyrm",
+      "slug": "gift-of-the-wyrm",
+      "url": "/traits/gift-of-the-wyrm.json",
+      "description": "{On Support Action}: Applies {Temporary Power} to self.\n{On Attack}: Transfers all {Power} and {Temporary Power} stacks to every other ally."
+    },
+    {
+      "name": "Glutton",
+      "slug": "glutton",
+      "url": "/traits/glutton.json",
+      "description": "{Regeneration} heals this monster for {0%} of its max health, rounded up, but doesn’t trigger at the start of turn. {On Attack} from this monster or its {minions}: Triggers {Regeneration} on self and deals an {Earth} / {Fire} [Hit] to target enemy equal to the healed amount."
+    },
+    {
+      "name": "Glutton Shifted",
+      "slug": "glutton-shifted",
+      "url": "/traits/glutton-shifted.json",
+      "description": "{Regeneration} heals this monster for {0%} of its max health, rounded up, but doesn’t trigger at the start of turn. {On Attack} from this monster or its {minions}: Triggers {Regeneration} on self and deals an {Earth} / {Water} [Hit] to target enemy equal to the healed amount."
+    },
+    {
+      "name": "Golden Age",
+      "slug": "golden-age",
+      "url": "/traits/golden-age.json",
+      "description": "For every {0} Age on an ally: Cleanses {1;1} debuffs from them and applies {Age} to them."
+    },
+    {
+      "name": "Grim Servitude",
+      "slug": "grim-servitude",
+      "url": "/traits/grim-servitude.json",
+      "description": "{On Action} from an allied {minion}: Consumes {1} {Essence} on that {minion} to apply {1;1} {Terror} to [target enemy]."
+    },
+    {
+      "name": "Haste",
+      "slug": "haste",
+      "url": "/traits/haste.json",
+      "description": "{Dodge} now only increases {Evasion} by {0%} per stack and doesn’t get consumed when {attacked}. After an ally’s turn, they consume {1} stacks of {Dodge} to {reactivate} their turn."
+    },
+    {
+      "name": "Healing Hex",
+      "slug": "healing-hex",
+      "url": "/traits/healing-hex.json",
+      "description": "Whenever an enemy’s {Weakness} is consumed: Heals the ally with the lowest health for {1}."
+    },
+    {
+      "name": "Healthy Cleanse",
+      "slug": "healthy-cleanse",
+      "url": "/traits/healthy-cleanse.json",
+      "description": "At the start of your turn: Cleanses {1} debuffs from each ally. Whenever a debuff is cleansed from an ally: {Shields} them for {1;1}."
+    },
+    {
+      "name": "Helping Winds",
+      "slug": "helping-winds",
+      "url": "/traits/helping-winds.json",
+      "description": "For every {0} {Wind} [Aether] consumed by allies: Applies {Sidekick} to self."
+    },
+    {
+      "name": "Herbal Remedies",
+      "slug": "herbal-remedies",
+      "url": "/traits/herbal-remedies.json",
+      "description": "Whenever {Echo} triggers on an ally: Applies {Sidekick} to them. Whenever {Sidekick} triggers on an ally: Heals them for {1;1} and cleanses {2;1} debuff on them."
+    },
+    {
+      "name": "Herbal Remedies Shifted",
+      "slug": "herbal-remedies-shifted",
+      "url": "/traits/herbal-remedies-shifted.json",
+      "description": "Whenever {Echo} triggers on an ally: Applies {Force} to them. Whenever {Force} is consumed on an ally: Heals them for {1;1} and cleanses {2;1} debuff on them."
+    },
+    {
+      "name": "Heroic Defense",
+      "slug": "heroic-defense",
+      "url": "/traits/heroic-defense.json",
+      "description": "While this monster has {Force}, it gains +{0} {Defense} and takes {1;0} less {Corruption} from enemy [Attacks]."
+    },
+    {
+      "name": "Hexing Minions",
+      "slug": "hexing-minions",
+      "url": "/traits/hexing-minions.json",
+      "description": "{On Attack} from an allied {minion}, if the enemy has {C0} or more {Weakness}: It deals a {3} {Wild Damage} [Hit] to the enemy."
+    },
+    {
+      "name": "Hexing Strikes",
+      "slug": "hexing-strikes",
+      "url": "/traits/hexing-strikes.json",
+      "description": "{On Attack}: Applies {1} {Weakness} to {target enemy}."
+    },
+    {
+      "name": "Hot Temper",
+      "slug": "hot-temper",
+      "url": "/traits/hot-temper.json",
+      "description": "{Retaliate}: Applies {0;1} {Temporary Power} to self. Every {1;0} times this Trait triggers: Applies {1;1} {Burn} to each enemy."
+    },
+    {
+      "name": "Hour Of Glory",
+      "slug": "hour-of-glory",
+      "url": "/traits/hour-of-glory.json",
+      "description": "When your allies land {0} [Crits] within a single round: Applies {1;1} {Power} to each ally and heals each ally for {1}."
+    },
+    {
+      "name": "Howl Of The Damned",
+      "slug": "howl-of-the-damned",
+      "url": "/traits/howl-of-the-damned.json",
+      "description": "At the start of the enemy’s turn: {Weakness} deals {X} {Wind} damage to each enemy with {Weakness} on them. {X} equals amount of stacks. Enemies with {Terror} are dealt {Wild Damage} instead. The Merchant has a special snack available for this monster."
+    },
+    {
+      "name": "Howl Of The Damned Shifted",
+      "slug": "howl-of-the-damned-shifted",
+      "url": "/traits/howl-of-the-damned-shifted.json",
+      "description": "At the start of the enemy’s turn: {Weakness} deals {X} {Earth} damage to each enemy with {Weakness} on them. {X} equals amount of stacks. Enemies with {Poison} are dealt {Wild Damage} instead. The Merchant has a special snack available for this monster."
+    },
+    {
+      "name": "Hundred Handed",
+      "slug": "hundred-handed",
+      "url": "/traits/hundred-handed.json",
+      "description": "Gains {Aging}. At the end of your turn, if this monster has {C0} or more {Age}: Triggers an [Attack] against each enemy that deals [1] x [4] {Fire}/{Wind} damage for every {2} {Age} stacks and applies [1] {Weakness} to each enemy."
+    },
+    {
+      "name": "Hundred Handed Shifted",
+      "slug": "hundred-handed-shifted",
+      "url": "/traits/hundred-handed-shifted.json",
+      "description": "Gains {Aging}. At the end of your turn, if this monster has {C0} or more {Age}: Triggers an [Attack] against each enemy that deals [1] x [4] {Fire}/{Water} damage for every {2} {Age} stacks and applies [1] {Burn} to each enemy."
+    },
+    {
+      "name": "Hunt",
+      "slug": "hunt",
+      "url": "/traits/hunt.json",
+      "description": "Allies gain +{0;0%} {Crit Chance} and +{1;0} {Crit Damage}."
+    },
+    {
+      "name": "Impactful Summoning",
+      "slug": "impactful-summoning",
+      "url": "/traits/impactful-summoning.json",
+      "description": "When this monster summons a {minion}: Deals a {0} damage [Hit] of the {minion}’s Elements to all enemies. Doesn't trigger retaliates."
+    },
+    {
+      "name": "Incorruptible",
+      "slug": "incorruptible",
+      "url": "/traits/incorruptible.json",
+      "description": "{Retaliate}: {Shields} self for {0;1}. If this Trait triggers {1;0} times: Cleanses {1;1} {Corruption} from self. Only cleanses Corruption up to once per combat."
+    },
+    {
+      "name": "Incubation",
+      "slug": "incubation",
+      "url": "/traits/incubation.json",
+      "description": "{Poison} no longer triggers at the start of turn. {Poison} damage is doubled. This applies to both allies and enemies."
+    },
+    {
+      "name": "Indomitable Attacks",
+      "slug": "indomitable-attacks",
+      "url": "/traits/indomitable-attacks.json",
+      "description": "{On Attack}: Cleanses {0;1} debuffs from self. Whenever a debuff is cleansed from this monster: Heals self for {1;1}."
+    },
+    {
+      "name": "Instant Regeneration",
+      "slug": "instant-regeneration",
+      "url": "/traits/instant-regeneration.json",
+      "description": "{On Dedicated Support Action}: Triggers {Regeneration} on each ally; then applies {1;1} {Force} to each ally that had {Regeneration} trigger this way."
+    },
+    {
+      "name": "Into The Fray",
+      "slug": "into-the-fray",
+      "url": "/traits/into-the-fray.json",
+      "description": "{On Dedicated Support Action}: Applies {1} {Force} to each ally."
+    },
+    {
+      "name": "Joint Protection",
+      "slug": "joint-protection",
+      "url": "/traits/joint-protection.json",
+      "description": "Whenever an ally triggers {Sidekick}: {Shields} both attackers for {0}."
+    },
+    {
+      "name": "Joust",
+      "slug": "joust",
+      "url": "/traits/joust.json",
+      "description": "{On Dedicated Support Action}: Applies {1} {Force} and {1;1} {Sidekick} to self."
+    },
+    {
+      "name": "Judgement",
+      "slug": "judgement",
+      "url": "/traits/judgement.json",
+      "description": "Whenever one or more {Shielded} allies get [attacked]: Triggers {Poison} on the enemy and applies {Force} to the attacked allies."
+    },
+    {
+      "name": "Judgement Shifted",
+      "slug": "judgement-shifted",
+      "url": "/traits/judgement-shifted.json",
+      "description": "Whenever an enemy with {Weakness} [attacks]: Triggers {Poison} on the enemy and applies {Force} to the attacked allies."
+    },
+    {
+      "name": "Kindle",
+      "slug": "kindle",
+      "url": "/traits/kindle.json",
+      "description": "For every {0} {Burn} applied to enemies: Generates {Fire} [Aether]."
+    },
+    {
+      "name": "Lamentation Of Woes",
+      "slug": "lamentation-of-woes",
+      "url": "/traits/lamentation-of-woes.json",
+      "description": "{Retaliate}: Cleanses {0;1} debuff from self.\nFor every {1;0} debuffs cleansed from self: Triggers an [Attack] that deals [1] x [5] {Earth} / {Water} damage to all enemies and applies [4] {Affliction} to each enemy."
+    },
+    {
+      "name": "Lamentation Of Woes Shifted",
+      "slug": "lamentation-of-woes-shifted",
+      "url": "/traits/lamentation-of-woes-shifted.json",
+      "description": "{Retaliate}: Cleanses {0;1} debuff from self.\nFor every {1;0} debuffs cleansed from self: Triggers an [Attack] that deals [1] x [6] {Earth} / {Wind} damage to all enemies and applies [4] {Affliction} to each enemy."
+    },
+    {
+      "name": "Leader Of Minions",
+      "slug": "leader-of-minions",
+      "url": "/traits/leader-of-minions.json",
+      "description": "{On Attack}: Allied {minions} gain +{0} {Damage}, +{1} {Healing}, and +{2} {Shielding} until end of turn. Can stack."
+    },
+    {
+      "name": "Leadership",
+      "slug": "leadership",
+      "url": "/traits/leadership.json",
+      "description": "As long as this monster has {Sidekick}, other allies gain +{0} {Damage}."
+    },
+    {
+      "name": "Leeching Bond",
+      "slug": "leeching-bond",
+      "url": "/traits/leeching-bond.json",
+      "description": "Whenever one or more {Regeneration} stacks are consumed on this monster: Deals a {3} {Earth}/{Water} damage hit to all enemies with {Weakness}."
+    },
+    {
+      "name": "Levitation",
+      "slug": "levitation",
+      "url": "/traits/levitation.json",
+      "description": "For every {0;0} [Aether] consumed by allies: Applies {Dodge} to this monster. Each [Attack] consumes a {Dodge} stack to gain +{1;0%} {Crit Chance} and +{1;1} {Crit Damage}."
+    },
+    {
+      "name": "Levitation Shifted",
+      "slug": "levitation-shifted",
+      "url": "/traits/levitation-shifted.json",
+      "description": "For every {0;0} [Aether] consumed by allies: Applies {Dodge} to this monster. Each [Attack] consumes a {Dodge} stack to gain +[1] [Damage] and {steal} [1] [Aether]."
+    },
+    {
+      "name": "Live And Learn",
+      "slug": "live-and-learn",
+      "url": "/traits/live-and-learn.json",
+      "description": "{Retaliate}: Applies {1} {Dodge} and {1;1} {Regeneration} to self.  Triggers up to once per turn."
+    },
+    {
+      "name": "Living Tome",
+      "slug": "living-tome",
+      "url": "/traits/living-tome.json",
+      "description": "Whenever your allies spend {0} Aether of each element, [Unleash Tome] may be used once. \n[Unleash Tome]: Uses a powerful [Action] without spending Aether and as a {Free Action}, from a choice of three random Actions. Wild Aether spent fills the least filled element."
+    },
+    {
+      "name": "Long Lived",
+      "slug": "long-lived",
+      "url": "/traits/long-lived.json",
+      "description": "Whenever {Regeneration} stacks are applied to an ally: Applies an additional stack. The healing of {Regeneration} stacks is reduced by {0}."
+    },
+    {
+      "name": "Loyal Minions",
+      "slug": "loyal-minions",
+      "url": "/traits/loyal-minions.json",
+      "description": "Allied {minions} start with {0} more {Essence} and prevent {1;0} {Corruption} on their attached monster from each enemy [Attack]."
+    },
+    {
+      "name": "Magnus Hit",
+      "slug": "magnus-hit",
+      "url": "/traits/magnus-hit.json",
+      "description": "{On Attack}: Deals a [Hit] with damage equal to the total amount of {Power} in the party."
+    },
+    {
+      "name": "Make It Double",
+      "slug": "make-it-double",
+      "url": "/traits/make-it-double.json",
+      "description": "{Sidekick} {Attacks} from allies deal {2} x {2} damage [Hits]."
+    },
+    {
+      "name": "Martial Prowess",
+      "slug": "martial-prowess",
+      "url": "/traits/martial-prowess.json",
+      "description": "Whenever an ally evades a [Hit]: Applies {Sidekick} to them.  Triggers up to once per ally per turn."
+    },
+    {
+      "name": "Massive Damage",
+      "slug": "massive-damage",
+      "url": "/traits/massive-damage.json",
+      "description": "This monster gains +{0} max health for every level it has. It gains +{1} {Crit Damage} for every {2} max health."
+    },
+    {
+      "name": "Massive Regeneration",
+      "slug": "massive-regeneration",
+      "url": "/traits/massive-regeneration.json",
+      "description": "This monster gains +{0} max health for every level it has. It heals {1} more health from {Regeneration} for every {2} max health."
+    },
+    {
+      "name": "Meditation",
+      "slug": "meditation",
+      "url": "/traits/meditation.json",
+      "description": "On every {0} {Support Actions}: Applies {Power} to self."
+    },
+    {
+      "name": "Mesmerize",
+      "slug": "mesmerize",
+      "url": "/traits/mesmerize.json",
+      "description": "Whenever allies apply {0} or more {Weakness} in the same turn: Applies {Redirect} and {Shields} self for {1;1}. Triggers up to once per round."
+    },
+    {
+      "name": "Momentum",
+      "slug": "momentum",
+      "url": "/traits/momentum.json",
+      "description": "On every {0} {Attacks}: Applies {Power} to self."
+    },
+    {
+      "name": "Monster Chef",
+      "slug": "monster-chef",
+      "url": "/traits/monster-chef.json",
+      "description": "{On Action}, if the action didn't consume {Cooking} stacks: Applies {Cooking} to self and {Regeneration} to the ally with the lowest amount of {Regeneration}."
+    },
+    {
+      "name": "Nightmare",
+      "slug": "nightmare",
+      "url": "/traits/nightmare.json",
+      "description": "At the start of your turn: Deals a {Wild Damage} [Hit] with {3} damage to all enemies with {C0} or more {Terror}. Doesn't trigger Retaliate."
+    },
+    {
+      "name": "Nimble Guardian",
+      "slug": "nimble-guardian",
+      "url": "/traits/nimble-guardian.json",
+      "description": "Whenever {Dodge} is applied to this monster: Applies {Dodge} and {Redirect} to self. Triggers up to once per turn."
+    },
+    {
+      "name": "Nurture",
+      "slug": "nurture",
+      "url": "/traits/nurture.json",
+      "description": "{On Dedicated Support Action}: Applies {0;1} {Essence} to each allied {Minion}. Then heals each ally equal to the {Essence} of their {Minions}."
+    },
+    {
+      "name": "Outlast",
+      "slug": "outlast",
+      "url": "/traits/outlast.json",
+      "description": "Gains {Aging}. Whenever Age is applied to this monster: Heals self for {1} and {Shields} self for {1;1}."
+    },
+    {
+      "name": "Overheat",
+      "slug": "overheat",
+      "url": "/traits/overheat.json",
+      "description": "At the end of your turn: Triggers {Burn} on each enemy with {C0} or more {Burn} and applies {1;1} {Burn} to this monster for each one."
+    },
+    {
+      "name": "Overwhelming Heat",
+      "slug": "overwhelming-heat",
+      "url": "/traits/overwhelming-heat.json",
+      "description": "{On Attack}: Applies {1} {Burn} to target enemy for every {Power} stack on this monster."
+    },
+    {
+      "name": "Panic",
+      "slug": "panic",
+      "url": "/traits/panic.json",
+      "description": "Whenever a {Wild Damage} [Hit] staggers an enemy: {Purges} {0} enemy [Aether] and applies {1} {Terror} to each other enemy."
+    },
+    {
+      "name": "Peak Calamity",
+      "slug": "peak-calamity",
+      "url": "/traits/peak-calamity.json",
+      "description": "Whenever an ally [attacks] an enemy with {0} or more {Terror}: Applies {Power} to that ally."
+    },
+    {
+      "name": "Peak Performance",
+      "slug": "peak-performance",
+      "url": "/traits/peak-performance.json",
+      "description": "Whenever an ally reaches [4] debuff stacks: Applies {Power} and {Shields} them for {1;1}. Triggers up to once per monster per combat."
+    },
+    {
+      "name": "Perfect Edge",
+      "slug": "perfect-edge",
+      "url": "/traits/perfect-edge.json",
+      "description": "{Force} stacks on allies now only apply to the first [Hit] of each [Attack]. Allies deal +{0} {Crit Damage} for every stack of {Force} on them."
+    },
+    {
+      "name": "Permafrost",
+      "slug": "permafrost",
+      "url": "/traits/permafrost.json",
+      "description": "Instead of {Shields} on allies vanishing at the start of your turn, half of all {Shields} are retained, rounded up."
+    },
+    {
+      "name": "Perseverance",
+      "slug": "perseverance",
+      "url": "/traits/perseverance.json",
+      "description": "Whenever a debuff is applied to an ally: {2%} chance to apply {Dodge} to them."
+    },
+    {
+      "name": "Plague",
+      "slug": "plague",
+      "url": "/traits/plague.json",
+      "description": "Whenever {Poison} triggers on an enemy: Applies {Poison} to all enemies."
+    },
+    {
+      "name": "Poise Change",
+      "slug": "poise-change",
+      "url": "/traits/poise-change.json"
+    },
+    {
+      "name": "Poise Purging",
+      "slug": "poise-purging",
+      "url": "/traits/poise-purging.json",
+      "description": "Whenever this Monster {purges} or {steals} [Aether]: Breaks {1} {Poise} on target enemy."
+    },
+    {
+      "name": "Poison Glands",
+      "slug": "poison-glands",
+      "url": "/traits/poison-glands.json",
+      "description": "{Retaliate}: Applies {1} {Poison} to the enemy."
+    },
+    {
+      "name": "Polishing",
+      "slug": "polishing",
+      "url": "/traits/polishing.json",
+      "description": "Gains {Aging}. Whenever Age is applied to this monster: Applies {1} {Force} to each ally with {Force}."
+    },
+    {
+      "name": "Polluted Aether",
+      "slug": "polluted-aether",
+      "url": "/traits/polluted-aether.json",
+      "description": "{On Attack}: Consumes up to one {Earth} [Aether] to deal a {0;3} {Earth} damage [Hit] and apply {1;1} {Poison} to {target enemy}."
+    },
+    {
+      "name": "Power Generator",
+      "slug": "power-generator",
+      "url": "/traits/power-generator.json",
+      "description": "For every {0} {Power} applied to allies: Generates [1] {random Aether}."
+    },
+    {
+      "name": "Power Healing",
+      "slug": "power-healing",
+      "url": "/traits/power-healing.json",
+      "description": "Whenever {Power} is applied to this monster: Heals each ally for {1}."
+    },
+    {
+      "name": "Power Nexus",
+      "slug": "power-nexus",
+      "url": "/traits/power-nexus.json",
+      "description": "For every {0} [Aether] purged, [Aether] stolen, or Weakness applied by the party: Applies {Power} to self."
+    },
+    {
+      "name": "Prime Absorption",
+      "slug": "prime-absorption",
+      "url": "/traits/prime-absorption.json",
+      "description": "For every {0} damage absorbed by {Shields} on allies: Applies {Power} to the ally with the lowest amount of {Power}."
+    },
+    {
+      "name": "Primevel Blight",
+      "slug": "primevel-blight",
+      "url": "/traits/primevel-blight.json",
+      "description": "{On Crit}: Applies {Poison}. \nThis monster gains +{0%} {Crit Chance} for every {Poison} stack on enemies."
+    },
+    {
+      "name": "Proliferate",
+      "slug": "proliferate",
+      "url": "/traits/proliferate.json",
+      "description": "Whenever this monster applies a debuff: Deals a {3} {Earth}/{Water} damage [Hit] to the enemy and applies {1;1} {Poison} to them. Triggers up to once per enemy per round."
+    },
+    {
+      "name": "Protective Servitude",
+      "slug": "protective-servitude",
+      "url": "/traits/protective-servitude.json",
+      "description": "{On Action} from an allied {minion}: Consumes {1} {Essence} on that {minion} to heal its attached monster for {1;1} and {Shield} them for {2;1}."
+    },
+    {
+      "name": "Protector",
+      "slug": "protector",
+      "url": "/traits/protector.json",
+      "description": "As long as this monster has {Redirect}, allies gain +{0;0} {Defense} and +{1;0} {Shielding}."
+    },
+    {
+      "name": "Purge Punishment",
+      "slug": "purge-punishment",
+      "url": "/traits/purge-punishment.json",
+      "description": "{Retaliate}, if this monster has {C0%} or more health: {Purges} {1} enemy [Aether]."
+    },
+    {
+      "name": "Putrid Odor",
+      "slug": "putrid-odor",
+      "url": "/traits/putrid-odor.json",
+      "description": "{On Action}: Applies {0;1} {Poison} to self. \nWhenever {Poison} triggers on this monster: Enemies also take damage from it. Doesn't trigger Retaliate."
+    },
+    {
+      "name": "Putrid Odor Shifted",
+      "slug": "putrid-odor-shifted",
+      "url": "/traits/putrid-odor-shifted.json",
+      "description": "{On Action}: Applies {0;1} {Burn} to self. \nWhenever {Burn} triggers on this monster: Enemies also take damage from it. Doesn't trigger Retaliate."
+    },
+    {
+      "name": "Quicken",
+      "slug": "quicken",
+      "url": "/traits/quicken.json",
+      "description": "For every {0} healing this monster receives or applies to allies: Applies {Sidekick} to self."
+    },
+    {
+      "name": "Quickened Summoning",
+      "slug": "quickened-summoning",
+      "url": "/traits/quickened-summoning.json",
+      "description": "If this monster has not used a {Free Action} in its turn yet, it can use any {Summoning Action} as a {Free Action}."
+    },
+    {
+      "name": "Rapid Fire",
+      "slug": "rapid-fire",
+      "url": "/traits/rapid-fire.json",
+      "description": "Whenever an enemy gets {attacked} for the second time in the same turn: Triggers {Burn} on them."
+    },
+    {
+      "name": "Recovery",
+      "slug": "recovery",
+      "url": "/traits/recovery.json",
+      "description": "At the start of your turn: This monster heals itself equal to [1]/{0} of the damage it took last round."
+    },
+    {
+      "name": "Redemption",
+      "slug": "redemption",
+      "url": "/traits/redemption.json",
+      "description": "{On Dedicated Support Action}: Cleanses {0;1} debuffs from each ally; then applies {1;1} {Force} to each ally that had at least [1] debuff cleansed this way."
+    },
+    {
+      "name": "Regenerated Prime",
+      "slug": "regenerated-prime",
+      "url": "/traits/regenerated-prime.json",
+      "description": "For every [3] consumed {Regeneration} stacks: Applies {Power} to the ally with the least amount of {Power}."
+    },
+    {
+      "name": "Regenerating Water",
+      "slug": "regenerating-water",
+      "url": "/traits/regenerating-water.json",
+      "description": "{On Water Action from any ally}: Applies {Regeneration} to the ally with the lowest amount of {Regeneration}."
+    },
+    {
+      "name": "Regeneration Shield",
+      "slug": "regeneration-shield",
+      "url": "/traits/regeneration-shield.json",
+      "description": "Whenever {Regeneration} triggers on an ally: {Shields} them for {1}."
+    },
+    {
+      "name": "Reinforce",
+      "slug": "reinforce",
+      "url": "/traits/reinforce.json",
+      "description": "{On Dedicated Support Action}: Heals target ally for {1}, {Shields} them for {1;1}, and applies {2;1} {Force} to them."
+    },
+    {
+      "name": "Rejuvenation",
+      "slug": "rejuvenation",
+      "url": "/traits/rejuvenation.json",
+      "description": "Whenever {Regeneration} is consumed by an ally: Cleanses {0} debuff stacks from them and applies them to random enemies."
+    },
+    {
+      "name": "Return To Aether",
+      "slug": "return-to-aether",
+      "url": "/traits/return-to-aether.json",
+      "description": "{Retaliate}: Generates {Random Aether}."
+    },
+    {
+      "name": "Rime Wind",
+      "slug": "rime-wind",
+      "url": "/traits/rime-wind.json",
+      "description": "Whenever damage is dealt to this monster’s {Shield}: Deals a combined {Water}/{Wind} hit to the attacker with that much damage."
+    },
+    {
+      "name": "Rime Wind Shifted",
+      "slug": "rime-wind-shifted",
+      "url": "/traits/rime-wind-shifted.json",
+      "description": "Whenever damage is dealt to this monster’s {Shield}: Deals a combined {Earth}/{Wind} hit to the attacker with that much damage."
+    },
+    {
+      "name": "Rising Fire",
+      "slug": "rising-fire",
+      "url": "/traits/rising-fire.json",
+      "description": "Whenever {Burn} triggers on an enemy: Applies {Burn} to the enemy with the lowest amount of {Burn}."
+    },
+    {
+      "name": "Safeguard",
+      "slug": "safeguard",
+      "url": "/traits/safeguard.json",
+      "description": "At the end of your turn, if this monster has less than {0} {Shield}: {Shields} self equal to the difference."
+    },
+    {
+      "name": "Schadenfreude",
+      "slug": "schadenfreude",
+      "url": "/traits/schadenfreude.json",
+      "description": "The first ally and the first enemy that use an [Action] each turn get {0} {Terror} or {0} {Burn} applied to them. \nThis monster gains +{2} Damage and +{3%} {Evasion} for every {1} debuff stacks among all monsters in combat."
+    },
+    {
+      "name": "Schadenfreude Shifted",
+      "slug": "schadenfreude-shifted",
+      "url": "/traits/schadenfreude-shifted.json",
+      "description": "The first ally and the first enemy that use an [Action] each turn get {0} {Poison} or {0} {Burn} applied to them. \nThis monster gains +{2} Damage and +{3%} {Evasion} for every {1} debuff stacks among all monsters in combat."
+    },
+    {
+      "name": "Scorched Earth",
+      "slug": "scorched-earth",
+      "url": "/traits/scorched-earth.json",
+      "description": "Whenever one or more {Burn} stacks are applied to an enemy: Breaks {1} {Poise} on them. Triggers up to 5 times per turn."
+    },
+    {
+      "name": "Scorched Earth Shifted",
+      "slug": "scorched-earth-shifted",
+      "url": "/traits/scorched-earth-shifted.json",
+      "description": "Whenever one or more {Terror} stacks are applied to an enemy: Breaks {1} {Poise} on them. Triggers up to 5 times per turn."
+    },
+    {
+      "name": "Sensitivity",
+      "slug": "sensitivity",
+      "url": "/traits/sensitivity.json",
+      "description": "{Weakness} only reduces damage by [2], but each [Hit] against enemies with {Weakness} deals {1} more damage."
+    },
+    {
+      "name": "Serpentine Maneuvers",
+      "slug": "serpentine-maneuvers",
+      "url": "/traits/serpentine-maneuvers.json",
+      "description": "For every {0} [Hits] evaded by your allies: Applies {Power} to the ally with the lowest amount of {Power}."
+    },
+    {
+      "name": "Shadow Meld",
+      "slug": "shadow-meld",
+      "url": "/traits/shadow-meld.json",
+      "description": "Whenever an ally [attacks] an enemy with {0} or more {Terror}: Applies {Dodge} to that ally."
+    },
+    {
+      "name": "Shared Torment",
+      "slug": "shared-torment",
+      "url": "/traits/shared-torment.json",
+      "description": "Whenever a debuff stack is applied to this monster: Applies the same debuff to another random ally or enemy."
+    },
+    {
+      "name": "Shield Hit",
+      "slug": "shield-hit",
+      "url": "/traits/shield-hit.json",
+      "description": "{On Attack}: Deals a [Hit] with damage equal to half this monster's {Shield}, rounded up."
+    },
+    {
+      "name": "Shielded Torment",
+      "slug": "shielded-torment",
+      "url": "/traits/shielded-torment.json",
+      "description": "At the end of your turn: {Shields} self for {1} for every debuff stack on it."
+    },
+    {
+      "name": "Shielding Winds",
+      "slug": "shielding-winds",
+      "url": "/traits/shielding-winds.json",
+      "description": "{On Wind Action from any ally}: {Shields} that ally for {1}."
+    },
+    {
+      "name": "Shining Spark",
+      "slug": "shining-spark",
+      "url": "/traits/shining-spark.json",
+      "description": "The first Hit of each {Attack} of this monster deals +[1] damage for every {0} buff stacks on it and {Shields} self equal to that amount."
+    },
+    {
+      "name": "Shining Spark Shifted",
+      "slug": "shining-spark-shifted",
+      "url": "/traits/shining-spark-shifted.json",
+      "description": "Gains {Aging}. The first Hit of each {Attack} of this monster deals +[1] damage for every {0} buff stacks on it and {Shields} self equal to that amount."
+    },
+    {
+      "name": "Shock",
+      "slug": "shock",
+      "url": "/traits/shock.json",
+      "description": "{On Interrupt}: Deals a {3} {Fire}/{Wind} damage [Hit] to that enemy."
+    },
+    {
+      "name": "Sidecrits",
+      "slug": "sidecrits",
+      "url": "/traits/sidecrits.json",
+      "description": "This monster’s {Sidekick} {Attack} is always {critical} and applies {1;1} {Bleed}."
+    },
+    {
+      "name": "Sidekick Generator",
+      "slug": "sidekick-generator",
+      "url": "/traits/sidekick-generator.json",
+      "description": "Whenever {Sidekick} is applied to this monster: Generates {1} {random Aether}."
+    },
+    {
+      "name": "Siphoned Strength",
+      "slug": "siphoned-strength",
+      "url": "/traits/siphoned-strength.json",
+      "description": "For every {0} {Weakness} stacks consumed by enemies: Applies {Force} to self."
+    },
+    {
+      "name": "Slasher",
+      "slug": "slasher",
+      "url": "/traits/slasher.json",
+      "description": "{Attacks} of your allies increase the amount of {Terror} on the [attacked] enemies by {0%}, rounded up, instead of consuming stacks. At the end of your turn: Consumes {1%} of all {Terror} stacks on enemies, rounded up."
+    },
+    {
+      "name": "Sleight Of Hand",
+      "slug": "sleight-of-hand",
+      "url": "/traits/sleight-of-hand.json",
+      "description": "+{0} {Crit Damage}. Every {third} [Hit] of an {Action} is a {Critical Hit}. For multi-target {Actions}, it is every {second} [Hit] against each monster instead."
+    },
+    {
+      "name": "Smite",
+      "slug": "smite",
+      "url": "/traits/smite.json",
+      "description": "For every {0} damage the first [Hit] of an [Attack] deals, it gains +{1} {Poise Damage}."
+    },
+    {
+      "name": "Splatter",
+      "slug": "splatter",
+      "url": "/traits/splatter.json",
+      "description": "Allies gain +{0%} {Crit Chance} against enemies with {Bleed}. Whenever an enemy dies: Spreads half of their {Bleed} stacks to the remaining enemies."
+    },
+    {
+      "name": "Split Aether",
+      "slug": "split-aether",
+      "url": "/traits/split-aether.json",
+      "description": "{On Attack}: Consumes up to one {Wild} [Aether] to deal a {0;3} {Wild Damage} [Hit] and {purge} {1;1} enemy [Aether]."
+    },
+    {
+      "name": "Summon Mastery",
+      "slug": "summon-mastery",
+      "url": "/traits/summon-mastery.json",
+      "description": "{Minion Damage} +{1;0}. \n{Minion Limit} +{0}."
+    },
+    {
+      "name": "Support Attacks",
+      "slug": "support-attacks",
+      "url": "/traits/support-attacks.json",
+      "description": "{On Support Action}: Deals a {3} damage [Hit] to {target enemy} and triggers {On Attack} effects."
+    },
+    {
+      "name": "Sword Song",
+      "slug": "sword-song",
+      "url": "/traits/sword-song.json",
+      "description": "{On Attack}, if {C0} or more Aether was consumed by it: Applies {Echo} to each ally and the [Attack] additionally counts as a {Support Action}."
+    },
+    {
+      "name": "Synchronous Aging",
+      "slug": "synchronous-aging",
+      "url": "/traits/synchronous-aging.json",
+      "description": "Whenever you reach [5] [Aether] of the same element: Applies {Age} and {Shields} all allies with {Age} for {1;1}. Triggers up to once per element per combat."
+    },
+    {
+      "name": "Synchronous Force",
+      "slug": "synchronous-force",
+      "url": "/traits/synchronous-force.json",
+      "description": "When you reach {5} [Aether] of the same element: Generates {1} additional [Aether] of the same element and applies {1;1} {Force} to each ally. Triggers up to once per element per combat."
+    },
+    {
+      "name": "Synchronous Healing",
+      "slug": "synchronous-healing",
+      "url": "/traits/synchronous-healing.json",
+      "description": "Whenever you reach {5} [Aether] of the same element: Heals all allies for {2} x {1}. Triggers up to once per element per combat."
+    },
+    {
+      "name": "Synchronous Majesty",
+      "slug": "synchronous-majesty",
+      "url": "/traits/synchronous-majesty.json",
+      "description": "When you reach {0} [Aether] of the same element: {Purges} [1] enemy [Aether] of the same element and applies {Power} to self. Triggers up to once per element per combat."
+    },
+    {
+      "name": "Synchronous Surge",
+      "slug": "synchronous-surge",
+      "url": "/traits/synchronous-surge.json",
+      "description": "Whenever you reach {5} [Aether] of the same element: Applies {1} {Weakness} and deals {1;3} damage of that element to each enemy. Triggers up to once per element per combat."
+    },
+    {
+      "name": "Tactical Shields",
+      "slug": "tactical-shields",
+      "url": "/traits/tactical-shields.json",
+      "description": "Allies with [7] or more {Shield} gain +{1} {Damage} and +{1;0%} {Crit Chance}."
+    },
+    {
+      "name": "Tailwind",
+      "slug": "tailwind",
+      "url": "/traits/tailwind.json",
+      "description": "Whenever an ally evades a [Hit]: Generates {Wind} [Aether]; if you have {3} or more {Wind} [Aether], {Wild} [Aether] is generated instead.  Triggers up to once per ally per turn."
+    },
+    {
+      "name": "Tainted Power",
+      "slug": "tainted-power",
+      "url": "/traits/tainted-power.json",
+      "description": "Whenever {Power} is applied to an ally: Applies {Power} and {1;1} {Affliction} to them.  Triggers up to once per ally per turn."
+    },
+    {
+      "name": "Taunt",
+      "slug": "taunt",
+      "url": "/traits/taunt.json",
+      "description": "At the start of combat: Applies {0;1} {Redirect} and {Shields} self for {1;2} x {1;1}."
+    },
+    {
+      "name": "Tides Of The Void",
+      "slug": "tides-of-the-void",
+      "url": "/traits/tides-of-the-void.json",
+      "description": "Whenever an ally or enemy uses an {Action} of a certain element: Generates {Wild} [Aether]. The element is randomly chosen at the start of every round."
+    },
+    {
+      "name": "Torment Doubling",
+      "slug": "torment-doubling",
+      "url": "/traits/torment-doubling.json",
+      "description": "{On Action}, if the {Action} applied debuffs to enemies: Applies those debuffs another time to the enemies and to self. Triggers up to once per turn."
+    },
+    {
+      "name": "Tormentor",
+      "slug": "tormentor",
+      "url": "/traits/tormentor.json",
+      "description": "{On Interrupt}: Applies {0;1} {Terror} to that enemy and heals self for {1;1}."
+    },
+    {
+      "name": "Toxic Assault",
+      "slug": "toxic-assault",
+      "url": "/traits/toxic-assault.json",
+      "description": "On every {0} [Crits]: Applies {1} {Poison}, then triggers {Poison}."
+    },
+    {
+      "name": "Toxic Cycle",
+      "slug": "toxic-cycle",
+      "url": "/traits/toxic-cycle.json",
+      "description": "Whenever allies apply {0} or more {Poison} in the same turn: Applies {Regeneration} to each ally. Triggers up to once per round."
+    },
+    {
+      "name": "Toxic Earth",
+      "slug": "toxic-earth",
+      "url": "/traits/toxic-earth.json",
+      "description": "{On Earth Action from any ally}: Applies {Poison} to each enemy."
+    },
+    {
+      "name": "Toxic Shielding",
+      "slug": "toxic-shielding",
+      "url": "/traits/toxic-shielding.json",
+      "description": "Whenever this monster receives or applies {Shield}: Applies {Poison} to the enemy with the lowest amount of {Poison}."
+    },
+    {
+      "name": "Toxic Summoning",
+      "slug": "toxic-summoning",
+      "url": "/traits/toxic-summoning.json",
+      "description": "When an allied {minion} is summoned: Applies {1} {Poison} to all enemies. When an allied {minion} dies: Triggers {Poison} on all enemies."
+    },
+    {
+      "name": "Toxic Tides",
+      "slug": "toxic-tides",
+      "url": "/traits/toxic-tides.json",
+      "description": "Whenever this monster receives or applies a heal: Applies {Poison} to the enemy with the lowest amount of {Poison}."
+    },
+    {
+      "name": "True Grit",
+      "slug": "true-grit",
+      "url": "/traits/true-grit.json",
+      "description": "Whenever {Redirect} is applied to this monster: {Shields} self for {1}."
+    },
+    {
+      "name": "Two Headed",
+      "slug": "two-headed",
+      "url": "/traits/two-headed.json",
+      "description": "{On Attack}, if it was this monster’s first {Attack} of the turn: Heals the ally with the lowest health by {1}. If it was this monster’s second {Attack} of the turn: Applies {Power} to self."
+    },
+    {
+      "name": "Two Headed Shifted",
+      "slug": "two-headed-shifted",
+      "url": "/traits/two-headed-shifted.json",
+      "description": "{On Attack}, if it was this monster’s first {Attack} of the turn: Applies {1} {Weakness} to target enemy. If it was this monster’s second {Attack} of the turn: Applies {Power} to self."
+    },
+    {
+      "name": "Tyrant",
+      "slug": "tyrant",
+      "url": "/traits/tyrant.json",
+      "description": "At the start of your turn: {Shields} this monster for {1} for every enemy with {3} or more {Terror}. At the end of your turn: Applies [1] {Terror} to each enemy for every {1;0} {Shield} on this monster."
+    },
+    {
+      "name": "Unknown",
+      "slug": "unknown",
+      "url": "/traits/unknown.json",
+      "description": "Unknown effect"
+    },
+    {
+      "name": "Vampirism",
+      "slug": "vampirism",
+      "url": "/traits/vampirism.json",
+      "description": "{Terror} on enemies deals {0;0} more damage and heals the attacker for {1;0%} of the damage of the hit, rounded up."
+    },
+    {
+      "name": "Vengeance",
+      "slug": "vengeance",
+      "url": "/traits/vengeance.json",
+      "description": "When an allied {minion} or monster dies: Applies {Power} to this monster."
+    },
+    {
+      "name": "Vigorous Edge",
+      "slug": "vigorous-edge",
+      "url": "/traits/vigorous-edge.json",
+      "description": "Your allies gain +{0%} {Crit Chance} for every {Regeneration} stack on them. Each {Attack} consumes [1] {Regeneration}."
+    },
+    {
+      "name": "Viral Healing",
+      "slug": "viral-healing",
+      "url": "/traits/viral-healing.json",
+      "description": "Whenever allies heal for {0} or more in the same turn: Triggers {Poison} on all enemies. Triggers up to once per round."
+    },
+    {
+      "name": "Void Burn",
+      "slug": "void-burn",
+      "url": "/traits/void-burn.json",
+      "description": "At the start of your turn: Generates {Wild}/{Wild} [Aether]. At the end of your turn: Consumes {Wild}/{Wild} [Aether] and deals a {1} damage [Hit] to this Monster for each."
+    },
+    {
+      "name": "Void Infusion",
+      "slug": "void-infusion",
+      "url": "/traits/void-infusion.json",
+      "description": "Whenever {Wild Aether} is spent on an ally's {Action}, its second [Hit] does {Wild Damage}. If it's a {Support Action}, it applies {0} {Terror} to each enemy instead."
+    },
+    {
+      "name": "Warlock Party",
+      "slug": "warlock-party",
+      "url": "/traits/warlock-party.json",
+      "description": "{On Support Action from any ally}: Applies {1} {Weakness} to the enemy with the lowest amount of {Weakness}."
+    },
+    {
+      "name": "Wholesome",
+      "slug": "wholesome",
+      "url": "/traits/wholesome.json",
+      "description": "At the start of combat: Applies {0} {Regeneration} to self. \nWhenever {Regeneration} triggers on this monster: Applies {Regeneration} to another ally with least health, then triggers {Regeneration} on them."
+    },
+    {
+      "name": "Wild Fear",
+      "slug": "wild-fear",
+      "url": "/traits/wild-fear.json",
+      "description": "{Wild Damage} [Hits] of this monster gain +{0} {Poise Damage}."
+    }
+  ]
+}

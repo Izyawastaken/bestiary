@@ -1,0 +1,18 @@
+{
+  "name": "Forceful Generation",
+  "slug": "forceful-generation",
+  "url": "/traits/forceful-generation.json",
+  "id": 1383,
+  "kind": "trait",
+  "name_key": "Forceful Generation",
+  "description": "When an ally reaches {C0} {Force} stacks: It generates {1} {Random Aether}.  Triggers up to once per ally per combat.",
+  "description_key": "When an ally reaches {C0} {Force} stacks: It generates {1} {Random Aether}. ",
+  "sidenote_key": "Triggers up to once per ally per combat.",
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 73739
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Nightmare",
+  "slug": "nightmare",
+  "url": "/traits/nightmare.json",
+  "id": 1178,
+  "kind": "trait",
+  "name_key": "Nightmare",
+  "description": "At the start of your turn: Deals a {Wild Damage} [Hit] with {3} damage to all enemies with {C0} or more {Terror}. Doesn't trigger Retaliate.",
+  "description_key": "At the start of your turn: Deals a {Wild Damage} [Hit] with {3} damage to all enemies with {C0} or more {Terror}.",
+  "sidenote_key": "Doesn't trigger Retaliate.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 50988
+  }
+}

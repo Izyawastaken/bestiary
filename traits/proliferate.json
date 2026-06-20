@@ -1,0 +1,18 @@
+{
+  "name": "Proliferate",
+  "slug": "proliferate",
+  "url": "/traits/proliferate.json",
+  "id": 549,
+  "kind": "trait",
+  "name_key": "Proliferate",
+  "description": "Whenever this monster applies a debuff: Deals a {3} {Earth}/{Water} damage [Hit] to the enemy and applies {1;1} {Poison} to them. Triggers up to once per enemy per round.",
+  "description_key": "Whenever this monster applies a debuff: Deals a {3} {Earth}/{Water} damage [Hit] to the enemy and applies {1;1} {Poison} to them.",
+  "sidenote_key": "Triggers up to once per enemy per round.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 82392
+  }
+}

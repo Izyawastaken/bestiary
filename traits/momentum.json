@@ -1,0 +1,18 @@
+{
+  "name": "Momentum",
+  "slug": "momentum",
+  "url": "/traits/momentum.json",
+  "id": 500,
+  "kind": "trait",
+  "name_key": "Momentum",
+  "description": "On every {0} {Attacks}: Applies {Power} to self.",
+  "description_key": "On every {0} {Attacks}: Applies {Power} to self.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 120862
+  }
+}

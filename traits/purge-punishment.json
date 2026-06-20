@@ -1,0 +1,18 @@
+{
+  "name": "Purge Punishment",
+  "slug": "purge-punishment",
+  "url": "/traits/purge-punishment.json",
+  "id": 1359,
+  "kind": "trait",
+  "name_key": "Purge Punishment",
+  "description": "{Retaliate}, if this monster has {C0%} or more health: {Purges} {1} enemy [Aether].",
+  "description_key": "{Retaliate}, if this monster has {C0%} or more health: {Purges} {1} enemy [Aether].",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 69837
+  }
+}

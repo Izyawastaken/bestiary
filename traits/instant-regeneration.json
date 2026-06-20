@@ -1,0 +1,18 @@
+{
+  "name": "Instant Regeneration",
+  "slug": "instant-regeneration",
+  "url": "/traits/instant-regeneration.json",
+  "id": 812,
+  "kind": "trait",
+  "name_key": "Instant Regeneration",
+  "description": "{On Dedicated Support Action}: Triggers {Regeneration} on each ally; then applies {1;1} {Force} to each ally that had {Regeneration} trigger this way.",
+  "description_key": "{On Dedicated Support Action}: Triggers {Regeneration} on each ally; then applies {1;1} {Force} to each ally that had {Regeneration} trigger this way.",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 32008
+  }
+}

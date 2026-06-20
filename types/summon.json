@@ -1,0 +1,13 @@
+{
+  "name": "Summon",
+  "slug": "summon",
+  "description": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects.",
+  "description_key": "This Type focuses on summoning minions, which can attack enemies and trigger a variety of different effects.",
+  "required_to_learn_actions": true,
+  "is_displayed_in_tooltip": false,
+  "influences_ally_traits": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 55413
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Split Aether",
+  "slug": "split-aether",
+  "url": "/traits/split-aether.json",
+  "id": 1101,
+  "kind": "trait",
+  "name_key": "Split Aether",
+  "description": "{On Attack}: Consumes up to one {Wild} [Aether] to deal a {0;3} {Wild Damage} [Hit] and {purge} {1;1} enemy [Aether].",
+  "description_key": "{On Attack}: Consumes up to one {Wild} [Aether] to deal a {0;3} {Wild Damage} [Hit] and {purge} {1;1} enemy [Aether].",
+  "sidenote_key": null,
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 71552
+  }
+}

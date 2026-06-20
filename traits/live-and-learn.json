@@ -1,0 +1,18 @@
+{
+  "name": "Live And Learn",
+  "slug": "live-and-learn",
+  "url": "/traits/live-and-learn.json",
+  "id": 1515,
+  "kind": "trait",
+  "name_key": "Live and Learn",
+  "description": "{Retaliate}: Applies {1} {Dodge} and {1;1} {Regeneration} to self.  Triggers up to once per turn.",
+  "description_key": "{Retaliate}: Applies {1} {Dodge} and {1;1} {Regeneration} to self. ",
+  "sidenote_key": "Triggers up to once per turn.",
+  "aura": false,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 119013
+  }
+}

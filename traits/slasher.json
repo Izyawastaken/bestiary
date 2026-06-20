@@ -1,0 +1,18 @@
+{
+  "name": "Slasher",
+  "slug": "slasher",
+  "url": "/traits/slasher.json",
+  "id": 1205,
+  "kind": "trait",
+  "name_key": "Slasher",
+  "description": "{Attacks} of your allies increase the amount of {Terror} on the [attacked] enemies by {0%}, rounded up, instead of consuming stacks. At the end of your turn: Consumes {1%} of all {Terror} stacks on enemies, rounded up.",
+  "description_key": "{Attacks} of your allies increase the amount of {Terror} on the [attacked] enemies by {0%}, rounded up, instead of consuming stacks. At the end of your turn: {1%} of all {Terror} stacks on enemies are consumed, rounded up.",
+  "sidenote_key": null,
+  "aura": true,
+  "is_shifted_trait": false,
+  "hide_in_inspections": false,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 75609
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Torment Reflection",
+  "slug": "torment-reflection",
+  "url": "/perks/torment-reflection.json",
+  "id": 1264,
+  "kind": "perk",
+  "name_key": "Torment Reflection",
+  "short_name": null,
+  "short_name_key": null,
+  "description": "Whenever a debuff is applied to any other monster in combat: {10%} chance to apply the same debuff to self.",
+  "description_key": "Whenever a debuff is applied to any other monster in combat: {10%} chance to apply the same debuff to self.",
+  "perk_tag": 0,
+  "perk_type": 2,
+  "source": {
+    "asset": "sharedassets1.assets",
+    "game_object_path_id": 23965
+  }
+}
