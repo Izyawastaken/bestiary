@@ -9,6 +9,7 @@
   "description_key": "Use consumable items",
   "description_status": "direct",
   "effect_components": [],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

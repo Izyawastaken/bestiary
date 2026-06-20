@@ -182,8 +182,8 @@
               "name": "Cleansing Strike",
               "slug": "cleansing-strike",
               "url": "/actions/cleansing-strike.json",
-              "description": null,
-              "description_status": "runtime_generated_from_action_modifiers",
+              "description": "3 x 3 Water damage against target enemy.",
+              "description_status": "generated_from_action_modifiers",
               "effect_components": [
                 "ActionDamage",
                 "ActionRemoveBuff"
@@ -291,8 +291,8 @@
             "name": "Long Slash",
             "slug": "long-slash",
             "url": "/actions/long-slash.json",
-            "description": null,
-            "description_status": "runtime_generated_from_action_modifiers",
+            "description": "1 x 10 Wind damage against all enemies.\n+20% {Crit Chance}.",
+            "description_status": "generated_from_action_modifiers",
             "effect_components": [
               "ActionDamage",
               "ActionApplyBuff"
@@ -368,8 +368,8 @@
               "name": "Long Slash",
               "slug": "long-slash",
               "url": "/actions/long-slash.json",
-              "description": null,
-              "description_status": "runtime_generated_from_action_modifiers",
+              "description": "1 x 10 Wind damage against all enemies.\n+20% {Crit Chance}.",
+              "description_status": "generated_from_action_modifiers",
               "effect_components": [
                 "ActionDamage",
                 "ActionApplyBuff"
@@ -466,8 +466,8 @@
             "name": "Grapple",
             "slug": "grapple",
             "url": "/actions/grapple.json",
-            "description": null,
-            "description_status": "runtime_generated_from_action_modifiers",
+            "description": "2 x 3 Earth damage against target enemy.",
+            "description_status": "generated_from_action_modifiers",
             "effect_components": [
               "ActionDamage",
               "ActionPurgeAether"
@@ -477,8 +477,8 @@
             "name": "Ignite",
             "slug": "ignite",
             "url": "/actions/ignite.json",
-            "description": null,
-            "description_status": "runtime_generated_from_action_modifiers",
+            "description": "3 x 3 Fire damage against target enemy.",
+            "description_status": "generated_from_action_modifiers",
             "effect_components": [
               "ActionDamage",
               "ActionApplyBuff"
@@ -549,8 +549,8 @@
               "name": "Char",
               "slug": "char",
               "url": "/actions/char.json",
-              "description": null,
-              "description_status": "runtime_generated_from_action_modifiers",
+              "description": "2 x 3 Fire damage against target enemy.",
+              "description_status": "generated_from_action_modifiers",
               "effect_components": [
                 "ActionDamage",
                 "ActionApplyBuff"
@@ -560,8 +560,8 @@
               "name": "Explosion",
               "slug": "explosion",
               "url": "/actions/explosion.json",
-              "description": null,
-              "description_status": "runtime_generated_from_action_modifiers",
+              "description": "3 x 3 Fire/Water damage against target enemy.",
+              "description_status": "generated_from_action_modifiers",
               "effect_components": [
                 "ActionDamage"
               ]
@@ -635,8 +635,8 @@
             "name": "Heat",
             "slug": "heat",
             "url": "/actions/heat.json",
-            "description": null,
-            "description_status": "runtime_generated_from_action_modifiers",
+            "description": "1 x 2 Fire damage against self.",
+            "description_status": "generated_from_action_modifiers",
             "effect_components": [
               "ActionDamage"
             ]
@@ -645,8 +645,8 @@
             "name": "Flurry",
             "slug": "flurry",
             "url": "/actions/flurry.json",
-            "description": null,
-            "description_status": "runtime_generated_from_action_modifiers",
+            "description": "3 x 3 Wind damage against target enemy.",
+            "description_status": "generated_from_action_modifiers",
             "effect_components": [
               "ActionDamage",
               "ActionApplyBuff"
@@ -720,8 +720,8 @@
               "name": "Ignite",
               "slug": "ignite",
               "url": "/actions/ignite.json",
-              "description": null,
-              "description_status": "runtime_generated_from_action_modifiers",
+              "description": "3 x 3 Fire damage against target enemy.",
+              "description_status": "generated_from_action_modifiers",
               "effect_components": [
                 "ActionDamage",
                 "ActionApplyBuff"

@@ -4,12 +4,14 @@
     {
       "name": "Aerial Strike",
       "slug": "aerial-strike",
-      "url": "/actions/aerial-strike.json"
+      "url": "/actions/aerial-strike.json",
+      "description": "3 x 3 Wind damage against target enemy."
     },
     {
       "name": "Aether Breath Attack",
       "slug": "aether-breath-attack",
-      "url": "/actions/aether-breath-attack.json"
+      "url": "/actions/aether-breath-attack.json",
+      "description": "3 x 2 Earth/Water/Fire/Wind damage against all enemies."
     },
     {
       "name": "Aether Reaper",
@@ -19,7 +21,8 @@
     {
       "name": "Air Dart",
       "slug": "air-dart",
-      "url": "/actions/air-dart.json"
+      "url": "/actions/air-dart.json",
+      "description": "2 x 2 Wind damage against target enemy."
     },
     {
       "name": "Air Shield",
@@ -29,22 +32,26 @@
     {
       "name": "Alchemical Blast",
       "slug": "alchemical-blast",
-      "url": "/actions/alchemical-blast.json"
+      "url": "/actions/alchemical-blast.json",
+      "description": "4 x 3 Fire/Water damage against target enemy."
     },
     {
       "name": "Alchemical Charge",
       "slug": "alchemical-charge",
-      "url": "/actions/alchemical-charge.json"
+      "url": "/actions/alchemical-charge.json",
+      "description": "3 x 4 Fire/Water damage against target enemy."
     },
     {
       "name": "Ancient Blast",
       "slug": "ancient-blast",
-      "url": "/actions/ancient-blast.json"
+      "url": "/actions/ancient-blast.json",
+      "description": "4 x 4 Fire/Water damage against target enemy."
     },
     {
       "name": "Aqua Pounce",
       "slug": "aqua-pounce",
-      "url": "/actions/aqua-pounce.json"
+      "url": "/actions/aqua-pounce.json",
+      "description": "3 x 2 Water damage against target enemy."
     },
     {
       "name": "Aquatic Armor",
@@ -69,22 +76,26 @@
     {
       "name": "Ball Lightning",
       "slug": "ball-lightning",
-      "url": "/actions/ball-lightning.json"
+      "url": "/actions/ball-lightning.json",
+      "description": "2 x 4 Fire/Wind damage against target enemy."
     },
     {
       "name": "Blood Drain",
       "slug": "blood-drain",
-      "url": "/actions/blood-drain.json"
+      "url": "/actions/blood-drain.json",
+      "description": "4 x 4 Water damage against target enemy."
     },
     {
       "name": "Blood Reaper",
       "slug": "blood-reaper",
-      "url": "/actions/blood-reaper.json"
+      "url": "/actions/blood-reaper.json",
+      "description": "3 x 6 Wild damage against target enemy."
     },
     {
       "name": "Blossoming Strike",
       "slug": "blossoming-strike",
-      "url": "/actions/blossoming-strike.json"
+      "url": "/actions/blossoming-strike.json",
+      "description": "3 x 4 Water/Earth damage against target enemy."
     },
     {
       "name": "Boil",
@@ -94,7 +105,8 @@
     {
       "name": "Boiling Soup",
       "slug": "boiling-soup",
-      "url": "/actions/boiling-soup.json"
+      "url": "/actions/boiling-soup.json",
+      "description": "2 x 4 Fire/Water damage against target enemy."
     },
     {
       "name": "Bolster",
@@ -119,7 +131,8 @@
     {
       "name": "Brace Attack",
       "slug": "brace-attack",
-      "url": "/actions/brace-attack.json"
+      "url": "/actions/brace-attack.json",
+      "description": "1 x 4 Wind damage against target enemy."
     },
     {
       "name": "Breeze",
@@ -129,7 +142,8 @@
     {
       "name": "Bubble Trick",
       "slug": "bubble-trick",
-      "url": "/actions/bubble-trick.json"
+      "url": "/actions/bubble-trick.json",
+      "description": "2 x 2 Water damage against target enemy."
     },
     {
       "name": "Burn Conversion",
@@ -139,22 +153,26 @@
     {
       "name": "Burn Wave",
       "slug": "burn-wave",
-      "url": "/actions/burn-wave.json"
+      "url": "/actions/burn-wave.json",
+      "description": "3 x 4 Fire damage against all enemies."
     },
     {
       "name": "Chain Lightning",
       "slug": "chain-lightning",
-      "url": "/actions/chain-lightning.json"
+      "url": "/actions/chain-lightning.json",
+      "description": "3 x 4 Fire/Wind damage against target enemy."
     },
     {
       "name": "Char",
       "slug": "char",
-      "url": "/actions/char.json"
+      "url": "/actions/char.json",
+      "description": "2 x 3 Fire damage against target enemy."
     },
     {
       "name": "Charge Beam",
       "slug": "charge-beam",
-      "url": "/actions/charge-beam.json"
+      "url": "/actions/charge-beam.json",
+      "description": "2 x 8 Fire/Wind damage against target enemy."
     },
     {
       "name": "Charge Up",
@@ -194,7 +212,8 @@
     {
       "name": "Cleansing Flame",
       "slug": "cleansing-flame",
-      "url": "/actions/cleansing-flame.json"
+      "url": "/actions/cleansing-flame.json",
+      "description": "3 x 3 Fire damage against target enemy."
     },
     {
       "name": "Cleansing Rain",
@@ -204,7 +223,8 @@
     {
       "name": "Cleansing Strike",
       "slug": "cleansing-strike",
-      "url": "/actions/cleansing-strike.json"
+      "url": "/actions/cleansing-strike.json",
+      "description": "3 x 3 Water damage against target enemy."
     },
     {
       "name": "Clone Summoning Action",
@@ -214,12 +234,14 @@
     {
       "name": "Comet Rush",
       "slug": "comet-rush",
-      "url": "/actions/comet-rush.json"
+      "url": "/actions/comet-rush.json",
+      "description": "3 x 7 Fire/Earth damage against target enemy."
     },
     {
       "name": "Crystal Charge",
       "slug": "crystal-charge",
-      "url": "/actions/crystal-charge.json"
+      "url": "/actions/crystal-charge.json",
+      "description": "3 x 3 Wind/Earth damage against target enemy."
     },
     {
       "name": "Crystal Mark",
@@ -229,12 +251,14 @@
     {
       "name": "Crystal Mark Attack",
       "slug": "crystal-mark-attack",
-      "url": "/actions/crystal-mark-attack.json"
+      "url": "/actions/crystal-mark-attack.json",
+      "description": "2 x 6 Earth/Wind damage against target enemy."
     },
     {
       "name": "Crystal Smash",
       "slug": "crystal-smash",
-      "url": "/actions/crystal-smash.json"
+      "url": "/actions/crystal-smash.json",
+      "description": "2 x 4 Wind/Earth damage against target enemy."
     },
     {
       "name": "Crystalize",
@@ -244,17 +268,20 @@
     {
       "name": "Cutting Wind",
       "slug": "cutting-wind",
-      "url": "/actions/cutting-wind.json"
+      "url": "/actions/cutting-wind.json",
+      "description": "1 x 1 Wind damage against all enemies.\n+25% {Crit Chance}."
     },
     {
       "name": "Dampen",
       "slug": "dampen",
-      "url": "/actions/dampen.json"
+      "url": "/actions/dampen.json",
+      "description": "2 x 3 Water damage against target enemy."
     },
     {
       "name": "Decay Attack",
       "slug": "decay-attack",
-      "url": "/actions/decay-attack.json"
+      "url": "/actions/decay-attack.json",
+      "description": "2 x 0 Earth/Water damage against all enemies.\nAdditional damage rule: per_buff."
     },
     {
       "name": "Deep Breath",
@@ -264,7 +291,8 @@
     {
       "name": "Default Attack",
       "slug": "default-attack",
-      "url": "/actions/default-attack.json"
+      "url": "/actions/default-attack.json",
+      "description": "2 x 2 damage against target enemy."
     },
     {
       "name": "Default Basic Heal",
@@ -279,7 +307,8 @@
     {
       "name": "Deluge Strike",
       "slug": "deluge-strike",
-      "url": "/actions/deluge-strike.json"
+      "url": "/actions/deluge-strike.json",
+      "description": "3 x 2 Water damage against target enemy."
     },
     {
       "name": "Diamond Charm",
@@ -309,12 +338,14 @@
     {
       "name": "Drift Punch",
       "slug": "drift-punch",
-      "url": "/actions/drift-punch.json"
+      "url": "/actions/drift-punch.json",
+      "description": "2 x 5 Water damage against target enemy."
     },
     {
       "name": "Drown",
       "slug": "drown",
-      "url": "/actions/drown.json"
+      "url": "/actions/drown.json",
+      "description": "4 x 3 Water damage against target enemy."
     },
     {
       "name": "Dust Grasp",
@@ -324,12 +355,14 @@
     {
       "name": "Dust Strike",
       "slug": "dust-strike",
-      "url": "/actions/dust-strike.json"
+      "url": "/actions/dust-strike.json",
+      "description": "3 x 3 Wind/Earth damage against target enemy."
     },
     {
       "name": "Earth Bolt",
       "slug": "earth-bolt",
-      "url": "/actions/earth-bolt.json"
+      "url": "/actions/earth-bolt.json",
+      "description": "1 x 9 Earth damage against target enemy.\nAdditional damage rule: consume_aether."
     },
     {
       "name": "Earth Ritual",
@@ -349,7 +382,8 @@
     {
       "name": "Ember Dart",
       "slug": "ember-dart",
-      "url": "/actions/ember-dart.json"
+      "url": "/actions/ember-dart.json",
+      "description": "2 x 2 Fire damage against target enemy."
     },
     {
       "name": "Empty Action",
@@ -365,7 +399,8 @@
     {
       "name": "Energizing Strike",
       "slug": "energizing-strike",
-      "url": "/actions/energizing-strike.json"
+      "url": "/actions/energizing-strike.json",
+      "description": "4 x 2 Fire/Wind damage against target enemy."
     },
     {
       "name": "Energy Charm",
@@ -375,12 +410,14 @@
     {
       "name": "Energy Rush",
       "slug": "energy-rush",
-      "url": "/actions/energy-rush.json"
+      "url": "/actions/energy-rush.json",
+      "description": "4 x 3 Fire/Wind damage against target enemy."
     },
     {
       "name": "Envenom",
       "slug": "envenom",
-      "url": "/actions/envenom.json"
+      "url": "/actions/envenom.json",
+      "description": "3 x 4 Earth damage against target enemy."
     },
     {
       "name": "Eon Shield",
@@ -396,17 +433,20 @@
     {
       "name": "Essence Eruption",
       "slug": "essence-eruption",
-      "url": "/actions/essence-eruption.json"
+      "url": "/actions/essence-eruption.json",
+      "description": "3 x 5 Fire/Earth damage against all enemies."
     },
     {
       "name": "Explosion",
       "slug": "explosion",
-      "url": "/actions/explosion.json"
+      "url": "/actions/explosion.json",
+      "description": "3 x 3 Fire/Water damage against target enemy."
     },
     {
       "name": "Explosive Burst",
       "slug": "explosive-burst",
-      "url": "/actions/explosive-burst.json"
+      "url": "/actions/explosive-burst.json",
+      "description": "2 x 5 Fire/Water damage against target enemy.\n+25% {Crit Chance}."
     },
     {
       "name": "Explosive Release",
@@ -416,37 +456,44 @@
     {
       "name": "Explosive Rush",
       "slug": "explosive-rush",
-      "url": "/actions/explosive-rush.json"
+      "url": "/actions/explosive-rush.json",
+      "description": "4 x 5 Fire/Water damage against target enemy."
     },
     {
       "name": "Fear Reaper",
       "slug": "fear-reaper",
-      "url": "/actions/fear-reaper.json"
+      "url": "/actions/fear-reaper.json",
+      "description": "3 x 6 Wild damage against target enemy."
     },
     {
       "name": "Fearless Attack",
       "slug": "fearless-attack",
-      "url": "/actions/fearless-attack.json"
+      "url": "/actions/fearless-attack.json",
+      "description": "2 x 4 Fire/Water damage against target enemy."
     },
     {
       "name": "Fearless Shifted Attack",
       "slug": "fearless-shifted-attack",
-      "url": "/actions/fearless-shifted-attack.json"
+      "url": "/actions/fearless-shifted-attack.json",
+      "description": "2 x 1 Earth/Fire damage against target enemy."
     },
     {
       "name": "Fiery Stabs",
       "slug": "fiery-stabs",
-      "url": "/actions/fiery-stabs.json"
+      "url": "/actions/fiery-stabs.json",
+      "description": "2 x 3 Fire damage against target enemy."
     },
     {
       "name": "Fire Blast",
       "slug": "fire-blast",
-      "url": "/actions/fire-blast.json"
+      "url": "/actions/fire-blast.json",
+      "description": "4 x 4 Fire damage against target enemy.\n+30% {Crit Chance}."
     },
     {
       "name": "Fire Bolt",
       "slug": "fire-bolt",
-      "url": "/actions/fire-bolt.json"
+      "url": "/actions/fire-bolt.json",
+      "description": "1 x 9 Fire damage against target enemy.\nAdditional damage rule: consume_aether."
     },
     {
       "name": "Fire Charm",
@@ -456,17 +503,20 @@
     {
       "name": "Fire Claws",
       "slug": "fire-claws",
-      "url": "/actions/fire-claws.json"
+      "url": "/actions/fire-claws.json",
+      "description": "4 x 2 Fire damage against target enemy."
     },
     {
       "name": "Fire Dash",
       "slug": "fire-dash",
-      "url": "/actions/fire-dash.json"
+      "url": "/actions/fire-dash.json",
+      "description": "3 x 2 Fire damage against target enemy."
     },
     {
       "name": "Fire Fang",
       "slug": "fire-fang",
-      "url": "/actions/fire-fang.json"
+      "url": "/actions/fire-fang.json",
+      "description": "2 x 5 Fire damage against target enemy."
     },
     {
       "name": "Fire Ritual",
@@ -476,7 +526,8 @@
     {
       "name": "Fire Storm",
       "slug": "fire-storm",
-      "url": "/actions/fire-storm.json"
+      "url": "/actions/fire-storm.json",
+      "description": "2 x 3 Fire damage against all enemies.\n+25% {Crit Chance}."
     },
     {
       "name": "Flame Skewer",
@@ -486,7 +537,8 @@
     {
       "name": "Flare Strike",
       "slug": "flare-strike",
-      "url": "/actions/flare-strike.json"
+      "url": "/actions/flare-strike.json",
+      "description": "1 x 10 Fire damage against target enemy."
     },
     {
       "name": "Flash Burn",
@@ -501,7 +553,8 @@
     {
       "name": "Flurry",
       "slug": "flurry",
-      "url": "/actions/flurry.json"
+      "url": "/actions/flurry.json",
+      "description": "3 x 3 Wind damage against target enemy."
     },
     {
       "name": "Force Of Flowers",
@@ -516,7 +569,8 @@
     {
       "name": "Forever Soup",
       "slug": "forever-soup",
-      "url": "/actions/forever-soup.json"
+      "url": "/actions/forever-soup.json",
+      "description": "4 x 4 Fire/Water damage against target enemy."
     },
     {
       "name": "Fortify",
@@ -531,27 +585,32 @@
     {
       "name": "Frightful Lightning",
       "slug": "frightful-lightning",
-      "url": "/actions/frightful-lightning.json"
+      "url": "/actions/frightful-lightning.json",
+      "description": "3 x 4 Fire/Wind damage against target enemy."
     },
     {
       "name": "Gas Burner",
       "slug": "gas-burner",
-      "url": "/actions/gas-burner.json"
+      "url": "/actions/gas-burner.json",
+      "description": "4 x 4 Fire/Earth damage against target enemy."
     },
     {
       "name": "Gem Chaos",
       "slug": "gem-chaos",
-      "url": "/actions/gem-chaos.json"
+      "url": "/actions/gem-chaos.json",
+      "description": "2 x 4 Wind/Earth damage against all enemies."
     },
     {
       "name": "Gemstone Crash",
       "slug": "gemstone-crash",
-      "url": "/actions/gemstone-crash.json"
+      "url": "/actions/gemstone-crash.json",
+      "description": "5 x 3 Wind/Earth damage against target enemy."
     },
     {
       "name": "Gemstone Fist",
       "slug": "gemstone-fist",
-      "url": "/actions/gemstone-fist.json"
+      "url": "/actions/gemstone-fist.json",
+      "description": "Deals damage to target enemy equal to the amount of {Shield} on this monster."
     },
     {
       "name": "Gemstone Healing",
@@ -566,12 +625,14 @@
     {
       "name": "Glacier Shield",
       "slug": "glacier-shield",
-      "url": "/actions/glacier-shield.json"
+      "url": "/actions/glacier-shield.json",
+      "description": "Deals damage to target enemy equal to the amount of {Shield} on this monster."
     },
     {
       "name": "Glacier Smash",
       "slug": "glacier-smash",
-      "url": "/actions/glacier-smash.json"
+      "url": "/actions/glacier-smash.json",
+      "description": "4 x 5 Water/Wind damage against target enemy."
     },
     {
       "name": "Glimmer",
@@ -586,7 +647,8 @@
     {
       "name": "Grapple",
       "slug": "grapple",
-      "url": "/actions/grapple.json"
+      "url": "/actions/grapple.json",
+      "description": "2 x 3 Earth damage against target enemy."
     },
     {
       "name": "Guardian Angel Action",
@@ -596,7 +658,8 @@
     {
       "name": "Hail Storm",
       "slug": "hail-storm",
-      "url": "/actions/hail-storm.json"
+      "url": "/actions/hail-storm.json",
+      "description": "2 x 2 Water/Wind damage against all enemies."
     },
     {
       "name": "Hardening",
@@ -626,17 +689,20 @@
     {
       "name": "Heat",
       "slug": "heat",
-      "url": "/actions/heat.json"
+      "url": "/actions/heat.json",
+      "description": "1 x 2 Fire damage against self."
     },
     {
       "name": "Hellfire Bolt",
       "slug": "hellfire-bolt",
-      "url": "/actions/hellfire-bolt.json"
+      "url": "/actions/hellfire-bolt.json",
+      "description": "1 x 15 Fire/Earth damage against target enemy.\nAdditional damage rule: per_debuff."
     },
     {
       "name": "Hellfire Slash",
       "slug": "hellfire-slash",
-      "url": "/actions/hellfire-slash.json"
+      "url": "/actions/hellfire-slash.json",
+      "description": "2 x 4 Fire/Earth damage against target enemy."
     },
     {
       "name": "Hex Shock",
@@ -666,7 +732,8 @@
     {
       "name": "Hurricane Punch",
       "slug": "hurricane-punch",
-      "url": "/actions/hurricane-punch.json"
+      "url": "/actions/hurricane-punch.json",
+      "description": "3 x 3 Wind damage against target enemy."
     },
     {
       "name": "Ice Hollow Shield",
@@ -676,27 +743,32 @@
     {
       "name": "Ice Smash",
       "slug": "ice-smash",
-      "url": "/actions/ice-smash.json"
+      "url": "/actions/ice-smash.json",
+      "description": "3 x 3 Water/Wind damage against target enemy."
     },
     {
       "name": "Ice Spears",
       "slug": "ice-spears",
-      "url": "/actions/ice-spears.json"
+      "url": "/actions/ice-spears.json",
+      "description": "2 x 4 Water/Wind damage against all enemies.\n+15% {Crit Chance}.\n{Critical Hits} deal 4 additional damage."
     },
     {
       "name": "Icy Assault",
       "slug": "icy-assault",
-      "url": "/actions/icy-assault.json"
+      "url": "/actions/icy-assault.json",
+      "description": "5 x 3 Water/Wind damage against target enemy."
     },
     {
       "name": "Icy Purge",
       "slug": "icy-purge",
-      "url": "/actions/icy-purge.json"
+      "url": "/actions/icy-purge.json",
+      "description": "3 x 3 Water/Wind damage against target enemy."
     },
     {
       "name": "Ignite",
       "slug": "ignite",
-      "url": "/actions/ignite.json"
+      "url": "/actions/ignite.json",
+      "description": "3 x 3 Fire damage against target enemy."
     },
     {
       "name": "Immersion",
@@ -717,12 +789,14 @@
     {
       "name": "Item Action Aethermancer Whip",
       "slug": "item-action-aethermancer-whip",
-      "url": "/actions/item-action-aethermancer-whip.json"
+      "url": "/actions/item-action-aethermancer-whip.json",
+      "description": "2 x 2 damage against target enemy."
     },
     {
       "name": "Item Action Aethermancer Whip Epic",
       "slug": "item-action-aethermancer-whip-epic",
-      "url": "/actions/item-action-aethermancer-whip-epic.json"
+      "url": "/actions/item-action-aethermancer-whip-epic.json",
+      "description": "2 x 2 damage against target enemy."
     },
     {
       "name": "Item Action Antidote Flask",
@@ -849,22 +923,26 @@
     {
       "name": "Jewel Cutter",
       "slug": "jewel-cutter",
-      "url": "/actions/jewel-cutter.json"
+      "url": "/actions/jewel-cutter.json",
+      "description": "4 x 2 Wind/Earth damage against target enemy.\n{Critical Hits} deal 4 additional damage."
     },
     {
       "name": "Lamentation Of Woes Attack",
       "slug": "lamentation-of-woes-attack",
-      "url": "/actions/lamentation-of-woes-attack.json"
+      "url": "/actions/lamentation-of-woes-attack.json",
+      "description": "1 x 5 Water/Earth damage against all enemies."
     },
     {
       "name": "Lamentation Of Woes Shifted Attack",
       "slug": "lamentation-of-woes-shifted-attack",
-      "url": "/actions/lamentation-of-woes-shifted-attack.json"
+      "url": "/actions/lamentation-of-woes-shifted-attack.json",
+      "description": "1 x 5 Wind/Earth damage against all enemies."
     },
     {
       "name": "Lava Bolt",
       "slug": "lava-bolt",
-      "url": "/actions/lava-bolt.json"
+      "url": "/actions/lava-bolt.json",
+      "description": "1 x 13 Fire/Earth damage against target enemy.\nAdditional damage rule: consume_aether."
     },
     {
       "name": "Lava Fling",
@@ -874,17 +952,20 @@
     {
       "name": "Lava Soup",
       "slug": "lava-soup",
-      "url": "/actions/lava-soup.json"
+      "url": "/actions/lava-soup.json",
+      "description": "3 x 5 Fire/Earth damage against target enemy."
     },
     {
       "name": "Lava Surge",
       "slug": "lava-surge",
-      "url": "/actions/lava-surge.json"
+      "url": "/actions/lava-surge.json",
+      "description": "2 x 4 Fire/Earth damage against all enemies."
     },
     {
       "name": "Lava Tide",
       "slug": "lava-tide",
-      "url": "/actions/lava-tide.json"
+      "url": "/actions/lava-tide.json",
+      "description": "2 x 2 Fire/Earth damage against all enemies."
     },
     {
       "name": "Leaves In The Wind",
@@ -894,12 +975,14 @@
     {
       "name": "Leech Soup",
       "slug": "leech-soup",
-      "url": "/actions/leech-soup.json"
+      "url": "/actions/leech-soup.json",
+      "description": "3 x 5 Water/Earth damage against target enemy."
     },
     {
       "name": "Leeching Strike",
       "slug": "leeching-strike",
-      "url": "/actions/leeching-strike.json"
+      "url": "/actions/leeching-strike.json",
+      "description": "2 x 3 Water damage against target enemy."
     },
     {
       "name": "Life Reaper",
@@ -909,12 +992,14 @@
     {
       "name": "Light Beam",
       "slug": "light-beam",
-      "url": "/actions/light-beam.json"
+      "url": "/actions/light-beam.json",
+      "description": "2 x 10 Wild damage against all enemies."
     },
     {
       "name": "Lightning Assault",
       "slug": "lightning-assault",
-      "url": "/actions/lightning-assault.json"
+      "url": "/actions/lightning-assault.json",
+      "description": "4 x 4 Fire/Wind damage against target enemy.\n+10% {Crit Chance}."
     },
     {
       "name": "Lightning Bolt Trap",
@@ -924,27 +1009,32 @@
     {
       "name": "Lightning Bolt Trap Attack",
       "slug": "lightning-bolt-trap-attack",
-      "url": "/actions/lightning-bolt-trap-attack.json"
+      "url": "/actions/lightning-bolt-trap-attack.json",
+      "description": "1 x 10 Fire/Wind damage against target enemy."
     },
     {
       "name": "Lightning Chaos",
       "slug": "lightning-chaos",
-      "url": "/actions/lightning-chaos.json"
+      "url": "/actions/lightning-chaos.json",
+      "description": "2 x 5 Fire/Wind damage against all enemies.\n+20% {Crit Chance}."
     },
     {
       "name": "Lightning Charge",
       "slug": "lightning-charge",
-      "url": "/actions/lightning-charge.json"
+      "url": "/actions/lightning-charge.json",
+      "description": "3 x 4 Fire/Wind damage against target enemy."
     },
     {
       "name": "Lightning Shield",
       "slug": "lightning-shield",
-      "url": "/actions/lightning-shield.json"
+      "url": "/actions/lightning-shield.json",
+      "description": "Deals damage to all enemies equal to the amount of {Shield} on this monster."
     },
     {
       "name": "Long Slash",
       "slug": "long-slash",
-      "url": "/actions/long-slash.json"
+      "url": "/actions/long-slash.json",
+      "description": "1 x 10 Wind damage against all enemies.\n+20% {Crit Chance}."
     },
     {
       "name": "Meteor Charm",
@@ -959,7 +1049,8 @@
     {
       "name": "Mist",
       "slug": "mist",
-      "url": "/actions/mist.json"
+      "url": "/actions/mist.json",
+      "description": "2 x 3 Water damage against target enemy."
     },
     {
       "name": "Moisturize",
@@ -969,12 +1060,14 @@
     {
       "name": "Molten Stabs",
       "slug": "molten-stabs",
-      "url": "/actions/molten-stabs.json"
+      "url": "/actions/molten-stabs.json",
+      "description": "2 x 4 Fire/Earth damage against target enemy."
     },
     {
       "name": "Mud Fist",
       "slug": "mud-fist",
-      "url": "/actions/mud-fist.json"
+      "url": "/actions/mud-fist.json",
+      "description": "1 x 20 Water/Earth damage against target enemy.\nAdditional damage rule: per_buff."
     },
     {
       "name": "Mud Fling",
@@ -984,7 +1077,8 @@
     {
       "name": "Mud Tide",
       "slug": "mud-tide",
-      "url": "/actions/mud-tide.json"
+      "url": "/actions/mud-tide.json",
+      "description": "2 x 5 Water/Earth damage against all enemies."
     },
     {
       "name": "Natural Cure",
@@ -1004,7 +1098,8 @@
     {
       "name": "Noise",
       "slug": "noise",
-      "url": "/actions/noise.json"
+      "url": "/actions/noise.json",
+      "description": "2 x 3 Wind damage against target enemy."
     },
     {
       "name": "Nourish",
@@ -1014,17 +1109,20 @@
     {
       "name": "Overheated Smash",
       "slug": "overheated-smash",
-      "url": "/actions/overheated-smash.json"
+      "url": "/actions/overheated-smash.json",
+      "description": "4 x 4 Fire damage against target enemy."
     },
     {
       "name": "Overslime",
       "slug": "overslime",
-      "url": "/actions/overslime.json"
+      "url": "/actions/overslime.json",
+      "description": "3 x 5 Water/Earth damage against target enemy."
     },
     {
       "name": "Petal Burst",
       "slug": "petal-burst",
-      "url": "/actions/petal-burst.json"
+      "url": "/actions/petal-burst.json",
+      "description": "3 x 2 Water/Earth damage against target enemy."
     },
     {
       "name": "Petal Cleanse",
@@ -1034,12 +1132,14 @@
     {
       "name": "Petal Spell",
       "slug": "petal-spell",
-      "url": "/actions/petal-spell.json"
+      "url": "/actions/petal-spell.json",
+      "description": "2 x 3 Water/Earth damage against target enemy."
     },
     {
       "name": "Petal Storm",
       "slug": "petal-storm",
-      "url": "/actions/petal-storm.json"
+      "url": "/actions/petal-storm.json",
+      "description": "2 x 5 Water/Earth damage against all enemies."
     },
     {
       "name": "Pheromone Trap",
@@ -1049,32 +1149,38 @@
     {
       "name": "Pheromone Trap Attack",
       "slug": "pheromone-trap-attack",
-      "url": "/actions/pheromone-trap-attack.json"
+      "url": "/actions/pheromone-trap-attack.json",
+      "description": "2 x 6 Earth/Water damage against target enemy."
     },
     {
       "name": "Poise Break",
       "slug": "poise-break",
-      "url": "/actions/poise-break.json"
+      "url": "/actions/poise-break.json",
+      "description": "10 x 2 Water/Fire/Wind/Wild/Earth/Physical/Magical damage against target enemy."
     },
     {
       "name": "Poison Wave",
       "slug": "poison-wave",
-      "url": "/actions/poison-wave.json"
+      "url": "/actions/poison-wave.json",
+      "description": "2 x 3 Earth damage against all enemies."
     },
     {
       "name": "Poisoned Soup",
       "slug": "poisoned-soup",
-      "url": "/actions/poisoned-soup.json"
+      "url": "/actions/poisoned-soup.json",
+      "description": "3 x 5 Fire/Earth damage against target enemy."
     },
     {
       "name": "Polar Wind",
       "slug": "polar-wind",
-      "url": "/actions/polar-wind.json"
+      "url": "/actions/polar-wind.json",
+      "description": "2 x 7 Water/Wind damage against target enemy."
     },
     {
       "name": "Pollen Blast",
       "slug": "pollen-blast",
-      "url": "/actions/pollen-blast.json"
+      "url": "/actions/pollen-blast.json",
+      "description": "4 x 4 Earth damage against target enemy."
     },
     {
       "name": "Pollen Shield",
@@ -1089,7 +1195,8 @@
     {
       "name": "Precision Meteor",
       "slug": "precision-meteor",
-      "url": "/actions/precision-meteor.json"
+      "url": "/actions/precision-meteor.json",
+      "description": "1 x 18 Fire/Earth damage against target enemy.\nOn first [Hit] [Crit]: +3 {Poise Damage}."
     },
     {
       "name": "Preset",
@@ -1109,7 +1216,8 @@
     {
       "name": "Reactive Storm",
       "slug": "reactive-storm",
-      "url": "/actions/reactive-storm.json"
+      "url": "/actions/reactive-storm.json",
+      "description": "3 x 3 Fire/Water damage against all enemies.\n+15% {Crit Chance}."
     },
     {
       "name": "Reactive Trap",
@@ -1125,7 +1233,8 @@
     {
       "name": "Reflective Strike",
       "slug": "reflective-strike",
-      "url": "/actions/reflective-strike.json"
+      "url": "/actions/reflective-strike.json",
+      "description": "4 x 2 Wind/Earth damage against target enemy."
     },
     {
       "name": "Reflective Trap",
@@ -1135,7 +1244,8 @@
     {
       "name": "Reflective Trap Attack",
       "slug": "reflective-trap-attack",
-      "url": "/actions/reflective-trap-attack.json"
+      "url": "/actions/reflective-trap-attack.json",
+      "description": "2 x 5 Earth/Wind damage against target enemy."
     },
     {
       "name": "Refreshment",
@@ -1255,7 +1365,8 @@
     {
       "name": "Scald",
       "slug": "scald",
-      "url": "/actions/scald.json"
+      "url": "/actions/scald.json",
+      "description": "2 x 3 Fire/Water damage against target enemy."
     },
     {
       "name": "Seismic Healing",
@@ -1271,27 +1382,32 @@
     {
       "name": "Shriek",
       "slug": "shriek",
-      "url": "/actions/shriek.json"
+      "url": "/actions/shriek.json",
+      "description": "2 x 4 Wind damage against target enemy."
     },
     {
       "name": "Sidekick Attack",
       "slug": "sidekick-attack",
-      "url": "/actions/sidekick-attack.json"
+      "url": "/actions/sidekick-attack.json",
+      "description": "1 x 4 damage against target enemy."
     },
     {
       "name": "Sidekick Attack Double",
       "slug": "sidekick-attack-double",
-      "url": "/actions/sidekick-attack-double.json"
+      "url": "/actions/sidekick-attack-double.json",
+      "description": "2 x 2 damage against target enemy."
     },
     {
       "name": "Slime Shot",
       "slug": "slime-shot",
-      "url": "/actions/slime-shot.json"
+      "url": "/actions/slime-shot.json",
+      "description": "3 x 3 Water/Earth damage against target enemy."
     },
     {
       "name": "Slime Volley",
       "slug": "slime-volley",
-      "url": "/actions/slime-volley.json"
+      "url": "/actions/slime-volley.json",
+      "description": "3 x 3 Water/Earth damage against all enemies."
     },
     {
       "name": "Smog",
@@ -1326,12 +1442,14 @@
     {
       "name": "Solar Ray",
       "slug": "solar-ray",
-      "url": "/actions/solar-ray.json"
+      "url": "/actions/solar-ray.json",
+      "description": "4 x 4 Fire/Wind damage against target enemy."
     },
     {
       "name": "Solar Wind",
       "slug": "solar-wind",
-      "url": "/actions/solar-wind.json"
+      "url": "/actions/solar-wind.json",
+      "description": "2 x 4 Fire/Wind damage against all enemies."
     },
     {
       "name": "Soothe",
@@ -1346,12 +1464,14 @@
     {
       "name": "Sound Wave",
       "slug": "sound-wave",
-      "url": "/actions/sound-wave.json"
+      "url": "/actions/sound-wave.json",
+      "description": "2 x 4 Wind damage against all enemies."
     },
     {
       "name": "Speed Of Sound",
       "slug": "speed-of-sound",
-      "url": "/actions/speed-of-sound.json"
+      "url": "/actions/speed-of-sound.json",
+      "description": "4 x 3 Wind damage against target enemy."
     },
     {
       "name": "Spel Petal Shield",
@@ -1361,17 +1481,20 @@
     {
       "name": "Spel Vampiric Seed",
       "slug": "spel-vampiric-seed",
-      "url": "/actions/spel-vampiric-seed.json"
+      "url": "/actions/spel-vampiric-seed.json",
+      "description": "3 x 2 Water/Earth damage against target enemy."
     },
     {
       "name": "Sphinx Wild Aether Attack",
       "slug": "sphinx-wild-aether-attack",
-      "url": "/actions/sphinx-wild-aether-attack.json"
+      "url": "/actions/sphinx-wild-aether-attack.json",
+      "description": "1 x 3 damage against target enemy."
     },
     {
       "name": "Spore",
       "slug": "spore",
-      "url": "/actions/spore.json"
+      "url": "/actions/spore.json",
+      "description": "2 x 3 Earth damage against target enemy."
     },
     {
       "name": "Sprout",
@@ -1381,7 +1504,8 @@
     {
       "name": "Star Beam",
       "slug": "star-beam",
-      "url": "/actions/star-beam.json"
+      "url": "/actions/star-beam.json",
+      "description": "2 x 10 Wild damage against all enemies."
     },
     {
       "name": "Stardust",
@@ -1397,7 +1521,8 @@
     {
       "name": "Stoke The Fire",
       "slug": "stoke-the-fire",
-      "url": "/actions/stoke-the-fire.json"
+      "url": "/actions/stoke-the-fire.json",
+      "description": "3 x 3 Fire damage against target enemy."
     },
     {
       "name": "Stolen Gemstone",
@@ -1407,22 +1532,26 @@
     {
       "name": "Stone Edge",
       "slug": "stone-edge",
-      "url": "/actions/stone-edge.json"
+      "url": "/actions/stone-edge.json",
+      "description": "3 x 8 Earth damage against target enemy.\nFirst [Hit] is a {Critical Hit}."
     },
     {
       "name": "Stone Fist",
       "slug": "stone-fist",
-      "url": "/actions/stone-fist.json"
+      "url": "/actions/stone-fist.json",
+      "description": "1 x 14 Earth damage against target enemy.\nDeals additional damage equal to the amount of {Shield} on this monster."
     },
     {
       "name": "Stone Punch",
       "slug": "stone-punch",
-      "url": "/actions/stone-punch.json"
+      "url": "/actions/stone-punch.json",
+      "description": "4 x 2 Earth damage against target enemy."
     },
     {
       "name": "Storm Slash",
       "slug": "storm-slash",
-      "url": "/actions/storm-slash.json"
+      "url": "/actions/storm-slash.json",
+      "description": "3 x 3 Fire/Wind damage against target enemy."
     },
     {
       "name": "Strength",
@@ -1432,7 +1561,8 @@
     {
       "name": "Sudden Splash",
       "slug": "sudden-splash",
-      "url": "/actions/sudden-splash.json"
+      "url": "/actions/sudden-splash.json",
+      "description": "3 x 2 Water damage against target enemy."
     },
     {
       "name": "Summon Attack Faun",
@@ -1442,42 +1572,50 @@
     {
       "name": "Summon Attack Impundulu",
       "slug": "summon-attack-impundulu",
-      "url": "/actions/summon-attack-impundulu.json"
+      "url": "/actions/summon-attack-impundulu.json",
+      "description": "2 x 3 Wind/Fire damage against target enemy."
     },
     {
       "name": "Summon Attack Kami",
       "slug": "summon-attack-kami",
-      "url": "/actions/summon-attack-kami.json"
+      "url": "/actions/summon-attack-kami.json",
+      "description": "1 x 1 Wild damage against target enemy.\nDeals 1 additional damage for each {Aether} of any element."
     },
     {
       "name": "Summon Attack Lance Earth",
       "slug": "summon-attack-lance-earth",
-      "url": "/actions/summon-attack-lance-earth.json"
+      "url": "/actions/summon-attack-lance-earth.json",
+      "description": "1 x 6 Earth damage against target enemy."
     },
     {
       "name": "Summon Attack Lance Fire",
       "slug": "summon-attack-lance-fire",
-      "url": "/actions/summon-attack-lance-fire.json"
+      "url": "/actions/summon-attack-lance-fire.json",
+      "description": "1 x 6 Fire damage against target enemy."
     },
     {
       "name": "Summon Attack Lance Lightning",
       "slug": "summon-attack-lance-lightning",
-      "url": "/actions/summon-attack-lance-lightning.json"
+      "url": "/actions/summon-attack-lance-lightning.json",
+      "description": "1 x 6 Fire/Wind damage against target enemy."
     },
     {
       "name": "Summon Attack Lance Water",
       "slug": "summon-attack-lance-water",
-      "url": "/actions/summon-attack-lance-water.json"
+      "url": "/actions/summon-attack-lance-water.json",
+      "description": "1 x 6 Water damage against target enemy."
     },
     {
       "name": "Summon Attack Lance Wind",
       "slug": "summon-attack-lance-wind",
-      "url": "/actions/summon-attack-lance-wind.json"
+      "url": "/actions/summon-attack-lance-wind.json",
+      "description": "1 x 6 Wind damage against target enemy."
     },
     {
       "name": "Summon Attack Salamander",
       "slug": "summon-attack-salamander",
-      "url": "/actions/summon-attack-salamander.json"
+      "url": "/actions/summon-attack-salamander.json",
+      "description": "1 x 5 Earth/Fire damage against target enemy."
     },
     {
       "name": "Summon Attack Totem Earth",
@@ -1507,12 +1645,14 @@
     {
       "name": "Summon Attack Wisp",
       "slug": "summon-attack-wisp",
-      "url": "/actions/summon-attack-wisp.json"
+      "url": "/actions/summon-attack-wisp.json",
+      "description": "1 x 5 Fire/Water damage against target enemy.\nAdditional damage rule: per_buff."
     },
     {
       "name": "Summon Attack Yokai",
       "slug": "summon-attack-yokai",
-      "url": "/actions/summon-attack-yokai.json"
+      "url": "/actions/summon-attack-yokai.json",
+      "description": "1 x 5 Earth/Wind damage against target enemy."
     },
     {
       "name": "Summon Faun",
@@ -1597,7 +1737,8 @@
     {
       "name": "Supersonic Strike",
       "slug": "supersonic-strike",
-      "url": "/actions/supersonic-strike.json"
+      "url": "/actions/supersonic-strike.json",
+      "description": "1 x 8 Wind damage against target enemy."
     },
     {
       "name": "Support",
@@ -1607,7 +1748,8 @@
     {
       "name": "Swipe",
       "slug": "swipe",
-      "url": "/actions/swipe.json"
+      "url": "/actions/swipe.json",
+      "description": "2 x 3 Wind/Earth damage against target enemy."
     },
     {
       "name": "Tempering",
@@ -1623,7 +1765,8 @@
     {
       "name": "Thorn Of Ages",
       "slug": "thorn-of-ages",
-      "url": "/actions/thorn-of-ages.json"
+      "url": "/actions/thorn-of-ages.json",
+      "description": "1 x 8 Water/Earth damage against target enemy.\nAdditional damage rule: per_buff."
     },
     {
       "name": "Thorns",
@@ -1633,7 +1776,8 @@
     {
       "name": "Thorns Attack",
       "slug": "thorns-attack",
-      "url": "/actions/thorns-attack.json"
+      "url": "/actions/thorns-attack.json",
+      "description": "2 x 4 Earth/Water damage against target enemy."
     },
     {
       "name": "Three Wishes",
@@ -1675,7 +1819,8 @@
     {
       "name": "Torment Eruption",
       "slug": "torment-eruption",
-      "url": "/actions/torment-eruption.json"
+      "url": "/actions/torment-eruption.json",
+      "description": "2 x 3 Fire/Earth damage against target enemy."
     },
     {
       "name": "Torment Flux",
@@ -1690,7 +1835,8 @@
     {
       "name": "Toxic Eruption",
       "slug": "toxic-eruption",
-      "url": "/actions/toxic-eruption.json"
+      "url": "/actions/toxic-eruption.json",
+      "description": "2 x 4 Fire/Earth damage against target enemy."
     },
     {
       "name": "Toxic Healing",
@@ -1700,12 +1846,14 @@
     {
       "name": "Toxic Slash",
       "slug": "toxic-slash",
-      "url": "/actions/toxic-slash.json"
+      "url": "/actions/toxic-slash.json",
+      "description": "2 x 4 Earth damage against target enemy."
     },
     {
       "name": "Toxic Sprawl",
       "slug": "toxic-sprawl",
-      "url": "/actions/toxic-sprawl.json"
+      "url": "/actions/toxic-sprawl.json",
+      "description": "2 x 5 Water/Earth damage against target enemy."
     },
     {
       "name": "Transmutation",
@@ -1715,7 +1863,8 @@
     {
       "name": "Tremble",
       "slug": "tremble",
-      "url": "/actions/tremble.json"
+      "url": "/actions/tremble.json",
+      "description": "3 x 3 Earth damage against target enemy."
     },
     {
       "name": "Unknown",
@@ -1732,7 +1881,8 @@
     {
       "name": "Unstable Charm",
       "slug": "unstable-charm",
-      "url": "/actions/unstable-charm.json"
+      "url": "/actions/unstable-charm.json",
+      "description": "1 x 4 Fire/Water damage against target ally."
     },
     {
       "name": "Uplift",
@@ -1747,7 +1897,8 @@
     {
       "name": "Venom Fang",
       "slug": "venom-fang",
-      "url": "/actions/venom-fang.json"
+      "url": "/actions/venom-fang.json",
+      "description": "3 x 3 Earth damage against target enemy."
     },
     {
       "name": "Viral Bloom",
@@ -1762,7 +1913,8 @@
     {
       "name": "Viral Burst",
       "slug": "viral-burst",
-      "url": "/actions/viral-burst.json"
+      "url": "/actions/viral-burst.json",
+      "description": "3 x 3 Water/Earth damage against target enemy."
     },
     {
       "name": "Void Blitz Earth",
@@ -1792,7 +1944,8 @@
     {
       "name": "Void Lightning",
       "slug": "void-lightning",
-      "url": "/actions/void-lightning.json"
+      "url": "/actions/void-lightning.json",
+      "description": "5 x 3 Fire/Wind damage against target enemy."
     },
     {
       "name": "Volcanic Essence",
@@ -1812,7 +1965,8 @@
     {
       "name": "Volcanic Guard Attack",
       "slug": "volcanic-guard-attack",
-      "url": "/actions/volcanic-guard-attack.json"
+      "url": "/actions/volcanic-guard-attack.json",
+      "description": "2 x 5 Earth/Fire damage against target enemy."
     },
     {
       "name": "Volcanic Unity",
@@ -1827,7 +1981,8 @@
     {
       "name": "Water Bolt",
       "slug": "water-bolt",
-      "url": "/actions/water-bolt.json"
+      "url": "/actions/water-bolt.json",
+      "description": "1 x 9 Water damage against target enemy.\nAdditional damage rule: consume_aether."
     },
     {
       "name": "Water Charm",
@@ -1847,7 +2002,8 @@
     {
       "name": "Whirlpool",
       "slug": "whirlpool",
-      "url": "/actions/whirlpool.json"
+      "url": "/actions/whirlpool.json",
+      "description": "4 x 4 Water damage against target enemy."
     },
     {
       "name": "Wild Mark",
@@ -1857,7 +2013,8 @@
     {
       "name": "Wild Mark Attack",
       "slug": "wild-mark-attack",
-      "url": "/actions/wild-mark-attack.json"
+      "url": "/actions/wild-mark-attack.json",
+      "description": "2 x 4 Wild damage against target enemy."
     },
     {
       "name": "Wild Ritual",
@@ -1867,7 +2024,8 @@
     {
       "name": "Wildflower Harvest",
       "slug": "wildflower-harvest",
-      "url": "/actions/wildflower-harvest.json"
+      "url": "/actions/wildflower-harvest.json",
+      "description": "3 x 4 Water/Earth damage against target enemy."
     },
     {
       "name": "Wildflower Shield",
@@ -1877,7 +2035,8 @@
     {
       "name": "Wind Bolt",
       "slug": "wind-bolt",
-      "url": "/actions/wind-bolt.json"
+      "url": "/actions/wind-bolt.json",
+      "description": "1 x 9 Wind damage against target enemy.\nAdditional damage rule: consume_aether."
     },
     {
       "name": "Wind Charm",
@@ -1887,12 +2046,14 @@
     {
       "name": "Wind Heist",
       "slug": "wind-heist",
-      "url": "/actions/wind-heist.json"
+      "url": "/actions/wind-heist.json",
+      "description": "3 x 3 Wind damage against target enemy."
     },
     {
       "name": "Wind Kick",
       "slug": "wind-kick",
-      "url": "/actions/wind-kick.json"
+      "url": "/actions/wind-kick.json",
+      "description": "2 x 6 Wind damage against target enemy."
     },
     {
       "name": "Wind Ritual",
@@ -1907,7 +2068,8 @@
     {
       "name": "Windswept Strike",
       "slug": "windswept-strike",
-      "url": "/actions/windswept-strike.json"
+      "url": "/actions/windswept-strike.json",
+      "description": "3 x 3 Wind damage against target enemy."
     },
     {
       "name": "Winter Guard",
@@ -1917,7 +2079,8 @@
     {
       "name": "Zephyr Punch",
       "slug": "zephyr-punch",
-      "url": "/actions/zephyr-punch.json"
+      "url": "/actions/zephyr-punch.json",
+      "description": "2 x 4 Wind damage against target enemy."
     }
   ]
 }

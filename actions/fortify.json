@@ -12,6 +12,7 @@
     "ActionHeal",
     "ActionModifyEssence"
   ],
+  "generated_effects": {},
   "skill_type": "support",
   "types": [],
   "cost": {

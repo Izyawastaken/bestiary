@@ -12,6 +12,7 @@
     "ActionApplyBuff",
     "ActionTriggerBuff"
   ],
+  "generated_effects": {},
   "skill_type": "support",
   "types": [],
   "cost": {

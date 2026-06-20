@@ -12,6 +12,7 @@
     "ActionDamageIncreasingPermanently",
     "ActionHeal"
   ],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

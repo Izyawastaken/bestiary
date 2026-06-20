@@ -13,6 +13,7 @@
     "ActionGenerateAether",
     "ActionPurgeAether"
   ],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

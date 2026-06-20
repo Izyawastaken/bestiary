@@ -62,8 +62,8 @@
         "name": "Noise",
         "slug": "noise",
         "url": "/actions/noise.json",
-        "description": null,
-        "description_status": "runtime_generated_from_action_modifiers",
+        "description": "2 x 3 Wind damage against target enemy.",
+        "description_status": "generated_from_action_modifiers",
         "effect_components": [
           "ActionDamage",
           "ActionPurgeAether"
@@ -73,8 +73,8 @@
         "name": "Stone Punch",
         "slug": "stone-punch",
         "url": "/actions/stone-punch.json",
-        "description": null,
-        "description_status": "runtime_generated_from_action_modifiers",
+        "description": "4 x 2 Earth damage against target enemy.",
+        "description_status": "generated_from_action_modifiers",
         "effect_components": [
           "ActionDamage"
         ]
@@ -144,8 +144,8 @@
           "name": "Grapple",
           "slug": "grapple",
           "url": "/actions/grapple.json",
-          "description": null,
-          "description_status": "runtime_generated_from_action_modifiers",
+          "description": "2 x 3 Earth damage against target enemy.",
+          "description_status": "generated_from_action_modifiers",
           "effect_components": [
             "ActionDamage",
             "ActionPurgeAether"
@@ -155,8 +155,8 @@
           "name": "Fire Claws",
           "slug": "fire-claws",
           "url": "/actions/fire-claws.json",
-          "description": null,
-          "description_status": "runtime_generated_from_action_modifiers",
+          "description": "4 x 2 Fire damage against target enemy.",
+          "description_status": "generated_from_action_modifiers",
           "effect_components": [
             "ActionDamage"
           ]

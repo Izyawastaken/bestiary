@@ -73,8 +73,8 @@
         "name": "Drift Punch",
         "slug": "drift-punch",
         "url": "/actions/drift-punch.json",
-        "description": null,
-        "description_status": "runtime_generated_from_action_modifiers",
+        "description": "2 x 5 Water damage against target enemy.",
+        "description_status": "generated_from_action_modifiers",
         "effect_components": [
           "ActionDamage",
           "ActionApplyBuff"
@@ -151,8 +151,8 @@
           "name": "Hurricane Punch",
           "slug": "hurricane-punch",
           "url": "/actions/hurricane-punch.json",
-          "description": null,
-          "description_status": "runtime_generated_from_action_modifiers",
+          "description": "3 x 3 Wind damage against target enemy.",
+          "description_status": "generated_from_action_modifiers",
           "effect_components": [
             "ActionDamage",
             "ActionShield"

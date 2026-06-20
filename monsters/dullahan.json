@@ -74,8 +74,8 @@
         "name": "Hellfire Slash",
         "slug": "hellfire-slash",
         "url": "/actions/hellfire-slash.json",
-        "description": null,
-        "description_status": "runtime_generated_from_action_modifiers",
+        "description": "2 x 4 Fire/Earth damage against target enemy.",
+        "description_status": "generated_from_action_modifiers",
         "effect_components": [
           "ActionDamage",
           "ActionPurgeAether",
@@ -161,8 +161,8 @@
           "name": "Hellfire Slash",
           "slug": "hellfire-slash",
           "url": "/actions/hellfire-slash.json",
-          "description": null,
-          "description_status": "runtime_generated_from_action_modifiers",
+          "description": "2 x 4 Fire/Earth damage against target enemy.",
+          "description_status": "generated_from_action_modifiers",
           "effect_components": [
             "ActionDamage",
             "ActionPurgeAether",

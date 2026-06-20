@@ -9,6 +9,7 @@
   "description_key": null,
   "description_status": "runtime_generated_from_action_modifiers",
   "effect_components": [],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

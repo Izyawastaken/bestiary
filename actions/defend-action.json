@@ -12,6 +12,7 @@
     "ActionShield",
     "ActionModifyPoise"
   ],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

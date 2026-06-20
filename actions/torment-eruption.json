@@ -5,13 +5,39 @@
   "id": 891,
   "kind": "action",
   "name_key": "Torment Eruption",
-  "description": null,
+  "description": "2 x 3 Fire/Earth damage against target enemy.",
   "description_key": null,
-  "description_status": "runtime_generated_from_action_modifiers",
+  "description_status": "generated_from_action_modifiers",
   "effect_components": [
     "ActionDamage",
     "ActionAdditionalDamage"
   ],
+  "generated_effects": {
+    "damage": {
+      "leave_out_new_line_for_description": false,
+      "damage": 3,
+      "hit_count": 2,
+      "apply_delay": 0.0,
+      "between_hits_delay": 0.30000001192092896,
+      "multiple_enemies_delay": 0.0,
+      "additional_crit_chance": 0.0,
+      "first_hit_always_critical": false,
+      "additional_damage": 0,
+      "additional_stagger": 0,
+      "additional_damage_type": "none",
+      "aether_to_check": [],
+      "use_core_buffs_instead": false,
+      "use_core_debuffs_instead": false,
+      "damage_per_amount": 0,
+      "secondary_additional_damage": 1,
+      "secondary_additional_stagger": 0,
+      "secondary_additional_damage_type": "none",
+      "secondary_aether_to_consume": [],
+      "secondary_use_core_buffs_instead": false,
+      "secondary_use_core_debuffs_instead": false,
+      "secondary_damage_per_amount": 0
+    }
+  },
   "skill_type": "shared",
   "types": [],
   "cost": {

@@ -57,8 +57,8 @@
         "name": "Fiery Stabs",
         "slug": "fiery-stabs",
         "url": "/actions/fiery-stabs.json",
-        "description": null,
-        "description_status": "runtime_generated_from_action_modifiers",
+        "description": "2 x 3 Fire damage against target enemy.",
+        "description_status": "generated_from_action_modifiers",
         "effect_components": [
           "ActionDamage",
           "ActionApplyBuff"
@@ -151,8 +151,8 @@
           "name": "Molten Stabs",
           "slug": "molten-stabs",
           "url": "/actions/molten-stabs.json",
-          "description": null,
-          "description_status": "runtime_generated_from_action_modifiers",
+          "description": "2 x 4 Fire/Earth damage against target enemy.",
+          "description_status": "generated_from_action_modifiers",
           "effect_components": [
             "ActionDamage",
             "ActionApplyBuff"

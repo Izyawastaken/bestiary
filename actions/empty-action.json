@@ -9,6 +9,7 @@
   "description_key": "This Monster has no Actions",
   "description_status": "direct",
   "effect_components": [],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

@@ -13,6 +13,7 @@
     "ActionDelugeStrike",
     "ActionHeal"
   ],
+  "generated_effects": {},
   "skill_type": "support",
   "types": [],
   "cost": {

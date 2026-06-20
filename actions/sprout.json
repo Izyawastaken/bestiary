@@ -13,6 +13,7 @@
     "ActionApplyBuff",
     "ActionModifyMaxHealth"
   ],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

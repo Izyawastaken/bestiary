@@ -12,6 +12,7 @@
     "ActionApplyBuff",
     "ActionGenerateAether"
   ],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

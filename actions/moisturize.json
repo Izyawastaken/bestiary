@@ -12,6 +12,7 @@
     "ActionApplyBuff",
     "ActionShield"
   ],
+  "generated_effects": {},
   "skill_type": "support",
   "types": [],
   "cost": {

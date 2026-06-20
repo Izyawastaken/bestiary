@@ -13,6 +13,7 @@
     "ActionGenerateAether",
     "ActionShield"
   ],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

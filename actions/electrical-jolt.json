@@ -12,6 +12,7 @@
     "ActionApplyBuff",
     "ActionApplyBuff"
   ],
+  "generated_effects": {},
   "skill_type": "attacker",
   "types": [],
   "cost": {

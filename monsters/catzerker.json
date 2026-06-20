@@ -68,8 +68,8 @@
         "name": "Long Slash",
         "slug": "long-slash",
         "url": "/actions/long-slash.json",
-        "description": null,
-        "description_status": "runtime_generated_from_action_modifiers",
+        "description": "1 x 10 Wind damage against all enemies.\n+20% {Crit Chance}.",
+        "description_status": "generated_from_action_modifiers",
         "effect_components": [
           "ActionDamage",
           "ActionApplyBuff"
@@ -145,8 +145,8 @@
           "name": "Long Slash",
           "slug": "long-slash",
           "url": "/actions/long-slash.json",
-          "description": null,
-          "description_status": "runtime_generated_from_action_modifiers",
+          "description": "1 x 10 Wind damage against all enemies.\n+20% {Crit Chance}.",
+          "description_status": "generated_from_action_modifiers",
           "effect_components": [
             "ActionDamage",
             "ActionApplyBuff"

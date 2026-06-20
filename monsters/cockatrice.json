@@ -57,8 +57,8 @@
         "name": "Heat",
         "slug": "heat",
         "url": "/actions/heat.json",
-        "description": null,
-        "description_status": "runtime_generated_from_action_modifiers",
+        "description": "1 x 2 Fire damage against self.",
+        "description_status": "generated_from_action_modifiers",
         "effect_components": [
           "ActionDamage"
         ]
@@ -67,8 +67,8 @@
         "name": "Flurry",
         "slug": "flurry",
         "url": "/actions/flurry.json",
-        "description": null,
-        "description_status": "runtime_generated_from_action_modifiers",
+        "description": "3 x 3 Wind damage against target enemy.",
+        "description_status": "generated_from_action_modifiers",
         "effect_components": [
           "ActionDamage",
           "ActionApplyBuff"
@@ -142,8 +142,8 @@
           "name": "Ignite",
           "slug": "ignite",
           "url": "/actions/ignite.json",
-          "description": null,
-          "description_status": "runtime_generated_from_action_modifiers",
+          "description": "3 x 3 Fire damage against target enemy.",
+          "description_status": "generated_from_action_modifiers",
           "effect_components": [
             "ActionDamage",
             "ActionApplyBuff"

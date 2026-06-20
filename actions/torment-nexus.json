@@ -11,6 +11,7 @@
   "effect_components": [
     "ActionTormentNexus"
   ],
+  "generated_effects": {},
   "skill_type": "shared",
   "types": [],
   "cost": {

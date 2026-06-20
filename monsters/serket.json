@@ -68,8 +68,8 @@
         "name": "Crystal Smash",
         "slug": "crystal-smash",
         "url": "/actions/crystal-smash.json",
-        "description": null,
-        "description_status": "runtime_generated_from_action_modifiers",
+        "description": "2 x 4 Wind/Earth damage against target enemy.",
+        "description_status": "generated_from_action_modifiers",
         "effect_components": [
           "ActionDamage",
           "ActionApplyBuff"
@@ -140,8 +140,8 @@
           "name": "Toxic Slash",
           "slug": "toxic-slash",
           "url": "/actions/toxic-slash.json",
-          "description": null,
-          "description_status": "runtime_generated_from_action_modifiers",
+          "description": "2 x 4 Earth damage against target enemy.",
+          "description_status": "generated_from_action_modifiers",
           "effect_components": [
             "ActionDamage",
             "ActionApplyBuff"
@@ -151,8 +151,8 @@
           "name": "Deluge Strike",
           "slug": "deluge-strike",
           "url": "/actions/deluge-strike.json",
-          "description": null,
-          "description_status": "runtime_generated_from_action_modifiers",
+          "description": "3 x 2 Water damage against target enemy.",
+          "description_status": "generated_from_action_modifiers",
           "effect_components": [
             "ActionDamage",
             "ActionApplyBuff",
